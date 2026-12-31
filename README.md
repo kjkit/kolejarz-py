@@ -13,7 +13,7 @@ Projekt powstał jako wierny port oraz kontynuacja rozwoju oryginalnego programu
 - autorów oryginalnych stacji, rozkładów jazdy, grafik taboru i dźwięków (pełna lista twórców zasobów znajduje się w oknie *O programie* oraz w dokumentacji oryginału).
 
 ### Rozwój wersji Python
-Autorem portu na Pythona, refaktoryzacji silnika, nowego interfejsu Qt6 oraz wszystkich kolejnych funkcji wykraczających poza wersję v1.77 jest **@kjkit**.
+Autorem portu na Pythona, refaktoryzacji silnika, nowego interfejsu Qt6 oraz wszystkich kolejnych funkcji wykraczających poza wersję v1.77 jest **Konrad Koziej (@kjkit)**.
 
 Główne cele projektu:
 - pełna kompatybilność z oryginalnymi plikami stacji (`*.stc`), rozkładów (`*.roz`) i grafikami taboru (`*.bmp`),

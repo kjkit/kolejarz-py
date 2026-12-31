@@ -1,0 +1,13 @@
+[project]
+name = "kolejarz-py"
+version = "0.1.0"
+description = "Nowoczesny port i dalszy rozwój symulatora ruchu kolejowego Kolejarz (Python 3 + PySide6)"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.5.0",
+]
+
+[tool.uv]
+package = false

@@ -26,6 +26,15 @@ Główne cele projektu:
 
 Port **Kolejarz Python** powstał jako świadomy eksperyment inżynierski łączący klasyczną inżynierię wsteczną, metodykę **SDD (Spec-Driven Development)** oraz orkiestrację wielu modeli AI — zarówno chmurowych (**Gemini**), jak i lokalnych (**LM Studio / LMS**).
 
+```mermaid
+flowchart LR
+    A["Legacy C++ v1.77"] --> B["Równoległy RE (4 agenty)"]
+    B --> C["SDD + uwagi operatora"]
+    C --> D["Routing: Cloud / Local 8 GB"]
+    D --> E["Code Review + Testy"]
+    E --> F["Operator -> PR (develop -> main)"]
+```
+
 ### 1. Równoległy Reverse Engineering oryginału C++
 Pierwszym krokiem było równoległe przeanalizowanie oryginalnego kodu źródłowego z **Borland C++ Builder 6 (Kolejarz v1.77)** przez czterech wyspecjalizowanych agentów audytowych, każdy dla odrębnego podsystemu:
 - **Silnik stacji** (`Stacja.h/.cpp`, `Struktury.h` vs `core/station.py`),
@@ -61,7 +70,22 @@ Każda faza kończyła się automatyczną weryfikacją:
 - 200-tickowa symulacja na stacjach **Bydgoszcz 2005**, **Bielsko Biała Główna** i **Częstochowa 98** bez wyjątków i pętli mijanki,
 - testy headless Qt (`QT_QPA_PLATFORM=offscreen`) renderujące planszę, podgląd składu, graficzne bocznice i lokomotywownię.
 
-**Najważniejsza lekcja z procesu:** modele lokalne świetnie sprawdzają się jako tani silnik pomocniczy przy małych, ściśle zdefiniowanych funkcjach, ale w dużym porcie C++ → Python kluczową rolę odgrywa twardy kontrakt SDD oraz obowiązkowy code review wykonywany przez model architektoniczny.
+### 5. Wnioski: jak skutecznie pracować z agentami AI
+
+> [!IMPORTANT]
+> Ten port nie powstał w stylu przypadkowego „vibe codingu”, lecz w oparciu o **powtarzalny proces inżynierski**: specyfikację (SDD), świadomy podział ról między modele, kalibrację lokalnego GPU i kontrolę człowieka.
+
+| Zasada | Co zadziałało w Kolejarz Python |
+|---|---|
+| **SDD po reverse engineeringu + głos operatora** | Przy porcie *legacy* specyfikacja nie powstaje w próżni: najpierw agenty analizują oryginał C++, człowiek doprecyzowuje wymagania domenowe, a dopiero z tak powstałego SDD generowane są zadania i testy. |
+| **Modele lokalne (8 GB VRAM) opłacają się — po kalibracji** | Mniejszy model lokalny nie jest idealny „z pudełka”, ale po precyzyjnym zdefiniowaniu celu, dobraniu długości kontekstu i KV cache oraz świadomym włączaniu/wyłączaniu *reasoning* generuje kod przechodzący code review AI Architekta. |
+| **Człowiek jako operator domeny (*Human-in-the-Loop*)** | Testy automatyczne nie zastąpią realnej gry; to testy operatora wyłapały m.in. tło `(252,254,252)` w 105 bitmapach taboru, brak pochodzenia lokomotyw, kolejność wagonów od czoła (`NumerCzesci`) oraz błędny powrót prędkości symulacji na `1x`. |
+| **Sekwencyjność GPU i standaryzacja narzędzi** | Na 8 GB VRAM wywołania muszą iść sekwencyjnie przez jeden stały moduł z telemetrią (czas, tokeny, `tok/s`), utrwalony w regułach projektu zamiast doraźnych skryptów. |
+| **Weryfikacja wielowarstwowa** | Dopiero połączenie `unittest`, wsadowego testu 693 plików `.roz`, symulacji 200 ticków i headless Qt (`offscreen`) daje realną pewność przed otwarciem PR. |
+| **Guardrails i higiena procesu** | Brak automatycznych commitów/pushy, praca na gałęzi `develop` → Pull Request do `main` oraz czytelny podział licencji (`GPL-3.0` dla kodu vs oryginalne zasoby freeware). |
+
+> [!TIP]
+> Pełne case study (kalibracja 8 GB VRAM, podział ról Cloud / Local / Operator oraz **checklista dla osób startujących z agentami AI** z tabelą *Rób vs Unikaj*) znajdziesz w [`docs/AI_WORKFLOW.md`](docs/AI_WORKFLOW.md).
 
 ---
 
@@ -122,6 +146,7 @@ python -m unittest discover -s tests -p "test_core.py" -v
 ## Specyfikacja (SDD)
 
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — architektura warstwowa i diagramy Mermaid (przepływ ticka, maszyna stanów kliknięć)
+- [docs/AI_WORKFLOW.md](docs/AI_WORKFLOW.md) — metodyka pracy z agentami AI, kalibracja modeli lokalnych (8 GB VRAM) i checklista na start
 - [docs/SPEC_CORE.md](docs/SPEC_CORE.md) — kontrakty danych, niezmienniki silnika symulacji oraz formaty plików (`.stc`, `.roz`, `.txt`, `.sav` v4, `kolejarz.ini`)
 - [docs/SPEC_GUI.md](docs/SPEC_GUI.md) — specyfikacja renderowania planszy, podglądu składów, bocznic, lokomotywowni, okien dialogowych i skrótów
 - [docs/ROADMAP.md](docs/ROADMAP.md) — cykl pracy SDD oraz mapa rozwoju (parytet v1.77 vs nowe funkcje)

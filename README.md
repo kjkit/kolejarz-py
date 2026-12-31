@@ -72,14 +72,20 @@ Każda faza kończyła się automatyczną weryfikacją:
 
 ### 5. Wnioski: jak skutecznie pracować z agentami AI
 
-- **SDD po reverse engineeringu + głos operatora** — przy porcie *legacy* specyfikacja nie powstaje w próżni: najpierw agenty analizują oryginał C++, człowiek doprecyzowuje wymagania domenowe, a dopiero z tak powstałego SDD generowane są zadania i testy.
-- **Modele lokalne (8 GB VRAM) opłacają się — pod warunkiem kalibracji** — mniejszy model lokalny nie jest idealny „z pudełka”, ale po precyzyjnym zdefiniowaniu celu, dobraniu długości kontekstu i KV cache oraz świadomym włączaniu/wyłączaniu *reasoning* generuje kod przechodzący code review AI Architekta.
-- **Człowiek jako operator domeny (*Human-in-the-Loop*)** — testy automatyczne nie zastąpią realnej gry; to testy operatora wyłapały m.in. tło `(252,254,252)` w 105 bitmapach taboru, brak pochodzenia lokomotyw, kolejność wagonów od czoła (`NumerCzesci`) oraz błędny powrót prędkości symulacji na `1x`.
-- **Sekwencyjność GPU i standaryzacja narzędzi** — na 8 GB VRAM wywołania muszą iść sekwencyjnie przez jeden stały moduł z telemetrią (czas, tokeny, `tok/s`), utrwalony w regułach projektu zamiast doraźnych skryptów.
-- **Weryfikacja wielowarstwowa** — dopiero połączenie `unittest`, wsadowego testu 693 plików `.roz`, symulacji 200 ticków i headless Qt (`offscreen`) daje realną pewność przed otwarciem PR.
-- **Guardrails i higiena procesu** — brak automatycznych commitów/pushy, praca na gałęzi `develop` → Pull Request do `main` oraz czytelny podział licencji (`GPL-3.0` dla kodu vs oryginalne zasoby freeware).
+> [!IMPORTANT]
+> Ten port nie powstał w stylu przypadkowego „vibe codingu”, lecz w oparciu o **powtarzalny proces inżynierski**: specyfikację (SDD), świadomy podział ról między modele, kalibrację lokalnego GPU i kontrolę człowieka.
 
-Szczegółowe case study (kalibracja 8 GB VRAM, podział ról Cloud/Local/Operator i checklista na start z agentami AI) znajduje się w [`docs/AI_WORKFLOW.md`](docs/AI_WORKFLOW.md).
+| Zasada | Co zadziałało w Kolejarz Python |
+|---|---|
+| **SDD po reverse engineeringu + głos operatora** | Przy porcie *legacy* specyfikacja nie powstaje w próżni: najpierw agenty analizują oryginał C++, człowiek doprecyzowuje wymagania domenowe, a dopiero z tak powstałego SDD generowane są zadania i testy. |
+| **Modele lokalne (8 GB VRAM) opłacają się — po kalibracji** | Mniejszy model lokalny nie jest idealny „z pudełka”, ale po precyzyjnym zdefiniowaniu celu, dobraniu długości kontekstu i KV cache oraz świadomym włączaniu/wyłączaniu *reasoning* generuje kod przechodzący code review AI Architekta. |
+| **Człowiek jako operator domeny (*Human-in-the-Loop*)** | Testy automatyczne nie zastąpią realnej gry; to testy operatora wyłapały m.in. tło `(252,254,252)` w 105 bitmapach taboru, brak pochodzenia lokomotyw, kolejność wagonów od czoła (`NumerCzesci`) oraz błędny powrót prędkości symulacji na `1x`. |
+| **Sekwencyjność GPU i standaryzacja narzędzi** | Na 8 GB VRAM wywołania muszą iść sekwencyjnie przez jeden stały moduł z telemetrią (czas, tokeny, `tok/s`), utrwalony w regułach projektu zamiast doraźnych skryptów. |
+| **Weryfikacja wielowarstwowa** | Dopiero połączenie `unittest`, wsadowego testu 693 plików `.roz`, symulacji 200 ticków i headless Qt (`offscreen`) daje realną pewność przed otwarciem PR. |
+| **Guardrails i higiena procesu** | Brak automatycznych commitów/pushy, praca na gałęzi `develop` → Pull Request do `main` oraz czytelny podział licencji (`GPL-3.0` dla kodu vs oryginalne zasoby freeware). |
+
+> [!TIP]
+> Pełne case study (kalibracja 8 GB VRAM, podział ról Cloud / Local / Operator oraz **checklista dla osób startujących z agentami AI** z tabelą *Rób vs Unikaj*) znajdziesz w [`docs/AI_WORKFLOW.md`](docs/AI_WORKFLOW.md).
 
 ---
 

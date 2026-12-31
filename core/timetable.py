@@ -793,7 +793,11 @@ class Timetable:
         return str(nr)
 
     def get_numer_czesci(self, pozycja: int, rodzaj: int) -> int:
+        if pozycja < 0 or pozycja >= len(self.rozklad):
+            return 0
         val = self.rozklad[pozycja][11 if rodzaj == PRZYJAZD else 12]
+        if not val or val <= 0:
+            return 0
         return val % 10
 
     def get_numer_typu(self, i: int) -> int:

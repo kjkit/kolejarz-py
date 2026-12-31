@@ -554,6 +554,13 @@ class SidingCanvas(QWidget):
         painter.setBrush(QBrush(bottom_col))
         painter.drawEllipse(x + 8, y + 20, 8, 8)
 
+    def _get_part_number(self, abs_track: int, idx: int, p_idx: int) -> int:
+        from core.timetable import PRZYJAZD, ODJAZD
+        roz = self.station.get_Rozklad()
+        if self.station.CzyZjechac(abs_track, idx):
+            return roz.NumerCzesci(p_idx, ODJAZD)
+        return roz.NumerCzesci(p_idx, PRZYJAZD)
+
     def _build_tooltip(self, abs_track: int, idx: int) -> str:
         from core.timetable import NIEOKRESLONA, PRZYJAZD, ODJAZD
         obj = self.station.get_stan_postojowych()[abs_track][idx]
@@ -576,7 +583,10 @@ class SidingCanvas(QWidget):
             if 0 <= p_idx < roz.get_ilosc_pociagow():
                 rodz = roz.Rodzaj(p_idx, NIEOKRESLONA)
                 num = roz.Numer(p_idx, NIEOKRESLONA, ODJAZD)
+                czesc = self._get_part_number(abs_track, idx, p_idx)
                 title = f"{rodz} {num}".strip() or ("EZT" if obj.Typ() in (1, 2) else "Wagon")
+                if czesc > 0:
+                    title = f"{title} ({czesc})"
                 if obj.Typ() in (1, 2):
                     un = roz.NazwaTypu(nazwa_idx)
                     if un:
@@ -586,6 +596,8 @@ class SidingCanvas(QWidget):
                     szopa = self._get_origin_name(obj.Numer())
                     if szopa:
                         lines.append(f"Pochodzenie (Szopa): {szopa}")
+                if czesc > 0:
+                    lines.append(f"Kolejność w składzie (od czoła): {czesc}")
                 in_l = self._coord_to_line_num(roz.Wjazd(p_idx, NIEOKRESLONA))
                 out_l = self._coord_to_line_num(roz.Wyjazd(p_idx, NIEOKRESLONA))
                 lines.append(f"Droga wjazdu: {in_l or '-'} | Droga wyjazdu: {out_l or '-'}")
@@ -690,6 +702,9 @@ class SidingCanvas(QWidget):
                             per_c = roz.Peron(p_idx, NIEOKRESLONA, ODJAZD)
                             per_s = f"P{self.station.Peron(per_c)}" if per_c > 0 else "-"
                             num_s = roz.Numer(p_idx, NIEOKRESLONA, ODJAZD)
+                            czesc = self._get_part_number(abs_track, i, p_idx)
+                            if czesc > 0:
+                                num_s = f"{num_s} ({czesc})" if num_s else f"({czesc})"
                             out_l = self._coord_to_line_num(roz.Wyjazd(p_idx, NIEOKRESLONA))
                             g_val = roz.Godzina(p_idx, NIEOKRESLONA, ODJAZD)
                             g_s = f"{abs(g_val)//100:02d}:{abs(g_val)%100:02d}" if g_val != NIEOKRESLONA else ""

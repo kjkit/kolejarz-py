@@ -7,7 +7,7 @@ from PySide6.QtWidgets import (
     QLabel, QStatusBar, QFileDialog, QMessageBox, QGroupBox,
     QScrollArea
 )
-from PySide6.QtGui import QAction, QColor, QFont, QIcon
+from PySide6.QtGui import QAction, QActionGroup, QColor, QFont, QIcon
 from PySide6.QtCore import QTimer, Qt, QUrl, QEvent
 from PySide6.QtMultimedia import QSoundEffect
 
@@ -44,6 +44,7 @@ class MainWindow(QMainWindow):
         self.station = Station()
         self.czy_gra = False
         self.pauza = False
+        self.speed_mult = 1
         self._paused_by_focus = False
         self._paused_by_route = False
         self._last_timetable_key = None
@@ -178,12 +179,15 @@ class MainWindow(QMainWindow):
 
         # Prędkość menu
         speed_menu = menu.addMenu("Prędkość")
+        self.speed_group = QActionGroup(self)
+        self.speed_group.setExclusive(True)
         self.speed_actions = []
         speeds = [("Pauza", 0), ("Normalna (1x)", 1), ("Przyspieszona (2x)", 2), ("Szybka (5x)", 5)]
         for label, mult in speeds:
             act = QAction(label, self)
             act.setCheckable(True)
             act.triggered.connect(self.make_speed_setter(mult))
+            self.speed_group.addAction(act)
             speed_menu.addAction(act)
             self.speed_actions.append((mult, act))
         self.speed_actions[1][1].setChecked(True)
@@ -281,10 +285,25 @@ class MainWindow(QMainWindow):
 
         self.status_bar.showMessage("Wczytaj stację i rozkład, aby rozpocząć grę.")
 
+    def _base_interval_ms(self) -> int:
+        if self.settings.get("czas_rzeczywisty", False):
+            return max(1, self.station.get_Zegar().unit()) * 1000
+        return max(50, int(self.settings.get("interval", 1000)))
+
+    def _update_timer_interval(self, restart: bool = False) -> None:
+        if self.speed_mult <= 0:
+            return
+        self.timer_interval = max(20, int(round(self._base_interval_ms() / self.speed_mult)))
+        if restart and self.czy_gra and not self.pauza and not self._paused_by_route and not self._paused_by_focus:
+            self.timer.stop()
+            self.timer.start(self.timer_interval)
+        else:
+            self.timer.setInterval(self.timer_interval)
+
     def init_timers(self):
         self.timer = QTimer(self)
         self.timer.timeout.connect(self.simulation_tick)
-        self.timer_interval = max(50, int(self.settings.get("interval", 100)))
+        self._update_timer_interval(restart=False)
 
         # Only repaint smoothly when simulation is active and unpaused
         self.anim_timer = QTimer(self)
@@ -315,6 +334,7 @@ class MainWindow(QMainWindow):
         else:
             self.setMinimumSize(640, 480)
             self.setMaximumSize(16777215, 16777215)
+        self._update_timer_interval(restart=self.timer.isActive())
         self.sound_effects.clear()
 
     def changeEvent(self, event):
@@ -382,7 +402,8 @@ class MainWindow(QMainWindow):
                 logger.error(f"Error playing sound {key}: {e}")
 
     def make_speed_setter(self, mult):
-        def set_speed():
+        def set_speed(_checked=False):
+            self.speed_mult = mult
             for m, act in self.speed_actions:
                 act.setChecked(m == mult)
 
@@ -392,11 +413,8 @@ class MainWindow(QMainWindow):
                 self.status_bar.showMessage("Gra wstrzymana.")
             else:
                 self.pauza = False
-                base = self.station.get_Zegar().unit() * 1000 if self.settings.get("czas_rzeczywisty", False) else 100
-                self.timer_interval = max(20, int(base / mult))
-                if self.czy_gra and not self._paused_by_route:
-                    self.timer.start(self.timer_interval)
-                self.status_bar.showMessage(f"Prędkość symulacji: {mult}x")
+                self._update_timer_interval(restart=True)
+                self.status_bar.showMessage(f"Prędkość symulacji: {mult}x ({self.timer_interval} ms)")
         return set_speed
 
     def _set_route_pause(self, active: bool):

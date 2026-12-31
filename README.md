@@ -95,4 +95,4 @@ python -m unittest discover -s tests -p "test_core.py" -v
 
 - Kod portu Python/PySide6, dokumentacja SDD (`docs/`), testy oraz nowe funkcje wykraczające poza v1.77 są udostępniane na licencji **GNU GPL v3.0** — zobacz [LICENSE](LICENSE).
 - Szczegółowe informacje o prawach autorskich i rozdziale między kodem portu a oryginalnymi zasobami znajdują się w pliku [NOTICE](NOTICE).
-- Oryginalne zasoby gry (`Stacje/`, `assets/tabor/`, `assets/tiles/`, `assets/audio/`) pochodzą z freeware'owego oryginału (`paweljj/kolejarz`) i pozostają własnością ich pierwotnych autorów (nie podlegają relicencjonowaniu na GPL-3.0).
+- Oryginalne zasoby gry (`Stacje/`, `assets/`) pochodzą z freeware'owego oryginału (`paweljj/kolejarz`) i pozostają własnością ich pierwotnych autorów.

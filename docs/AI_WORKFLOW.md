@@ -88,9 +88,22 @@ Aby ograniczyć ryzyko regresji przy pracy z wieloma agentami, wdrożono cztery 
 
 ## 5. Checklista dla osób startujących z agentami AI
 
-- **Zacznij od specyfikacji, nie od kodu** — przy istniejącym projekcie najpierw zrób audyt (reverse engineering), zbierz swoje uwagi i dopiero potem generuj zadania.
-- **Dziel zadania na małe kontrakty** — im mniejsze i lepiej opisane zadanie, tym skuteczniejszy będzie nawet mały model lokalny.
-- **Dobieraj model do zadania** — ciężkie decyzje architektoniczne i code review oddaj modelowi w chmurze; powtarzalną implementację możesz bezpiecznie delegować lokalnie.
-- **Kalibruj lokalne GPU zamiast narzekać na VRAM** — kontroluj okno kontekstowe, KV cache, włączaj *reasoning* tylko tam, gdzie jest potrzebny, i zawsze uruchamiaj wywołania sekwencyjnie.
-- **Utrwalaj wnioski w regułach projektu** — jeśli coś raz zawiodło (np. sposób uruchamiania lokalnego modelu), zapisz to jako stałą regułę dla kolejnych sesji.
-- **Testuj na prawdziwych danych i klikaj w aplikację** — AI przyspiesza implementację, ale to człowiek i wielowarstwowe testy pilnują jakości końcowego produktu.
+> [!TIP]
+> **Praktyczna lista startowa (pre-flight):** zanim zaczniesz budować lub przepisywać projekt z agentami AI, przejdź po poniższych 6 punktach — oszczędza to godziny poprawek i sporo budżetu na tokeny.
+
+- [ ] **Zacznij od specyfikacji, nie od kodu** — przy istniejącym projekcie najpierw zrób audyt (reverse engineering), zbierz swoje uwagi i dopiero potem generuj zadania.
+- [ ] **Dziel zadania na małe kontrakty** — im mniejsze i lepiej opisane zadanie, tym skuteczniejszy będzie nawet mały model lokalny.
+- [ ] **Dobieraj model do zadania** — ciężkie decyzje architektoniczne i code review oddaj modelowi w chmurze; powtarzalną implementację możesz bezpiecznie delegować lokalnie.
+- [ ] **Kalibruj lokalne GPU zamiast narzekać na VRAM** — kontroluj okno kontekstowe, KV cache, włączaj *reasoning* tylko tam, gdzie jest potrzebny, i zawsze uruchamiaj wywołania sekwencyjnie.
+- [ ] **Utrwalaj wnioski w regułach projektu** — jeśli coś raz zawiodło (np. sposób uruchamiania lokalnego modelu), zapisz to jako stałą regułę dla kolejnych sesji.
+- [ ] **Testuj na prawdziwych danych i klikaj w aplikację** — AI przyspiesza implementację, ale to człowiek i wielowarstwowe testy pilnują jakości końcowego produktu.
+
+### Rób vs Unikaj
+
+| ✅ Rób | ❌ Unikaj |
+|---|---|
+| Spisz specyfikację (SDD) po audycie kodu i własnych uwagach | Pisania kodu od razu w stylu „vibe coding” bez kontraktu |
+| Zlecaj małe funkcje z jasnym wejściem, wyjściem i testami | Otwartych promptów w stylu „przepisz cały moduł” |
+| Na 8 GB VRAM kalibruj kontekst/KV i kolejkuj zadania sekwencyjnie | Równoległego uruchamiania wielu lokalnych modeli na jednym GPU |
+| Wymagaj code review i testów wielowarstwowych (`unit` + realne dane + UI) | Ślepego ufania, że kod „wygląda dobrze” i na pewno działa |
+| Stosuj guardrails Git (`develop` → PR, ręczne zatwierdzanie commitów) | Automatycznego commitowania i wypychania niezweryfikowanego kodu |

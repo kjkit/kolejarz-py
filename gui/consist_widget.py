@@ -106,6 +106,12 @@ class TrainConsistWidget(QWidget):
         self.tabor_cache[name] = pixmap
         return pixmap
 
+    def _get_part_number(self, nr: int, idx: int, p_idx: int, czy_wjezdza: bool) -> int:
+        rozklad = self.station.get_Rozklad()
+        if self.station.CzyZjechac(nr, idx):
+            return rozklad.NumerCzesci(p_idx, PRZYJAZD if czy_wjezdza else ODJAZD)
+        return rozklad.NumerCzesci(p_idx, PRZYJAZD)
+
     def _build_tooltip(self, nr: int, idx: int) -> str:
         obj = self.station.stan_postojowych[nr][idx]
         rozklad = self.station.get_Rozklad()
@@ -132,7 +138,10 @@ class TrainConsistWidget(QWidget):
 
                 rodz = rozklad.Rodzaj(p_idx, NIEOKRESLONA)
                 num = rozklad.Numer(p_idx, NIEOKRESLONA, dir_flag)
+                czesc = self._get_part_number(nr, idx, p_idx, czy_wjezdza)
                 title = f"{rodz} {num}".strip() or ("EZT" if obj.Typ() in (1, 2) else "Wagon")
+                if czesc > 0:
+                    title = f"{title} ({czesc})"
                 if obj.Typ() in (1, 2):
                     unit_name = rozklad.NazwaTypu(nazwa_idx)
                     if unit_name:
@@ -143,6 +152,9 @@ class TrainConsistWidget(QWidget):
                     szopa = self._get_origin_name(obj.Numer())
                     if szopa:
                         lines.append(f"Pochodzenie (Szopa): {szopa}")
+
+                if czesc > 0:
+                    lines.append(f"Kolejność w składzie (od czoła): {czesc}")
 
                 in_line = self._coord_to_line_num(rozklad.Wjazd(p_idx, NIEOKRESLONA))
                 out_line = self._coord_to_line_num(rozklad.Wyjazd(p_idx, NIEOKRESLONA))
@@ -309,7 +321,10 @@ class TrainConsistWidget(QWidget):
                         peron_code = rozklad.Peron(p_idx, NIEOKRESLONA, dir_flag)
                         peron_str = f"P{self.station.Peron(peron_code)}" if peron_code > 0 else "-"
                         train_num = rozklad.Numer(p_idx, NIEOKRESLONA, dir_flag)
+                        czesc = self._get_part_number(nr, i, p_idx, czy_wjezdza)
                         lbl_top = f"{peron_str} {train_num}".strip()
+                        if czesc > 0:
+                            lbl_top += f" ({czesc})"
 
                         in_line = self._coord_to_line_num(rozklad.Wjazd(p_idx, NIEOKRESLONA))
                         out_line = self._coord_to_line_num(rozklad.Wyjazd(p_idx, NIEOKRESLONA))

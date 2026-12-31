@@ -69,8 +69,45 @@ Każda faza kończyła się automatyczną weryfikacją:
 
 Wymagania: Python 3.10+ oraz `PySide6`.
 
+### Automatyczne uruchomienie (hybryda `uv` → fallback `venv + pip`)
+
+Skrypty sprawdzają Pythona (lub korzystają z `uv`, które potrafi samodzielnie pobrać Pythona 3.10+), tworzą lokalne środowisko `.venv`, doinstalowują brakujące pakiety i uruchamiają aplikację. Jeśli `uv` jest dostępne w systemie, używane jest jako priorytetowy, szybszy instalator; w przeciwnym razie następuje automatyczny fallback na standardowe `venv + pip`.
+
+- **Windows**: kliknij dwukrotnie `run.bat` lub uruchom w terminalu:
+  ```bat
+  run.bat
+  run.bat --debug
+  ```
+- **Linux**: nadaj raz prawo wykonania (`chmod +x run.sh`) i uruchom:
+  ```bash
+  ./run.sh
+  ./run.sh --debug
+  ```
+- **macOS**: kliknij dwukrotnie `run.command` (lub w terminalu `chmod +x run.sh run.command && ./run.sh`).
+
+### Bezpośrednie użycie launchera lub `uv`
+
+```bash
+# Uruchomienie przez uv (z pyproject.toml, bez konieczności ręcznej instalacji paczek)
+uv run main.py
+
+# Sprawdza środowisko, doinstalowuje brakujące paczki (uv lub pip) i uruchamia grę
+python launcher.py
+
+# Tylko sprawdzenie środowiska (bez uruchamiania gry)
+python launcher.py --check-only
+
+# Wymuś standardowe venv + pip zamiast uv
+python launcher.py --no-uv
+
+# Bez tworzenia lokalnego .venv (użyj bieżącego Pythona)
+python launcher.py --no-venv
+```
+
+### Uruchomienie ręczne i testy
+
 ```powershell
-# Uruchomienie standardowe
+# Uruchomienie standardowe (gdy pakiety są już zainstalowane)
 python main.py
 
 # Uruchomienie w trybie debugowania (szczegółowe logi + nazwy plików grafik w podglądzie składów)

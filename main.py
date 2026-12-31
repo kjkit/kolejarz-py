@@ -1,26 +1,35 @@
+import os
 import sys
 import logging
 import argparse
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+if BASE_DIR not in sys.path:
+    sys.path.insert(0, BASE_DIR)
+
 from PySide6.QtWidgets import QApplication
 from gui.main_window import MainWindow
 
 def setup_logging(debug_mode):
     level = logging.DEBUG if debug_mode else logging.INFO
     log_format = "%(asctime)s [%(levelname)s] %(name)s: %(message)s"
-    
+
     # Configure root logger
-    # Force UTF-8 for stream output on Windows (avoids garbled Polish chars)
-    import io
-    utf8_stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace') if hasattr(sys.stdout, 'buffer') else sys.stdout
+    handlers = [
+        logging.FileHandler(os.path.join(BASE_DIR, "kolejarz.log"), encoding="utf-8")
+    ]
+    if sys.stdout is not None:
+        # Force UTF-8 for stream output on Windows (avoids garbled Polish chars)
+        import io
+        utf8_stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace') if hasattr(sys.stdout, 'buffer') else sys.stdout
+        handlers.insert(0, logging.StreamHandler(utf8_stdout))
+
     logging.basicConfig(
         level=level,
         format=log_format,
-        handlers=[
-            logging.StreamHandler(utf8_stdout),
-            logging.FileHandler("kolejarz.log", encoding="utf-8")
-        ]
+        handlers=handlers
     )
-    
+
     logger = logging.getLogger("kolejarz")
     logger.info("Logging initialized.")
     if debug_mode:

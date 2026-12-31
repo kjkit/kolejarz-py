@@ -1,0 +1,71 @@
+		------------------------------------------------
+			Stacja Legionowo
+		------------------------------------------------
+
+Przedstawiam użytkownikom Kolejarza stację Legionowo. Jest to miasto, w którym od lini
+	Warszawa - Gdynia odchodzi połączenie Legionowo - Tłuszcz. Z tego powodu przez stację
+	przewijają się pociągi towarowe jadące zarówno na północ jak i północny wschód Polski.
+        Rozkład z roku 2007 przedstawiony w wersji z okresu remontu szlaku Legionowo - Warszawa WPC 
+
+Układ torowy zgodny z rzeczywistością co do rozjazdu.
+
+
+	----------------------------------------------------------
+		Wjazdy/wyjazdy:
+	----------------------------------------------------------
+
+	1 - Warszawa, czas do najbliżeszej mijanki to 11 minut;
+	2 - Nasielsk (Ciechanów, Gdynia, Olsztyn);
+	3 - Legionowo Piaski (Radzymin, Tłuszcz, Białystok);
+	4 - Warszawa ( dawniej tor dwukierunkowy ) ale zamknięty dla normalnego ruchu z powodu remontu;
+	5 - Warszawa ( dawniej tor wjazdowy od Warszawy ) ale zamknięty dla normalnego ruchu z powodu remontu;
+                6 - skład węgla w Legionowie;
+
+	------------------------------------------------------------
+		Perony
+	------------------------------------------------------------
+
+	1 - peron dwukrawędziowy przelotowy;
+	2 - peron dwukrawędziowy - przy górnej krawędzi zatrzymują się pociagi w kierunku Piasków,
+		przy dolnej - niektóre, przelotowe pociągi osobowe;
+	3 - peron jednokrawędziowy, załadunkowy. 
+            Zatrzymują się tu składy z Warszawy Pragi w celu rozładunku drewna.
+
+
+	------------------------------------------------------------------------
+		Tory postojowe/towarowe/inne:
+	------------------------------------------------------------------------
+
+	- Przy wyjeździe nr 3 zotsały przygotowane 2 tory dla postoju pociągów roboczych;
+                - Przy wylocie na Warszawę dwa zarośnięte tory postojowe oczyszczono specjalnie dla
+          wagonów mieszkalnych pracowników budowy.
+
+	--------------------------------------------------------
+		Lokomotywownia:
+	--------------------------------------------------------
+
+	- najbliższa umowna lokomotywownia znajduje sie na stacji Warszawa Praga;
+	- czas zamówienia  20 min.
+	- czas naprawy     90 min.
+
+
+	--------------------------------------------------------
+		Składy i obiegi:
+	--------------------------------------------------------
+
+	- składy pociągów rzeczywiste w 85% - stan aktualny: grudzień 2007;
+	- obiegi pociągów rzeczywiste w 90%;
+
+	------------------------------------------
+		AUTOR
+	------------------------------------------
+   ___________________________________________________
+1. projekt, dane, schemat stacji, 
+   opracowanie komputerowe schematu oraz rozkładu:
+		Igor Bubicz
+		igorb@op.pl
+		gg: 7887862
+
+
+Legionowo 2007
+06-03-2008

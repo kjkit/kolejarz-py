@@ -1,0 +1,21 @@
+Kcynia 99
+
+Układ torowy taki jak w rzeczywistosci.
+Rozkład jazdy wzięty z służbowych rjp.z 99 roku z wyjatkiem
+pociagu 153/152 ,który jest z 96 roku.
+Składy i ich obiegi podobne do rzeczywistości.
+
+Lokomotywownia:
+czas oczekiwania na lokomotywę wynosi 70 minut
+
+W przygotowaniu:
+Nakło n/Notecią
+
+Przy tworzeniu stacji pomogły:
+StationInfo 1.0
+Edytor dla Kolejarza 2.35
+PathFinder 2.0
+
+Wszelkie uwagi proszę kierować pod adres:
+Bartłomiej Jasiński
+btmtk@poczta.fm

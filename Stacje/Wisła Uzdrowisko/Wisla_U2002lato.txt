@@ -1,0 +1,34 @@
+                 Wisła Uzdrowisko dla Kolejarza 1.63
+
+Wisła Uzdrowisko jest stacją położoną na linii Goleszów-Wisła Głębce.
+
+WYJAZDY:
+1-Kierunek: Goleszów
+2-Kierunek: Wisła Głębce
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia jest w Czechowicach Dziedzicach. 
+Czas oczekiwania na elektrowóz - 60 minut.
+
+UKŁAD TOROWY:
+Układ torowy stacji jest napisany z dokładnościa co do rozjazdu. 
+Został trochę wyprostowany na potrzeby programu.
+Widok na układ torów od strony budynku stacji.
+
+SKŁADY I LOKOMOTYWY:
+Lokomotywy, wagony oraz jednostki sa autentyczne na postawie obserwacji 
+własnych. Przewozy towarowe na tej trasie nie są już prowadzone.
+
+ROZKŁAD JAZDY:
+Stacja napisana na postawie elektronicznego rozkładu jazdy HAFAS z lata 2002.
+Obejmuje dni tygodnia od poniedziałku do piatku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Aby elektrowóz z lokomotywowni wjechał na stacje należy wybrać trasę do
+pierwszego punktu manewrowego od wjazdu pierwszego.
+EZT z Kędzierzyna-Kozla należy po przyjeździe odstawić na tor towarowy.
+
+AUTOR:
+Krzysztof Wadolny            nmwadoln@imim-pan.krakow.pl
+Przy pisaniu układu torowego stacji korzystałem z programu Pathfinder 1,1
+

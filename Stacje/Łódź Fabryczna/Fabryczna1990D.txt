@@ -1,0 +1,7 @@
+1 EC1
+2 PGNIG -nieczynna
+3 Ariadna - brak danych
+4,5 Łódź Widzew
+6 Polesie widzewskie
+Wersja w dni robocze
+peron 4 dobudowano później stąd brak go w rozkładzie

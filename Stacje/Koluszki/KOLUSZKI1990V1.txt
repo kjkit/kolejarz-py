@@ -1,0 +1,34 @@
+Stacja------> Koluszki
+Plan Stacji-> autentyczny na podstawie planu urządzeń srk i planu świetlnego i obserwacji własnych
+Rozkład-----> 1990/1992 według służbowych zeszytów 101,121,124,dodatki 2abcd, 4b, REJONOWY Łódź
+Wjazd-1---->Skierniewice,Kutno,Łowicz,warszawa,Terespol,Małaszewicze
+Wjazd-8 u góry---->Wagonownia i baza remontażowo montażowa,Bocznica Odlewni żeliwa(nieczynna),Jednostka wojskowa Regny(nieczynna) kilka razy do roku jeżdża tam wagony do naprawy na polecenie dyspozytora nie są ujęte w służbowym rozkładzie jazdy
+Wjazd-2---->CPN,baza magazynowo-przeładunkowa NAFTOBAZY obecnie PKN ORLEN
+Wjazd-3---->Słotwiny,Tomaszówmazowiecki,Drzewica,Radom,Skarżysko-kamienna,Idzikowice(połaczenie z CMK)
+Wjazd-4---->praktycznie tylko przyjazdy EN57 z Łodzi Fabr i niektóre towarowe
+Wjazd-5---->Piotrków trybunalski,Radomsko,Częstochowa,Gliwice,Katowice,Kraków,Zabrzeg Czarnolesie,Praga,Budapeszt
+Wjazd-6---->Gałkówek, Łódź Kaliska-lokomotywownia,Łódź Olechów-stacja rozrządowa,lokomotywownia,postój
+            pustych EZT ,Zgierz,Kutno,Płock,Bydgoszcz,Gdańsk,Poznań,Rzepin,Sieradz,ostrów wielkopolski
+            Franfurkt n/Odrą,Wrocław,
+ZMIANY ----> pozyskano dodatek 2A i są już pociagi międzynarodowe
+Perony podane orientacyjnie
+z powodu braku zeszytu 104 godziny odjazdu pociągów służbowych z na olechów podane są w przybliżeniu
+z powodu braku zeszytu 108 nie ma pociągów kolonijnych
+JEŚLI MA KTOŚ SKANY 108,104 TO NIECH SIĘ ZE MNĄ PODZIELI
+WTEDY GRA BĘDZIE BARDZIEJ CIEKAWA
+nie mniej jednak natężenie ruchu jest dużo większe niż w 21 wieku
+niektore pociągi towarowe mają identyczne godziny odjazdu tzn. są
+położone na jednej trasie przy rozstrzyganiu dylematu który pociąg wpisać kierowałem się
+długością trasy wykorzystując zeszyty 122,134,126,222,223,225,321,421,521,523,524
+pociągi towarowe zaczynające bieg w koluszkach mogły być uruchamiane ze słotwin
+,wtedy nie było trzeciej cyfry 0 (nie dotyczy to pociągu z/do stawian )
+według wszystkich zeszytów mogły kończyć bieg tylko w Słotwinach natomiast
+w zeszycie 124 mogły także w koluszkach
+relacje do węglińca, baby-brzeg dolny,-katowice-głowno wynikają z załacznika
+do dodatku 4b: wykaz tras przewozu materiałów szczególnie niebezpiecznych
+do działania symulacji wymagane są tekstury :
+http://kolejarz.wz.cz/Kolejarz/sklad-stanic/tabor-08_2006.zip
+ w przyszłości :
+http://szndm.ovh.org/
+KONTAKT:
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com

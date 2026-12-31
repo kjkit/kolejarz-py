@@ -1,0 +1,33 @@
+------------------OGÓLNE----------------------------------------------------------
+Stacja: Słupsk
+Rozkład:osobowe na podstawie Rejonowego RJP 2002
+	towarowe na podstawie informacji od Rafała Moszczyńskiego i Michała Marcinowicza
+Schemat stacji: na podstawie obserwacji
+Składy: na podstawie dodatku 2b,2c,2d do SRJ 
+-----------------WYJAZDY/WJAZDY---------------------------------------------------
+Linie jednotorowe zelektryfikowane:
+nr 1: kierunek Lębork, Gdynia;
+nr 2: kierunek Ustka;
+nr 3: kierunek Sławno, Koszalin, Szczecin;
+Linia jednotorowe niezelektryfikowana:
+nr 4: kierunek Miastko, Szczecinek;
+----------LOKOMOTYWOWNIA-----------------------------------------------------------
+Najbliższa lokomotywownia: Gdynia (CM Gdynia)
+Czas oczekiwania na przyjazd lokomotywy: 90 minut.
+Czas naprawy lokomotywy: 45 minut
+----------DODATKOWE INFORMACJE-----------------------------------------------------
+Poc.10942 o 5:53 z Gdyni prowadzi loki EU07+SM42+SM42+ET22 po tankowaniu i wracają,
+gdy skończy się paliwo poc.10940 o 12:43. (nie uwzglednione w grze - brak opcji).
+W grze loki trzeba zamawiać z lokomotywowni w Gdyni na poczatku gry. Oprócz EU07 
+CM Gdynia (rezerwowa) wszystkie sa niezbedne. Cztery SM42 prowadza lokalne pociagi
+towarowe,jedna manewrowa. Pociagi towarowe zdawcze nie wszystkie kursuja codziennie,
+dlatego potrzebne sa dwie dodatkowe lokomotywy SM42.
+Loki nocują pod gołym niebem. Istniejaca dawniej lokomotywownia zostala zlikwidowana.
+---------------------AUTOR---------------------------------------------------------
+Marek Junklewicz - marekjj@poczt.onet.pl
+wspólpraca:
+Grzegorz Mikosz - dyga3@wp.pl
+Rafała Moszczyński
+Dziękuję Grzegorzowi i Rafałowi za pomoc przy budowie rozkładu
+oraz cenne uwagi na temat stacji.
+==================================================================================

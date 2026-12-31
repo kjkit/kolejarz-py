@@ -1,0 +1,18 @@
+Granowo 2003
+
+Układ torowy taki jak w rzeczywistości.
+Rozkład jazdy pociągów osobowych rzeczywisty.
+Rozkład jazdy pociągów towarowych fikcyjny.
+Składy i ich obiegi podobne do rzeczywistości.
+
+Najbliższa lokomotywownia - Grodzisk Wlkp.
+
+
+Przy tworzeniu stacji pomogły:
+StationInfo 1.0
+Edytor dla Kolejarza 2.35
+PathFinder 2.0
+
+Wszelkie uwagi:
+Maciej Szczeszek 
+szczechy@box43.pl

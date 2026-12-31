@@ -1,0 +1,43 @@
+------------------OGÓLNE----------------------------------------------------------
+Stacja: Słupsk
+Rozkład:
+-osobowe na podstawie Rejonowego RJP 2003
+-towarowe na podstawie informacji od Rafała Moszczyńskiego i Michała Marcinowicza,
+na rok 2002. W celu płynności rozkładu musiałem niektóre godziny poprawić +/-,
+aby nie kolidowały z osobowymi.
+
+Schemat stacji: na podstawie obserwacji.
+
+Składy: na podstawie dodatku 2b,2c,2d do SRJ wraz z dostępnymi uaktualnieniami.
+Najświeższe zmiany loków (kilka EP07, zamiast EU07) na podstawie strony Henryka Gwardaka.
+Z informacji o zawieszeniach zdjęty wieczorny pociąg do/z Szczecinka.
+-----------------WYJAZDY/WJAZDY---------------------------------------------------
+Linie jednotorowe zelektryfikowane:
+nr 1: kierunek Lębork, Gdynia;
+nr 2: kierunek Ustka;
+nr 3: kierunek Sławno, Koszalin, Szczecin;
+Linia jednotorowe niezelektryfikowana:
+nr 4: kierunek Miastko, Szczecinek;
+----------LOKOMOTYWOWNIA-----------------------------------------------------------
+Najbliższa lokom.: Gdynia (CM Gdynia)
+Czas oczekiwania na przyjazd lokomotywy: 90 minut.
+Czas naprawy lokomotywy: 45 minut
+----------DODATKOWE INFORMACJE-----------------------------------------------------
+Loki podsylane sa poc.LPEc058421 o 5:29 z Gdyni, a wracaja poc.LPEc085420
+o 18:45 (nie uwzglednione w grze - brak opcji). Oprócz tego wysylane sa SM42 do 
+tankowania w Gdyni.
+W grze loki trzeba zamawiać z lokomotywowni w Gdyni na poczatku gry. Oprócz EU07 
+CM Gdynia (rezerwowa) wszystkie sa niezbedne. Dwie SM42 prowadza lokalne pociagi
+towarowe,jedna manewrowa. Pociagi towarowe zdawcze nie wszystkie kursuja codziennie,
+dlatego potrzebne sa cztery lokomotywy SM42.
+Loki nocują pod gołym niebem. Istniejaca dawniej lokomotywownia zostala zlikwidowana.
+Pociągi w ikerunku Ustki odjeżdżają z peronu 2 górna krawęź, a do Szczecinka z 1 
+dolna krawędź. Czasmi z braku miejsca podstawia się dwa składy na ten sam tor.
+---------------------AUTOR---------------------------------------------------------
+Marek Junklewicz - marekjj@poczt.onet.pl
+wspólpraca:
+Grzegorz Mikosz - dyga3@wp.pl
+Rafał Moszczyński
+Dziękuję Grzegorzowi i Rafałowi za pomoc przy budowie rozkładu
+oraz cenne uwagi na temat stacji.
+=============================================================

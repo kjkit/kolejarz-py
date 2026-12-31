@@ -1,0 +1,45 @@
+           SUCHA BESKIDZKA dla KOLEJARZa wersja 1.63
+
+Sucha Beskidzka jest stacją położoną na linii Kraków Płaszów-Zakopane.
+
+WYJAZDY:
+1-kierunek Kraków Płaszów
+2-kierunek Zakopane
+3-kierunek Żywiec
+
+LOKOMOTYWOWNIA:
+Na potrzeby gry lokomotywownia jest w miejscu hali napraw EZT. 
+W Suchej Beskidzkiej lokomotywownia została zlikwidowana w 1975, 
+a na jej miejscu jest hala napraw EZT (EN71, EN57 oraz ED72).
+Najbliższa lokomotywownia znajduje sie w Krakowie Płaszowie.
+Czas zamówienia: 10 minut
+
+UKŁAD TOROWY:
+Układ torów przedstawiony z dokładnością co do rozjazdu.
+Widok na układ torów od strony budynku stacji.
+Przy dolnym torze niezelektryfikowanym
+znajduje się plac wyładowczy.
+
+SKŁADY I LOKOMOTYWY:
+Na podstawie własnych obserwacji.
+Obiegi składów EZT na podstawie dodatku 2D.
+
+ROZKŁAD JAZDY:
+Na podstawie Komputerowego Rozkładu Jazdy Pociągów HAFAS
+z zimy 2006 oraz dodatków 2D i 4B do WRJPT.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Dolny tor przy peronie 1 nie jest wykorzystywany do przyjmowania 
+pociągów i służy jako tor postojowy dla EZT.
+Wagony towarowe odczepione od obu pociągów zdawczych należy 
+odstawić na tor towarowy przy placu wyładowczym.
+Czas do zmiany kierunku jazdy jest bardzo krótki 
+i trzeba się spieszyć by odczepić i zaczepić elektrowóz.
+
+AUTOR:
+Krzysztof Wądolny       nmwadoln@imim-pan.krakow.pl
+
+PODZIEKOWANIA:
+Bardzo dziekuję Panu mgr inż. Rafałowi Pająkowi z centrali PKP Cargo w Krakowie,
+za udostępnienie rozkładów pociągów towarowych oraz Pawłowi Okrzesikowi za
+przesłanie mnie podanych rozkładów jazdy pociągów towarowych.

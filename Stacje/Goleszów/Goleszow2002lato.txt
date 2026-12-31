@@ -1,0 +1,38 @@
+                  GOLESZÓW dla Kolejarza 1.63
+
+WYJAZD:
+1-kierunek Bielsko-Biała
+2-kierunek Cieszyn
+3-kierunek Wisła Głębce
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znaduje sie w Czechowicach Dziedzicach. 
+Czas oczekiwania na elektrowóz - 50 minut.
+
+UKŁAD TOROWY:
+Układ torowy stacji jest napisany z dokładnościa co do rozjazdu,
+choć tory zostały wyprostowane w kierunku wyjazdu pierwszego. 
+Perony maja szerokość około dwóch metrów, gdyż zaniechano budowy nowych.
+Widok na układ torów od strony budynku stacji.
+Litery BS oznaczają budynek stacji.
+Litery RM oznaczają krótką rampe wyładowczą.
+Litera P oznacza posterunek manewrowy.
+
+SKŁADY I LOKOMOTYWY:
+Lokomotywy, wagony oraz jednostki sa autentyczne na postawie obserwacji 
+własnych tylko dla pociagów jadacych z i w kierunku Wisły Głębce.
+
+ROZKŁAD JAZDY:
+Stacja napisana na postawie elektronicznego rozkładu jazdy HAFAS z lata 2002.
+Rozkład pociagów towarowych zgodny z dodatkiem 4B z roku 2002.
+Obejmuje dni tygodnia od poniedziałku do piatku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+EZT z pociagu 371 należy po przyjeździe przetoczyć na tor towarowy powyżej peronu 3.
+Aby elektrowóz z lokomotywowni wjechał na stacje należy wybrać trasę do 
+pierwszego punktu manewrowego od wjazdu. 
+
+AUTOR:
+Krzysztof Wadolny            nmwadoln@imim-pan.krakow.pl
+Przy pisaniu układu torowego stacji korzystałem z programu Pathfinder 1,1
+

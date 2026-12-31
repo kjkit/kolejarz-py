@@ -1,0 +1,23 @@
+Stacja------> Rokiciny
+Plan Stacji-> obserwacje własne
+Rozkład----->   SRJ poc pasażerskich zeszyt 101,161,361 SRJ poc tw zeszyt 171  SRJ lok luzem 180 z roku 2004
+Wyjazd-1---->Koluszki Łódź Warszawa
+Wyjazd-2---->Piotrków trybunalski Częstochowa Katowice  
+Stacja Rokiciny była ważną stacją do momentu wybudowania linii kolejowej z Koluszek do Łodzi - kursowały stąd powozy konne
+
+
+Ruch
+-towarowy i pasażerski znaczny
+-godziny odjazdu pociągów są dokładne
+-jedna nastawnia
+-zestawienia na podstawie własnych obserwacji i wzięte z mojej Symulacji koluszek
+-w przypadku nieścisłości natury logicznej -  pokrywanie się godzin odjazdów w tym
+samym kierunku zwlaszcza pociągów dodatkowych do rzeczywistego czasu odjazdu  takowych dodałem
+jedną minutę
+Autor Adam Sosnowski
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com
+w rzeczywistości torów jest więcej , ale są zarośnięte i nie używane w symulatorze jak i w rzeczywistości
+Wykorzystano  programy EDK i Pathfinder i Eroz
+w planach mam wersje z rozkładami 1980,1987,1988,2001
+innych symulacji na razie nie przewiduję
+pozdrawiam wszystkich miłośników Kolejarza

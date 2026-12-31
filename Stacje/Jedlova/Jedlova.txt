@@ -1,0 +1,17 @@
+Stanice Jedlová leží na trati 081 Děčín-Benešov n/Ploučnicí-Rumburk
+                                  -Česká Lípa
+Začíná tu trať 080 Jedlová-Bakov nad Jizerou. 
+
+Výjezd 1: Mlýny, Benešov nad Ploučnicí, Děčín
+Výjezd 2: Svor, Česká Lípa, Doksy, Bakov nad Jizerou
+Výjezd 3: Chřibská, Rybniště, Rumburk
+
+Ve stanici není depo, objednaná lokomotiva přijede z České Lípy za 60 minut.
+Nákladní vlaky jezdí většinou do Jedlové s postrkem a postrk se vrací.
+Ve skutečnosti ještě vlaky z Jedlové směrem va Svor jezdí s nezavěšeným
+postrkem do km 68,5 odkud se postrk vrací.
+Použitý grafikon 2003.
+
+
+Jindřich Čížek
+jindrcizek@quick.cz

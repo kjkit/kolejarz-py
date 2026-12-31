@@ -1,0 +1,29 @@
+Stacja: Międzychód 1932
+Autor: Tomasz Kossowski
+e-mail: tkoss@main.amu.edu.pl
+Rozkład jazdy: 1932
+
+Data utworzenia: 28-02-2004.
+
+Wersja dla Kolejarza 1.61.
+
+Stacja Międzychód była stacją węzłową dla kilku niezelektryfikowanych
+drugorzędnych linii, oraz stacją graniczną. Układ torowisk jest oddany w 100%.
+Rozkład jazdy osobowych i towarowych odpowiadał rzeczywistości. Składy pociągów osobowych
+są oddane wiernie, a towarowych są moją fantazją. Poprawne są też obiegi parowozów.
+Szopa miała miejsce  dla 2 loków.
+
+Wyjazdy: (1) Poznań Gł. - przez Rokietnicę, (2) Landsberg Warthe i Meseritz - rozgałęzienie
+tych linii znajduje się 8 km dalej, (3) Szamotuły, (4) Zbąszyń. Wyjazd (2) był obsługiwany tylko
+przez drezynę Korpusu Ochrony Pogranicza - nie wprowadzono do rozkładu.
+
+Dane o pociagach oraz ich składach zaczerpnięto z:
+1. Urzędowy Rozkład Jazdy Pociągów 1932/1933,
+2. Służbowy Rozkład Jazdy Pociągów 1932/1933 dla Dyrekcji P.K.P. w Poznaniu
+3. Plan Zestaiwenia i Obiegu Składów Pociągów dla Dyrekcji P.K.P. w Poznaniu
+Materiały te są dostępne w Bibliotece Głównej UAM w Poznaniu
+
+Wykorzystano:
+Kostka dla Kolejarza 0.9.1.1 oraz PathFinder 2.0.
+
+W przygotowaniu

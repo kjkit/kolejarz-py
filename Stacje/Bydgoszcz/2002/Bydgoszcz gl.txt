@@ -1,0 +1,358 @@
+Stacja Bydgoszcz Główna 2002 dla Kolejarza
+
+Autor Adam Kilian
+Uwagi i opinie: 1kiler@wp.pl
+Stacja wykonana przy pomocy programów: Pathfinder, Edytor, StationInfo.
+Proszę o dokładne zapoznanie się z treścią.
+
+------------------------------------------------------------------------------------------------
+
+O SCHEMACIE STACJI
+
+Schemat jest zgodny z rzeczywistością w około 90% z racji tego, że stacja musiała być trochę 
+"wyprostowana". Stacja posiada trochę niewłaściwe proporcje, gdyż zależało mi na tym aby możliwa 
+była gra w rozdzielczości 800x600. Również możliwości techniczne Kolejarza nie pozwalały na wykonanie 
+jej w 100%. 
+
+OPIS SKRÓTÓW
+PK - punkt kontrolny EZT;
+
+------------------------------------------------------------------------------------------------
+
+UPROSZCZENIA 
+
+Z powodów technicznych musiałem tu trochę oszukać.
+
+# Dojazd z peronów 1,2,3 do wyjazdu nr.1 wygląda inaczej niż u mnie, gdyż jest zlokalizowany 
+  znacznie dalej od stacji.Na stacji musiał być więc zrobiłem to w taki sposób jaki widać.
+
+# Torów koło lokomotywowni jest troszeczkę więcej niż na schemacie .
+
+# Trochę inaczej wygląda PK i 4 tory postojowe dla wagonów. Otóż wszystko leży na łuku(do dołu)
+  i jest znacznie dłuższe niż szersze. Układ torów i zwrotnic został jednak zachowany.
+
+------------------------------------------------------------------------------------------------
+
+WJAZDY/WYJAZDY
+
+Na stacji są następujące wjazdy i wyjazdy:
+- 1 - kierunki Inowrocław, Gniezno, Zduńska Wola Karsznice, Poznań, Wrocław, Śląsk;
+- 2 - kierunki Piła, Krzyż, Szczecin, Kołobrzeg, Kostrzyn;
+- 3 - kierunki Toruń, Kutno, Łódź, Warszawa, Lublin, Chełm, Kraków. Możłiwy jest również dojazd 
+do Inowrocławia oraz do górnego śląska. Pociągi na stacji Bydgoszcz Wsch. wjeżdżają na magisralę 
+Węglową i na stacji Nowa Wieś Wielka są już na tym samym szlaku, który  prowadzi z wjazdu i
+ wyjazdu nr 1.
+- 4 - kierunki Laskowice Pomorskie, Tczew, Gdańsk, Gdynia, Chojnice, Wierzchucin, Brodnica;
+- 5 - kierunki Kcynia, Szubin;
+
+Pociągi z wjazdów 1,2,5 pojawiają się z 2 minutowym wyprzedzeniem, natomiast z 3,4 z 3 minutowym.
+
+-------------------------------------------------------------------------------------------------
+
+PERONY
+
+nr 1 - z tego peronu wyprawiane są dalekobieżne pociągi zaczynające bieg w Bydgoszczy takie jak 
+Ex 5106 "Kujawiak" oraz 57113 Bydgoszcz Gł - Świnoujście, oraz osbowe do Piły, Torunia;
+
+nr 2 - na górną krawędź peronu wjeżdżają pociągi przelotowe jadące z kierunku 2.
+Pociągi kończące i zaczynające bieg przy peronie 2 przeważnie korzystają z dolnej krawędzi peronu,
+choć nie jest to regułą. 
+
+nr 3 - zatrzymują się tam pociągi przelotowe jadące z kierunków 3, 4 oraz kończą i zaczynają bieg 
+niektóre pociągi;
+
+nr 4 - zatrzymują się tam pociągi przelotowe jadące z kierunku 1  oraz kończą i zaczynają bieg 
+niektóre pociągi;
+
+nr 5 - pociągi dalekobieżne jadące z kierunku 4 zatrzymują się przy dolnej krawędzi, przy dolnej
+krawędzi kończą też bieg następujące pociągi osobowe:
+
+ pociąg nr 9020 przyjazd 5:13    (Tuchola)
+ pociąg nr 20224 przyjazd 10:56  (Laskowice Pomorskie)
+ pociąg nr 90224 przyjazd 17:50  (Chojnice)
+
+Wszystkie pozostałe pociągi kończą bieg przy górnej krawędzi peronu 5.
+Żaden pociąg nie rozpoczyna biegu z dolnej krawędzi peronu 5.
+
+nr 6 - jest to w rzeczywistości peron nr 3a (przedłużenie peronu 3) i aby się nie myliło nazwałem go nr 6.
+Z tego peronu przeważnie wyprawiane są pociągi prowadzone trakcją spalinową czyli pociągi do Chojnic, 
+Wierzchucina, Brodnicy.
+
+nr 7 - jest to w rzeczywistości peron nr 4a (przedłużenie peronu 4) i aby się nie myliło nazwałem go nr 7.
+Jeżeli chodzi o pociągi przyjmowane i odprawiane to podobnie jak przy peronie 6.
+
+Oczywiście w przypadku opóźnienia choćby jednego pociągu  wszystko ulega zmianie.
+
+-------------------------------------------------------------------------------------------------
+
+PUNKT KONTROLNY DLA EZT
+
+Punkt kontrolny dla EZT to 5 najbardziej wysuniętych na prawo torów postojowych.
+Na drugim torze od góry znajduje się kanał rewizyjny ze wszystkimi urządzeniami potrzebnymi do
+przeprowadzenia przeglądu kontrolnego.
+Pozostałe tory służą do postoju jednostek EN57.
+
+-------------------------------------------------------------------------------------------------
+
+TORY POSTOJOWE
+
+Tory postojowe z numerem 1 to w rzeczywistości mała szopa gdzie stacjonują 2 drezyny . 
+
+Na wszystkich pozostałych torach postojowych możemy ustawiać wagony osobowe przestrzegając 
+następujących zasad:
+
+-na dwóch (w zasadzie trzech) torach postojowych za peronem 3 znajduje się stanowisko 
+elektrycznego ogrzewania wagonów(niebieski wagonik); pojemność tych torów nie jest duża dlatego 
+powinniśmy się ograniczyć do ustawiania tam krótkich składów osobowych i pospiesznych 
+( 5,6 wagonów lub Bhp +2,3 wagony);
+
+-trzy tory postojowe obok peronu 1 mogą pomieścić składy około 10-cio wagonowe,(rzadko używane)
+
+-pięć niezelektryfikowanych torów postojowych po prawej stonie peronów przeważnie służy do postoju
+wagonów rezerwowych ;
+# pierwszy tor od góry może pomieścić 2xBHP lub kilka wagonów osobowych;
+# drugi tor może pomieścić jedynie 2 wagony osobowe;
+# trzeci tor może pomieścić większą liczbę wagonów(6,7);
+# pozostałe dwa tory mogą pomieścić więcej wagonów(6-9);
+
+-Na tor pomiędzy peronami 7 i 6 ustawiane są pociągi osobowe do/z Chojnic, Brodnicy, Wierzchucina;
+Mogą one pomieścić średniej długości składy (Bhp+ 3 wagony lub 5,6 wagonów);
+
+- cztery tory obok Punktu Kontrolnego służą do postoju długich składów pospiesznych i osobowych;
+# na torze postojowym niezelektryfikowanym znajduje się jakieś pomost z lampami jakieś beczki 
+i rury .Powiem szczerze że nie wiem co to jest.
+# na drugim torze od góry znajduje się myjnia ;
+# pozostałe tory są zwykłymi torami postojowymi;
+Wszystkie tory są bardzo pojemne i ustawiane są na nich nawet po dwa składy(np. Wieniawski i BHP);
+
+-------------------------------------------------------------------------------------------------
+
+TORY TOWAROWE
+
+Na torze obok PK znajduje się specjalna suwnica do ręcznego mycia wagonów osobowych i do innych
+celów. Jest ona własnością firmy KZU (Kolejowe Zakłady Usługowe);
+
+Na trzech torach towarowych stoją jakieś stare wagony towarowe.
+
+Na torze obok peronu 5 zwykle stoją lokomotywy SU45 z CM Gdynia po przyprowadzeniu swoich składów
+lub stoją pociągi do Szubina, Kcyni, Chojnic, Wierzchucina;
+
+-------------------------------------------------------------------------------------------------
+   
+LOKOMOTYWOWNIA
+
+Czas naprawy lokomotywy 60 min.
+Czas od zamówienia 5min.
+Jednocześnie naprawianych jest 5 lokomotyw.
+
+-------------------------------------------------------------------------------------------------
+
+Punkt postojowy dla lokomotyw obok peronu 2 służy do postoju EU07 warszawskich, lubelskich i 
+łódzkich;
+
+-------------------------------------------------------------------------------------------------
+
+TORY NALEŻĄCE DO PESA BYDGOSZCZ	
+
+Na schemacie uwzględniłem tory należące do PESA(dawne ZNTK).
+Są to niezelektryfikowane toru po prawej stronie peronu 5.
+
+-------------------------------------------------------------------------------------------------
+
+
+ROZKŁAD JAZDY 2002 (06.01.2002-14.12.2002)
+
+Przy tworzeniu stacji korzystałem z rozkładu ze strony www.pkp.pl, Srjp.
+Stacja zawiera wszystkie(chyba) pociągi osobowe zawarte w tych rozkładach.
+Pociągi towarowe, sieciowe, robocze są wytworem mojej wyobraźni ale chyba w granicach 
+zdrowego rozsądku.
+Informacje o pociągach Pocztowo-bagażowych i z wagonami do/z ZNTK zaczerpnąłem z dodatku 2b.
+Wszystkie składy są zgodne z rzeczywistością ,przy ich ustalaniu korzystałem z dodatku 2b/c/d
+oraz z własnych obserwacji.
+Obiegi wagonów osobowych i EZT są zgodne z rzeczywistością.
+Obsługa trakcyjna jest taka jak w rzeczywistości.
+Pomimo że w dodatku 2b/c nie ma nic o ET22 z CM Bydgoszcz a w rzeczywistości one kursują 
+dlatego u mnie są one uwzględnione.
+Obiegi lokomotyw są troszeczkę naciągane.Nie udało mi się dotrzeć do czgokolwiek w tym temacie.
+
+-------------------------------------------------------------------------------------------------
+
+INFORMACJE O PROWADZONYM RUCHU NA STACJI
+
+Przedstawię tu informacje, które mogą przydać się podczas gry.
+
+- Manewry na stacji wykonuje jedna lokomotywa SM42;
+- po włączeniu gry proponuję poustawiać pociągi w następujący sposób:
+  # pociągi :
+    - "Wieniawski"
+    - "Szklarka"
+    -  5130 do Łodzi
+    -  54100 do Katowic
+    -  30120 do Olsztyna
+  ustawiamy na torach postojowych obok Punktu Kontrolnego;
+  # pociągi
+    - 20206 do Zakopanego
+    - 11720 do Kcyni/Szubina
+    - 57423 do Piły
+  ustawiamy na torach obok peronu 3;
+  # pociąg
+    - "Kujawiak"
+  ustawiamy przy peronie 1;
+  # pociąg
+    - 57425 do Piły(EZT) 
+  ustawiamy na kanale rewizyjnym
+  # MV15 ustawiamy na tory postojowe nr 1;
+Takie ustawienie jest w bardzo dużym stopniu zgodne z rzeczywistością .
+Pociąg do Zakopanego zawsze jest ustawiany na torach obok peronu 1.
+Są tam również ustawiane pociągi osobowe do Piły.
+Pociągi dalekobieżne są ustawiane albo na torach obok PK albo na torach obok peronu 1.
+Z tym że obok peronu 1 są ustawiane stosunkowo rzadko.
+Wagony od pociągów osobowych do Kcyni, Szubina są ustawiane przeważnie na torach obok PK.
+Wagony od pociągów osobowych do Wierzchucina, Chojnic, Brodnicy są ustawiane albo na torach obok PK
+albo na torze pomiędzy peronami 6,7 lub od razu podstawiane na perony.
+Składy, które stoją na torze pomiędzy peronami 6,7 bardzo często są wyciągane z nich lokomtywami
+z którymi wyjeżdżają na szlak(SU45).Są one równierz tam wpychane przez te lokomotywy.
+Pociąg 11721 z Szubina po podłączeniu lokomotywy SU45 odstawiamy na tory towarowe powyżej peronu 5
+i potem podstawiamy na peron 5.
+Na tory postojowe obok PK składy są  wpychane i z nich wyciągane, oprócz pociagów które należy 
+podstawić na perony 6,7. 
+Składy są podstawiane na około 1 godzinę przed odjazdem.
+EZT są podstawiane na około 30 minut przed odjazdem.
+Drezyny wysyłamy z aktualnie pustych peronów.
+Do czyszczenia należy wysłać następujące wagony:
+ - wagony od "Powiśla"
+ - BHP od 11723 przyjazd 6:25
+ - skład pociągu 11725 przyjazd 9:40
+ - skład pociągu 90222 przyjazd 6:27
+ - składy pociągów dalekobieżnych
+Ponieważ na stacji jest tylko jedno miejsce elektrycznego ogrzewania wagónów w okresie zimowym
+po stacji "krąży" lokomotywa ET22, która ogrzewa składy.
+Lokomotywy które rozpoczynają bieg z peronów 1,2,3,4,5 w kierunku 1,2 dojeżdżają z lokomotywowni
+do peronów w sposób następujący:
+po wyjechaniu z lokomotywowni zatrzymują się w punkcie za torami towarowymi następnie jadą do 
+punktu który leży torze od wjazdu nr 1 , następnie wjeżdżają na peron 4( w rzeczywistości 
+zatrzymują się przed nim), potem dojeżdżają do punktu który leży na torzę do Wyjazdu nr 2 i z 
+tamtąd dojeżdżają do odpowiedniego peronu.
+W drugą stronę zasada obowiązuje ta sama. 
+
+Są podczas gry takie momenty gdy na stacji jest bardzo duży "kocioł" i trzeba mieć 
+obmyślony dobry plan działania.Taki plan potrzebny jest w godzinach 17:30 - 18:30.
+W rzeczywistości wyglądało to mniej więcej tak:
+ - pociągiem 20233 do Słupska zjeżdżamy do PK;
+ - do pociągu 1543 z Kutna podłączamy SM42 z lewej strony i ustawiamy na którymś z torów obok 
+   peronu 3.
+ - do pociągu 90224 z Chojnic podłączamy odpowiednią lokomotywę SU45 CM Bydgoszcz i 
+   przestawiamy skład na peron nr 6. Z tą lokomotywą pociąg odjeżdża ze stacji.
+ - pociąg 40144 do Włocławka podstawiamy na górną krawędź peronu 2;
+ - do pociąg 1507 "Kujawiak" z lewej strony podłaczamy SM42 i w jak najszybszym czasie wpychamy
+   na tory postojowe obok PK;
+ - po odczepieniu lokomotywy jak najszybciej wracamy do składu 57435 do Piły i podłaczamy się do 
+   niego;
+ - pociągiem 75426 z Piły możliwie szybko opuszczamy peron 1 i jedziemy do PK;
+ - pociąg 20233 podstawiamy na górną krawędź peronu 2;
+ - pociąg 1530 z Łodzi Kaliskiej przyjmujemy na peron 2.Odczepiamy lokomotywę ale pozostawiamy ją 
+   na razie przy składzie;
+ - pociąg 51104 przyjmujemy na peron 3 a lokomotywę przełączamy na drugi koniec składu;
+ - wyjeżdżamy lokomotywą SM42 razem z pociągiem 57435 do Piły i ustawiamy się w punkcie postojowym
+   leżącym na torach prowadzących do wyjazdu 2 i czekamy na pociąg 85504 z Kołobrzegu,następnie 
+   przestawiamy ten skład na peron 3 i podłączamy do pociągu 51104;
+ - odjeżdżamy lokomotywą EU07 od pociągu z Łodzi i jedziemy do lokomotywowni;
+ - odjeżdżamy składem do Piły od pociągu 51104 do Łodzi i podstawiamy go na peron 2;
+ - po odłączeniu SM42 od tego składu podczepiamy się do pociągu 1530 z Łodzi i wpychamy go 
+   na tory postojowe obok PK gdzie formujemy z niego nowy skład;
+ Jeżeli będziemy się tego trzymać wszystko brzebiegnie bardzo sprawnie i nie złapiemy zadnych 
+ opóźnień.
+ Oczywiście w przypadku opóźnienia chociaż jednego z tych pociągów wszystko ulega zmianie 
+ i robi się wielki bałagan.
+  
+ To co napisałem nie jest sztywną regułą jednak przeważnie jest wszystko robione tak jak napisałem.
+
+Przypominam że niektóre pociągi zmieniają na stacji kierunek jazdy.
+Po rozpoczęciu gry proponuję od razu zamówić ET22 i SM42 ponieważ pierwszy odjazd już o 0025.
+
+-------------------------------------------------------------------------------------------------
+
+KILKA INFORMACJI O STACJI BYDGOSZCZ
+
+Stacja Bydgoszcz Gł jest dużą stacją węzłową.
+Ruch osobowy jest dość spory, jeżeli chodzi o ruch towarowy to na samej stacji jest on mały .
+Na stacji znajduje się pięć niskich peronów oraz dwa tzw. perony oporowe.
+Perony numer 2,3,4,5 są częściowo zadaszone pozostałe nie.Dojście do peronów odbywa się 
+przejściem podziemnym z wyjątkiem peronu 1 na który można dostać się również z "ulicy".
+Hala główna dworca znajduje się tuż przed peronem 1. Między peronami 3 i 4 znajduje się tak jakby 
+drugi budynek dworca gdzie mieści się poczekalnia, Jednostka SOK, Poczta Polska, dyżurny ruchu,
+Posterunrk Rewizji Technicznej wagonów itp.
+Pomimo, że Stacja jest dość duża nie może się poszczycić zbyt dużą ilością wagonów osobowych.
+W Bydgoszczy jest kilka zestawów BHP(również starych Bip), kilka wagonów 1 klasy oraz 
+kilka wagonów 2 klasy, przeważnie dość starych (te z dwoma schodkami wejściwymi).Ogółem wszystkich
+wagonów jest około 35 sztuk.
+Bydgoszcz obsługuje następujące składy:
+ - 20206 do Zakopanego - 2 składy w obiegu; 
+ - 90323 do Brodnicy - 1 skład w obiegu;
+ - 30120 do Olsztyna - 1 skład w obiegu;
+ - Kcynia/Szubin/Wierzchucin - 3xB - 1 skład w obiegu;
+ - Kcynia - BHP - 1 skład w obiegu;
+ - 90223,9027,9029,90221 - BHP/BB - 3 składy w obiegu;
+Inne składy:
+ - Toruń/Kutno/Piła/Krzyż - Bdhpumn - Stacja Toruń - 3 składy w obiegu;
+ - "Wieniawski" - Stacja Lublin/Wars(Kraków) - 2 składy w obiegu;
+ - "Szklarka" - Stacja Gdynia - 3 składy w obiegu;
+ - 9022,9024 - BHP - Grudziądz - 1 skład w obiegu;
+ - 20124 - Gdynia - 1 skład w obiegu;
+ - 1530 - Łódź Kaliska - 1 skład w obiegu;
+ - 4025 - Poznań - 1 sklad w obiegu;
+ - "Kopernik" - W-wa Szczęśliwice - 1 skład w obiegu;
+ - "Kujawiak" - W-wa Grochów - 1 skład w obiegu;
+ - 45102 - Katowice - 1 skład w obiegu;
+ 
+W Bydgoszczy znajdują się dwie lokomotywownie. Pierwsza mieszcząca się na stacji, druga
+mieszcząca się obok p.o Bydgoszcz Bielawy nosząca nazwę Bydgoszcz Wsch.
+W pierwszej stacjonują przeważnie lokomotywy spalinowe serii SM/SU/SP 42, SM30, SU45, ST44, oraz
+ET22.
+Oto jak to się przedstawia ilościowo:
+ SU42 - 4szt.(518,527,528,535);
+ SP42 - 4Szt.(052,148,160,198);
+ Su45 - 14szt.(021,131,141,166,168,170,178,185,204,208,210,238,257,263);
+ SM42 - brak danych
+ ST44 - brak danych
+ ET22 - brak danych
+Na terenie lokomotywowni znajduje się również pomnik parowozu TKp1 - 46.
+W lokomotywowni Bydgoszcz Wsh. są utrzymywane lokomotywy kursujące magistralą węglową czyli:
+ - ET40
+ - ET42
+ - ET22
+  można spotkać też lokomotywę ET21;
+Do roku 2000 w Bydgoszczy również EU07 jednak zostały przedelegowane do innych ośrodków.
+Macierzystym punktem utrzymania jednostek EZT jest Toruń.
+Jest tam 5 ED72 oraz cała masa EN57 w tym jedna "dziwiętnastka" z czołem jak ED72.
+W Bydgoszczy można spotkać EN57 w następujących barwach:
+ - tradycyjnym czyli żółto-niebieskim;
+ - czerwono-żółtym takim jak w ED72;
+ - niebiesko-żółte malowane tak jak ED72;
+ - pomarańczowym; 
+ZPR Bydgoszcz dysponuje następującymi jednostkami :
+# EN57
+654,675,724,726,727,728,734,736,737,749,836,948,962,970,1154,1160,1163,1277,1280,1337,1339,1482,
+1557,1570,1574,1653,1762,1783,1786,1789,1790,1793,1794,1818,1819,1820,1821,1919 oraz wiele innych.  
+# ED72
+01,02,03,04,05;  
+
+Tuż obok stacji znajdują się zakłady PESA Bydgoszcz (dawne ZNTK), gdzie przeprowadza się 
+naprawy :
+ 
+ lokomotyw: 
+  - SU45
+  - ST44
+  - ST43
+  - SM48
+ jednostek EN57
+ wagonów:
+  - sypialnych 
+  - BHP
+  - Bdhpumn
+  - Z1,Z2
+  - 111A
+  - 112A
+
+
+Życzę przyjemnej zabawy.

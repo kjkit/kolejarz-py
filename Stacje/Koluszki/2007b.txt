@@ -1,0 +1,6 @@
+Stacja------> Koluszki
+Plan Stacji-> autentyczny na podstawie planu urządzeń srk i planu świetlnego i obserwacji własnych
+Rozkład-----> Wyciąg z elektronicznego wewnętrznego rozkłady jazdy pociagów (KWR moduł SKPZ)
+aktualizacja według czerwcowych poprawek za wyjatkiem skróconego pociagu towarowego z tomaszowa do łodzi olechowa (kursował po korekcie od koluszek)
+KONTAKT:
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com

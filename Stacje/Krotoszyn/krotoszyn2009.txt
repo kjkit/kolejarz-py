@@ -1,0 +1,86 @@
+WĘZEŁ KROTOSZYN - LATO 2009 ROK
+
+Stację i dworzec wraz z zadaszonymi peronami w stylu pruskim wybudowano
+w 1875 roku, gdy uruchomiono jednotorową linię Jarocin - Oleśnica.
+Oficjalne otwarcie nastąpiło 30.06.1875 roku. Następnie 01.10.1888 roku
+dobudowano dwutorową linię Leszno - Ostrów Wielkopolski.
+Podczas II wojny światowej (1943 r.) Niemcy wybudowali dwutorową trasę
+omijającą stację Krotoszyn (posterunek odgałęźny Osusz - Nastawnia Durzyn).
+Pierwszy dworzec istniał do lat siedemdziesiątych XX wieku. Później
+wybudowano nowy dworzec w stylu modernistycznym, który oddano do użytku
+15.09.1970 roku.
+24.09.1987 roku zelektryfikowano linię do Ostrowa Wielkopolskiego,
+a nastepnie do Jarocina i Oleśnicy. Po postawionych słupach na krótkim
+odcinku w stronę Leszna można przypuszczać, że planowano elektryfikację
+i tego odcinka, jednak zmiany gospodarczo - polityczne uniemożliwiły to.
+
+Warto także wspomnieć, że budynek dworca był także dworcem Krotoszyńskiej
+Kolei Dojazdowej (KKD). Powstała ona 15.05.1900 roku i trasa wiodła do Dobrzycy,
+a od 10.07.1900 roku do Kowalew/Pleszew PKP, od 01.01.1905 roku do Pleszew Miasto,
+od 01.01.1946 roku do Broniszewic. Niestety już 01.01.1972 roku zamknięto,
+a 01.01.1974 roku rozebrano linię Pleszew Miasto - Broniszewice.
+Taki sam los podzieliła linia Krotoszyn - Kowalew choć znacznie później,
+została zamknięta 30.11.1986 roku, a rozebrana 01.01.1990 roku. Ostatnio
+podpisano list intencyjny w celu odbudowy właśnie tego odcinka
+i uruchomienia kolejki! Do dzisiaj kursuje z krótką przerwą wąskotorówka
+tylko na linii Pleszew PKP - Pleszew Miasto.
+Na byłym peronie KKD w Krotoszynie stoi pomnik - pociąg wąskotorowy:
+Parowóz Px48 1764, wagon pocztowy i wagon osobowy.
+
+Na terenie stacji była kiedyś 6 stanowiskowa lokomotywownia.
+Obecnie jest to PKP Cargo S.A. Zakład Taboru w Ostrowie Wielkopolskim
+Sekcja Napraw Rewizyjnych Wagonów Towarowych w Krotoszynie (tzw. wagonownia).
+Znajduje się tu także jedyne w Polsce Centrum Logistyczne AVV prowadzące gospdarkę
+częściami do wagonów towarowych w ruchu międzynarodowym.
+
+W symulatorze Kolejarz ująłem cały węzeł krotoszyński, dlatego jest
+posterunek odgałęźny Osusz i nastawnia Durzyn, która obecnie leży w granicach
+administracyjnych miasta. Nastawnia Durzyn w rzeczywistości leży w poprzek
+do stacji Krotoszyn, ale ponieważ program na to nie pozwala umieściłem ją
+poziomo. Ponadto tor kolei wąskotorowei jest obecnie tylko pod składem - pomnikiem,
+a ponieważ Kolejarz nie umożliwiatego tak zaprezentować graficznie musi być
+połączony z resztą torów normalnotorowych.
+
+Obecnie żadna z bocznic nie jest używana w Krotoszynie, oprócz bocznicy
+do elewatora. Dla urozmaicenia gry uruchomiłem wszystkie.
+
+Odzwierciedlenie torowiska w 90%. Rozkład jazdy pociągów pasażerskich
+oryginalny, poza pociągiem relacji: Leszno - Leszno nr 7743 „Parowozem
+przez Wielkopolskę”, Jelenia Góra - Hel nr 65100 „Kolonijny”
+i Hel - Jelenia Góra nr 56101 „Kolonijny”.
+Rozkład jazdy pociągów towarowych fikcyjny.
+
+Wyświetlanie PERONÓW - Opcje/Ustawienia/Kolory/Zaznaczamy - Wyświetlaj
+rysunek jako tło dla schematu stacji.
+
+Stacja podlega do Lokomotywowni Ostrów Wielkopolski.
+
+Kierunki:
+1. Oleśnica, Wrocław, Jelenia Góra, Katowice - kierunek południowy
+2. Bocznica Gs „Samopomoc Chłopska”/ P.P.-H. „Ewa” - kierunek południowo - zachodni
+3. Leszno, Głogów - kierunek zachodni
+4. PKP Cargo Wagonownia Krotoszyn - kierunek północny
+5. Jarocin, Poznań - kierunek północny
+6. Bocznica Przedsiębiorstwa Ceramiki Budowlanej „Cerabud” S.A. - 
+   kierunek zachodnio - północny
+7. Ostrów Wielkopolski, Kalisz, Łódź Kaliska, Warszawa - kierunek wschodni
+8. Bocznica Elewatora zbożowego P.P.-U.-H. ARKOPAW
+
+Opis skrótów:
+B - bocznice z rampami
+KKD - Krotoszyńska Kolei Dojazdowa
+Ł - ładowania
+N - nastawnia
+ND - Nastawnia Durzyn
+PCW - PKP Cargo Wagonownia
+POO - posterunek odgałęźny Osusz
+
+
+Życzę miłej zabawy!
+
+Autor: Szymon Woelke
+graf_pol@poczta.onet.pl
+
+Stacja została stworzona 2009-03-04 przy pomocy programu EdyTorTor 1.01,
+PathFinder 2.0. i eRozkład 0.72.
+

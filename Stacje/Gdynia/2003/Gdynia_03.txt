@@ -1,0 +1,153 @@
+		___________________________________
+
+			 GDYNIA GŁÓWNA OSOBOWA
+		___________________________________
+
+Duża stacja węzłowa. Z niej rozpoczyna bieg dużo ekspresów i pociągów pospiesznych - dziennych i
+nocnych. W Kolejarzu obejmuje wszystkie pociągi pasażerskie (w tym SKM). 
+		
+		__________________________________
+
+			   ROZKŁAD 2003
+		__________________________________
+
+*Rozkład jest oparty na okresie letnim (19 VI - 1 IX). 
+*Składy oparte są na dokładnym dniu, a mianowicie na piątku (kiedy to kilka pociągów ma parę
+wagonów więcej).
+*Obiegi i składy pociągów dalekobieżnych według dodatku 2b do SRJP 02/03 z uwględnieniem poprawek do SRJP.
+*Obiegi i składy EZT wg danych ZPR Gdynia i Bydgoszcz
+*Rzeczą nieprawidłową są dwie lokomotywy (SM42 + SP42) dołączane do składu nr 93123 (o. 9:36) na
+Hel. Nie znalazłem żadnego innego sposobu, aby os/pos 51504 (Hel - Łódź Kaliska p 14:18) przyjeżdżał
+z lokomotywą spalinową (SP42) z Helu. Wcześniej, pociąg ten przyjeżdżał z EU07a CM Gdynia, gdyż żaden
+lok do tego pociągu nie był zdefiniowany. SMrodek wraca później z jednym osobowym.
+	
+		__________________________________
+
+			      STACJA
+		__________________________________
+
+Stacja jest uproszczona, nieznacznie zmieniona do poprzedniej wersji:
+*dojazd od torów postojowych do lokomotywowni Gdynia Grabówek, loki jadą tamtędy po odstawieniu
+składu na Gdyni Postojowej
+*na schemacie stacji (podobnie jak w Warszawie Zachodniej) widoczne są "punkty SBL" w postaci
+strzałek. Są w miejscu stacji Gdynia Stocznia SKM, której ze względów technicznych nie da się
+umieścić na schemacie. W przypadku opóźnienia jednego SKM-u te punkty ułatwiają zachowanie
+płynności jazdy.
+
+*autokuszety stacjonują na torach postojowych u góry stacji
+*wagony pocztowe stacjonują na drugich torach postojowych od góry stacji
+*wymagana rozdzielczość to 1024x768 (chociaż na 800x600 też da się grać, ale ledwo widać całą stację)
+*wjazdy/wyjazdy:
+- nr 1 - Gdańsk, Malbork, Warszawa
+- nr 2 - SKM kier. Gdańsk Główny
+- nr 3 - Kościerzyna, Kartuzy
+- nr 4 - SKM kier. Wejherowo (w czasie dużego natężenia ruchu służy też jako wjazd dla pociągów
+dalekobieżnych z kierunku Słupska)
+- nr 5 - Słupsk, Koszalin, Szczecin
+- nr 6 - Gdynia Port
+- nr 7 - wjazd z Gdynii Portu
+- nr 8 - Gdynia Port
+		
+		____________________________________________
+
+		  KWESTIA WYJAZDU NR 5 NA SŁUPSK,KOSZALIN:	
+		____________________________________________
+
+Rozkład jazdy przewiduje minimum 5, maksimum 8 minut na przejazd z Gdyni Głównej do Chylonii,
+ale czasem pociągi wyjeżdżają w tym kierunku w odstępie 3 minut. Po drodze są ustawione semafory
+blokady liniowej, ale ich nie uwzględniłem, ponieważ fałszywie skróciłby się w grze czas zwolnienia
+wyjazdu. Zatem pociąg jadący 3 minuty po poprzednim zostaje opóźniony o 1-2 minuty (w rzeczywistości
+jedzie on zgodnie z rozkładem). W czasach największego natężęnia ruchu pociągi jadąće od Chylonii
+są kierowane na tory SKM i na Gdynię Główną wjeżdżają wjazdem nr 4.
+ 
+		___________________________________
+
+		        KWESTIA PRZYJAZDÓW:
+		___________________________________
+
+*tabela przyjazdów niepoprawnie wyświetla przyjazdy loków w pociągach:
+-9328 z Helu, p. 18:35 (trzyczęściowy - wyświetlane są dwie, przyjeżdża tylko jedna lokomotywa:
+SM42 CM Gdynia
+-75101 MIESZKO z Poznania Głównego, p. 20:24 (dwuczęściowy), zamiast dwóch wyświetlanych przyjeżdża
+tylko EU07 CM Gdynia
+-45103 z Krakowa/Katowic/Łodzi Kal. (trzyczęściowy), zamiast dwóch przyjeżdża jedna ET22 CM Gdynia
+Powyższe "anomalie" spowodowane są tym, że w Kolejarzu brakuje zdefiniowanych typów pociągu (np.
+rozpoczyna bieg, przelotowy). Obiegi składów są skomplikowane i inaczej nie można ich zdefiniować,
+aby poprawnie działały.
+
+		___________________________________
+
+		        KWESTIA PERONU II:
+		___________________________________
+
+Nie wiedząc czemu, mimo poprawnego zdefiniowania w pliku stacji, peron II (jego dolny tor) "dziwnie
+się zachowuje". Zaznaczyć pociąg na nim można jednynie na klikanie jego punktów skrajnych. Klikanie
+na punkt środkowy nie powoduje zaznaczenia pociągu!
+P.S. Otrzymałem także sygnał, że pociągi wpuszczone na ten tor znikają. Osobiście się z tym nie
+spotkałem i mam nadzieję, że był to pojedynczy przypadek.
+		_____________________________________
+
+		  ZMIANY ZE WZGLĘDÓW TECHNICZNYCH:	
+		_____________________________________
+
+*pos nr 83702 (NOCNY EXPRESS rel. Kołobrzeg - Kraków Płaszów) p. 23:46, o. 0:06 - ze względu na to,
+że Kolejarz  niepoprawnie odczytuje pociągi przyjeżdżające przed 24:00, a odjeżdżające po 0:00
+zmieniłem na odpowiednio 23:46 i 23:59
+*pos nr 81204 (pos PODLASIAK rel. Szczecin - Białystok) powinien przyjeżdżać o 23:58, a odjeżdżać o 0:14,
+zmieniłem na odpowiednio: 0:06 i 0:20, ze względu powyższych
+*pusty skład (nr 10917) o. 23:56 zmieniony z 0:03
+*skład do Krynicy/Zakopanego przyjeżdża o 13:35, a odjeżdża o 16:22, ale następnego dnia (są trzy
+składy w obiegu). W Kolejarzu nie było to możliwe - więc czasem odjazd całego pociągu jest opóźniony.
+
+
+		__________________________________
+
+			     POPRAWKI
+		__________________________________
+
+
+*02.03.2003 
+- zmienienie składu (3 środkowe wagony) i loka (EP09 CM Kraków) IC Lajkonik
+- zmiany w opisie pliku stacji (wyprzedzenie, z jakim pociągi pojawiają się na wjeździe)
+*28.03.2003
+- zmiany w rysunkach loków i w składach
+*27.08.2003
+-uwzględnienie poprawek do SRJP (zmiany składów, godzin odjazdów)
+-poprawienie pliku stacji
+
+
+		__________________________________
+
+			       INNE
+		__________________________________
+
+*powstanie rozkładu ułatwił program StationInfo 1.0
+*powstanie stacji program Edytor dla Kolejarza (EdK) Wersja 2.35 kompilacja 5003 oraz PathFinder 2.0
+*Wszelkie uwagi nt. stacji, przebiegów, składów itp. proszę przesyłać na mój e-mail: 
+
+		__________________________________
+
+			  PODZIĘKOWANIA
+		__________________________________
+
+*dla Mixera, który oświecił mnie w kwestii wyjazdu na Gdynię Chylonię i nadesłał plik z numerami
+peronów, na które wjeżdżają pociągi (który nieznacznie musiałem zmienić) 
+
+		_____________________________________
+ 		                     
+			  mk_koszalin@pf.pl
+                _____________________________________
+
+Najnowsze moje rozkłady i rysunki taboru na:
+
+		_____________________________________
+ 		                     
+			www.mk.koszalin.prv.pl
+                _____________________________________
+
+		
+Gratuluję przebrnięcia przez całą instrukcję stacji i życzę miłej zabawy!!!
+Marek Skrzypkowski
+http://www.mk.koszalin.prv.pl
+e-mail: mk_koszalin@pf.pl
+gg 4386994

@@ -1,0 +1,115 @@
+Stacja Bydgoszcz Główna 2003 Kolejarz v 1.31
+
+Autor:Kiler e-mail: 1kiler/@wp.pl
+
+Ponieważ w poprzedmiej wersji jest dość dokładny opis stacji, wjazdów, wyjazdów itp.
+pominę ten punkt i proponuję skorzystać w razie potrzeby z opisu tam zawartego.
+
+------------------------------------------------------------------------------------------------
+
+STACJA
+
+Na stacji pojawiło się trochę kilka nowych punktów postojowych, które powinny ułatwić manewry.
+
+-------------------------------------------------------------------------------------------------
+
+ROZKŁAD
+Podczas prac korzystałem z rozkładu zakupionego w kasie w grudniu dlatego nie zawiera RZADNYCH
+uaktualnień (niestety).Dlatego należy to traktować jako rozkład 2003 ale z okolic stycznia.
+Niestety nie ma autobusu SA106.Być może ukaże się kiedyś bardziej aktualny.
+Składy pociągów są według dodatków 2a/b/c oraz skorygowane własnymi obserwacjami(na PKP nic nie
+jest pewne nawet jak jest na papierze). Składy w pociągów w zakładach PESA zmyśliłem.
+Niestety nie ma pociągów towarowych oprócz 2 kończących bieg w Bydgoszczy.
+Obsługa trakcyjna też do końca nie jest taka jaka powinna być z racji tego że nie dotarłem do 
+rzadnych informacji.Szczególnie tyczy się to pociągów osobowych do Piły, Krzyża, Torunia, 
+pośpiesznych do Zakopanego i do Kołobrzegu.
+
+Ponieważ w Lublinie zmiana wagonu barowego w Wieniawskim nie wchodzi w grę a gdzieś to musi się 
+dziać dlatego zrobiłem to w sposób nastpujący:
+wagon barowy jest dostarczany do/z Gdyni pociągiem pocztowo-bagażowym.
+Istaniała jeszcze możliwość zmiany wagonu z Niemena który także jest z Gdyni, jednak w dodatku
+2b jest wagon barowy w składzie pociągu pocztowo-bag.
+
+------------------------------------------------------------------------------------------------
+
+W najnowszej wersji postanowiłem dorobić znajdujące się niemal na stacji zakłady "PESA" dawne ZNTK.
+
+Opis Zakładw:
+
+Zakłady PESA wykonują naprawy rewizyjne lokomotyw spalinowych SU45, ST44, SM48, ST43
+wagonów Bhp, Bdhpumn,Bdmnu,Z1,Wlab, EN57 oraz główne Bdu, Adu, rosyjskich sypialnych oraz ostatnio
+BDHPUMN(bardzo ładne z klejonymi szybami i piknie wykończonym wnętrzem).Produkują autobusy szynowe
+SA106, ostatnio wagon Sypialny dla PKP oraz niedługo tramwaje dla MZK Bydgoszcz.
+
+* Wjazdy/wyjazdy
+6 - wjazd do hal naprawczych
+7 - wyjazd prowadzi do dalszej części zakładów min. do działu napraw wagonów osobowych, który
+    znajduje się na końcu tych zakładów.
+8 - wjazd do hal naprawczych
+9 - wjazd do hal naprawczych
+
+W rzeczywistości do hali naprawczej oprócz wjazdu 8 i 9 prowadzą jeszcze cztery, które pominołem.
+Musiałem oczywiście uprościć pewne sprawy a mianowicie do hal wszelaki tabor jest wpychany(chyba
+że są to hale przelotowe) niestety w Kolejarzu nie ma takiej możliwości. Dlatego musi być tak jak 
+jest. Wyjątkiem jest wyjazd/wjazd nr 6 gdzie składy możemy wpychać. I tu małe wyjaśnienie.
+Postąpiłem trochę wbrew regułom, gdyż zrobiłem możliwość wjechania/wyjechanie z 6 na punkt postojowy.
+a nie na tor towarowy nr 7, chociaż ta druga opcja też jest możliwa.
+Jeśli wybierzemy pierwszą opcję mamy wtedy możliwość wepchania składu oraz odjechania wcześniej 
+niż godz.odjazdu(30 min).
+
+* TORY TOWAROWE
+
+2 - Tory te znajdyją się trochę dalej od zakładów około 300-400 m.Chcąc jeschać dalej dojechalibyśmy 
+    do jeszcze jednej hali. Torów tych jest znacznie więcej jednak torów zdawczo-odbiorczych
+    jest dwa.
+3 - Tory te znajdują już się na terenia zakładu i również są to tory zdawczo-odbiorcze.Tory te są
+    dość długie więc bez obaw możemy ustawiać tam długie składy.
+4 - z torów tych jest możliwy wjazd do hal, zwykle stoją tam wagony Bhp, Bdmnu, WLAB.
+    Nie są one pojemne zmieścimy na nich maksymalnie 1 skład Bhp.
+5 - Na torach tych zwykle stoją lokomotyw spalinowe oraz wagony towarowe oczekujące naprawy.
+    Tory pojemne do 8(?) lokomotyw.
+    Lokomotywy tam stojące zwykle poruszają się o własnych siłach(niestety w grze niedostępne)
+6 - Tory przed wjazdem do hak naprawczychna których zawsze coś stoi, od EN57 po wagony.
+    Tory niskopojemne max. 1Bhp.
+Oczywiście w Zakładzie nie obowiązuje rzaden rozkład, pociągi nie mają numerów dlatego rozkład ten 
+jest fikcyjne, jednak wszystko co jest w grze zostało przeze mnie zaobserwowane.
+Niestety nie udało mi się ustalić poza pociągiem JAZDA PRÓBNA i wagonami które przyjeżdżały z pociągami 
+planowymi, w jaki sposób wagony trafiają do zakładu.Zazwyczaj najpierw stoją na torach nr 2 a potem
+dopiero są wciągane lub wpychane na teren zakładu.Dlatego musi zostać tak jak jest ale myślę że 
+mocno nie odbiega to od rzeczywistości.w Dodatku 2b pociągi z wagonami do naprawy kończą bieg
+na Bydg. Gł.
+Wagony ze stacji zabiera i podstawia lokomotywa zakładowa.
+
+--------------------------------------------------------------------------------------------------------
+
+Wprowadziłem także pewnną innowację.
+Otórz lokomotywy oprócz nazwy lokomotywowni zawierają również numer inwentarzowy.
+Numeru nie posiadają lok. z CM BYdgoszcz i Gdynia .
+OCzywiście przy graniu więcej niż jedną dobę traci to jakikolwiek sens.
+To samo tyczy się pociągów Wieniawski , Szklarka , Niemen które odjeżdżają i przyjeżdżają z tym 
+samym lokiem nie dojechawszy do stacji końcowej.
+W innych przypadkach możemy zobaczyć obieg danej lokomotywy.
+Mam nadzieję że nie zostanę przez to wyklęty.
+Czasami lok EU07 303E z wysokim numerem wygląda jak 4E , z racji tego że chciałem aby było jak 
+najwięcej rysunków a nie ma duża rysunków EU07 303E.
+
+---------------------------------------------------------------------------------------------------------
+
+DOBRE RADY
+
+Ponieważ w PESA opóźniena się nie zdarzają dlatego proponuję ustawić opóźnienia tak aby dla poc
+towarowych nie występowały gdyż jeśli jakiś pociąg się opóźni zdarzy się sytuacje że pojawią się dwie SM42 
+o tym samym numerze.
+
+Ponieważ manewrywykonuje 1 lokomotywa a o niektórych godzinach jest niezły kocioł radzę zawczasu
+ obmyślić dobry plan.Do takich gorących okresów należy godz. 6.00 - 7.00 gdzie naprawdę można 
+się nie wyrobić.
+
+Mam nadzieję że o niczym ważnym nie zapomniałem napisać, jakby co zapraszam do gorącej dyskusji.
+
+
+stacja Stworzona przy pomocy programów: Edytor, PathFinder, oraz własnej głowy.
+W razie jakichkolwiek problemów podanie i 3 zdjęcia należy kierować na adres  1kiler@wp.pl.
+
+Życzę miłej zabawy.
+----------------------------------------------------------------------------------------------------------

@@ -1,0 +1,34 @@
+Stacja------> Koluszki uwaga zmiana numeracji wjazdów !
+Plan Stacji-> autentyczny 
+Rozkład-----> 2007/2008 wrzesień
+Wjazd-2---->Skierniewice,Kutno,Łowicz,warszawa,Terespol,Małaszewicze
+Wjazd-1 ---->Wagonownia i baza remontażowo montażowa,Bocznica Odlewni żeliwa(nieczynna),Jednostka wojskowa Regny(nieczynna) kilka razy do roku jeżdża tam wagony do naprawy na polecenie dyspozytora nie są ujęte w służbowym rozkładzie jazdy
+Wjazd-3---->CPN,baza magazynowo-przeładunkowa NAFTOBAZY obecnie PKN ORLEN
+Wjazd-4---->Słotwiny,Tomaszówmazowiecki,Drzewica,Radom,Skarżysko-kamienna,Idzikowice(połaczenie z CMK)
+Wjazd-5---->praktycznie tylko przyjazdy EN57 z Łodzi Fabr i niektóre towarowe
+Wjazd-6---->łącznica Bęzelin -Słotwiny
+Wjazd-7---->Piotrków trybunalski,Radomsko,Częstochowa,Gliwice,Katowice,Kraków,Zabrzeg Czarnolesie,Praga,Budapeszt
+Wjazd-8---->Gałkówek, Łódź Kaliska-lokomotywownia,Łódź Olechów-stacja rozrządowa,lokomotywownia,postój
+            pustych EZT ,Zgierz,Kutno,Płock,Bydgoszcz,Gdańsk,Poznań,Rzepin,Sieradz,ostrów wielkopolski
+            Franfurkt n/Odrą,Wrocław,
+MODERNIZACJA LINI KOLEJOWEJ ŁÓDŻ -WARSZAWA NIE OMINĘŁA KOLUSZEK
+ZLIKWIDOWANO PERON 1a ORAZ wybudowano PRZEJŚCIe PODZIEMNE oraz zlikwidowano szereg
+torów dodatkowych niezelektryfikowanych w okolicy peronu 1, zlikwidowano tor 104 , punkt manewrowy dla lokomotyw między krawędziami peronu 1
+zmieniło się tochę numerów torów:
+5 > zlikwidowany
+7 > 5
+9 > 7
+104 > zlikwidowany
+106 >104
+108 >106
+itd.
+rozebrano kładkę.
+niezawodne przekaźnikowe urządzenia PB zastąpiono wolniejszymi na skutek obecności pętli transmisyjnych oraz struktury  EBILOCKIEM 950 STC. ponadto połączono zwrotnice posterunków Pękowice i Bęzelin pod komputerowy pulpit nastawczy EBISCREEN 3.
+zamiast bocznicy CPN jest bocznica OLLP ,a zamiasta wagonowni sekcja napraw taboru nr 2.
+rozkład i obiegi z września 2008
+wtedy był remont mostu w Chociszewie na linii Łódź kaliska- Kutno
+pociągi np STOCZNIOWIEC jeździły do Łodzi kaliskiej przez Łowicz -Skierniewka-Skierniewice Park- Koluszki-Łódź Widzew
+pojawiły się też dziwaczne relacje do/z Zgierza.
+gra jest grywalna przez okres jednej doby .potem nie wiem czemu zamiast lokomotywy pojawia się wagon
+KONTAKT:
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com

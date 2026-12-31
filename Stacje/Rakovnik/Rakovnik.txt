@@ -1,0 +1,27 @@
+ Ve stanici Rakovník začínají tratě:
+
+ 126 - Rakovník - Louny
+ 174 - Rakovník - Beroun
+ 124 - Rakovník - Lužná u Rakovníka
+ 161 - Rakovník - Blatno, Bečov nad Teplou
+ 162 - Rakovník - Kralovice, (dále ve směru na Mladotice je osobní
+                             přeprava nahrazena autobusy)
+ Výjezd 1: směr Louny
+ Výjezd 2: směr vlečka ATESO
+ Výjezd 3: směr Blatno - Bečov n/Teplou
+ Výjezd 4: směr vlečka RAKONA
+ Výjezd 5: směr Kralovice
+ Výjezd 6: směr Lužná u Rakovníka - Kladno - Praha 
+ Výjezd 7: směr Beroun
+
+ Ve stanici je, vzhledem k počtu vlaků, málo kolejí s nástupišti. 
+ Ve skutečnosti má většina osobních vlaků v Rakovníku pravidelný vjezd na
+ obsazenou kolej.
+
+ Použitý GVD 2001/2
+ Vzhled stanice byl částečně upraven, lounsko-bečovské zhlaví neodpovídá
+ zcela skutečnosti.  
+
+ Jindřich Čížek
+ jindrcizek@quick.cz
+                             

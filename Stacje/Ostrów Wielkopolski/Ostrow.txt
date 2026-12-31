@@ -1,0 +1,52 @@
+
+ 	  Ostrów Wielkopolski 2004
+ 	==================================
+ 
+ 	 Stacja węzłowa położona na skrzyżowaniu linii:
+ 	  14  - Łódź Kaliska - Leszno- Głogów - Żagań - Tuplice
+	  272 - Kluczbork - Poznań Gł
+ 	  355 - Ostrów wlkp - Grabowno
+
+ 	 Kierunki: 
+ 	 1 - Kępno (42 km), Kluczbork (88 km)
+	 2 - Oleśnica (74 km)
+  	 3 - Krotoszyn (25 km), Leszno (99 km)
+  	 4 - Jarocin (56 km), Poznań (114 km)
+  	 5 - Kalisz (24 km), Łódź Kaliska (136 km)
+  	 6 - bocznica Fabryki WAGON SA (7km)
+
+	Stacja kiedys o dość prestiżowym znaczeniu, dziś głownie obsługije ruch towarowy.
+	Kursowało tu niegdyś wiele pociagów pośpiesznych, hotelowych, jednak ze względu 
+	postępującą degradację infrastruktury linii 272 i znaczy spadek szybkości handlowej
+	pociągi pospiesznie przeniesiono na inne linie (a przykład przez Wrocław) lub 
+	całkowicie zlikwidowano. Pozostały jedynie nieliczne pociągi pospieszne okresowego 
+	kursowania. Ze względu na brak opcji okresowego kursowania w KOLEJARZU, 
+	pociagi te kursują kursują codziennie.
+	Wiekszość ruchu, to ruch towarowy i pasażerski o znaczeniu regionalnym i lokalnym. 
+	Na odcinku Krotoszyn - Leszno linii 14, ruch towarowy zamarł całkowicie, 
+	a pasażerski został znacznie ograniczony. W rozkładzie 2002/2003 obsługiwany 
+	autobusami szynowaymi SA102.
+	Pociagi pospieszne pozostały jedynie na linii 355 łączącej Wrocław z Warszawą przez
+	Łódź.
+	Lokomotywownia Zakładu Taboru na miejscu obsługuję w 80% ruch towarowy. Na stanie 
+	posiada sporą ilość ET22, kilka ET41, kilkanascie EU07, a także SM42 i SM31. 
+	Lokomowywy SU45 przynależą  do ZT Poznań i stacjonują na stałe w Lesznie.
+	Stacje zbudowano w odwzorowaniu 95% rzeczywistości układu torowego.
+	Rozkład oparty na rozkładach: siecowym pasażerskim, słuzbowych 621 i 773.
+	Przejścia lokomotyw wg dodatków 2C/D
+
+  	Lokomotywownia:	Zakład Taboru Ostrów Wlkp
+	Czas zamówienia: 5 min
+
+	==================================================================
+	
+	Życzę miłego sterowania ruchem, a nie jest to łatwe przy ustawianiu zegara 
+	gry na szybko.
+
+
+ 	Stacje zbudowano przy użyciu:
+ 	Edytora EDK, Path Finder 2.0 dnia 26.10.2004, eRozkład 0.64
+ 	==================================================================
+ 	Autor:   Roman Sołtysiak
+ 	E-mail:  soltysr@op.pl
+ 	WWW:     www.sserv.republika.pl

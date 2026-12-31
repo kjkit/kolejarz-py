@@ -1,0 +1,39 @@
+                  SKAWCE dla Kolejarza 1.77
+
+Skawce jest stacją położoną na linii Kraków Płaszów-Zakopane. 
+
+WYJAZDY:
+1-Kraków Płaszów
+2-Zakopane
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znaduje sie w Krakowie Płaszowie.
+Czas oczekiwania na elektrowóz - 90 minut
+
+UKŁAD TOROWY:
+Układ torów przedstawiony z dokładnością co do rozjazdu.
+Widok na układ torów od strony budynku stacji.
+Litery BS na schemacie stacji oznaczają budynek stacji.
+Literą N oznaczone jest miejsce nastawni.
+
+LOKOMOTYWY i SKŁADY:
+Obiegi i składy EZT na podstawie dodatku 2D.
+
+ROZKŁAD JAZDY:
+Stacja napisana na postawie elektronicznego rozkładu jazdy
+HAFAS z lata roku 2007 oraz dodatków 2D i 4B do Wewnętrznego
+Rozkładu Jazdy Pociągów Towarowych.
+Obejmuje dni tygodnia od poniedziałku do piatku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Aby elektrowóz wjechał na stacje należy wybrać trasę do
+pierwszego punktu postojowego dla lokomotyw od wjazdu pierwszego.
+
+AUTOR:
+Krzysztof Wądolny   nmwadoln@imim-pan.krakow.pl
+Przy pisaniu układu torowego stacji korzystałem z programu Pathfinder 1,1
+
+PODZIEKOWANIA:
+Bardzo dziekuję Panu mgr inż. Rafałowi Pająkowi z centrali PKP Cargo w Krakowie,
+za udostępnienie rozkładów pociągów towarowych oraz Pawłowi Okrzesikowi za
+nadesłanie mnie podanych rozkładów jazdy pociągów towarowych.

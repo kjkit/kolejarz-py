@@ -1,0 +1,38 @@
+                  SKOCZÓW dla Kolejarza 1.77
+
+WYJAZD:
+1-kierunek Bielsko-Biała
+2-kierunek Cieszyn
+3-kierunek Katowice
+4-kierunek FSM
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znajduje się w Czechowicach Dziedzicach. 
+Czas oczekiwania na elektrowóz - 30 minut.
+
+UKŁAD TOROWY:
+Układ torowy stacji jest napisany z dokładnością co do rozjazdu, 
+Perony maja szerokość około dwóch metrów, gdyż zaniechano budowy nowych.
+Widok na układ torów od strony budynku stacji.
+Litery BS oznaczają budynek stacji.
+Litera N oznacza nastawnię.
+
+SKŁADY I LOKOMOTYWY:
+Lokomotywy, wagony oraz jednostki EZT są zgodne z dodatkami 2C i 2D 
+
+ROZKŁAD JAZDY:
+Stacja napisana na postawie elektronicznego rozkładu jazdy HAFAS z zimy 2005
+oraz dodatków 2C,2D i 4B do Rozkładu Jazdy Pociągów Towarowych.
+Obejmuje dni tygodnia od poniedziałku do piątku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Aby elektrowóz z lokomotywowni wjechał na stację należy wybrać trasę do 
+punktu manewrowego od wjazdu trzeciego. 
+Wagony pociągu towarowego należy odstawić na tory przy rampie.
+
+AUTOR:
+Krzysztof Wądolny            nmwadoln@imim-pan.krakow.pl
+Przy pisaniu układu torowego stacji korzystałem z programu Pathfinder 1,1
+
+PODZIĘKOWANIE: Dziękuje Pawłowi Okrzesikowi za przesłanie mnie 
+rozkładu jazdy pociągów towarowych.

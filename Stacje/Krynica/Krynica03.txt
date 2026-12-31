@@ -1,0 +1,37 @@
+                            KRYNICA dla KOLEJARZA
+
+WYJAZDY:
+Jedyny wyjazd jest na Muszynę.
+
+LOKOMOTYWOWNIA:
+Wszystko stacjonuje w położonym nieopodal Powroźniku.
+Czas zamówienia: 15 minut
+
+SKŁADY I LOKI:
+Na podstawie własnych obserwacji.
+
+ROZKŁAD JAZDY:
+Rok 2003
+Na podstawie Sieciowego Rozkładu Jazdy Pociągów
+W rozkładzie nie uwzględniłem pociągu P 31504 rel. Krynica - W-wa Wsch.
+który kursuje dwa razy w roku.
+Godziny przyjazdów i odjazdów pustych składów są ustalone "na oko".
+
+UWAGI DO RUCHU POCIĄGÓW:
+Manewry w Krynicy ograniczają się tylko do zmiany czoła pociągu.
+Wszystkie prace manewrowe wykonywane są w oddalonym o 5km
+Powroźniku. Tam też stacjonują wszystkie składy i lokomotywy.
+EZT najlepiej wpuszczać na tor znajdujący się najniżej na schemacie.
+Przepięcie loka na drugi koniec składu jest możwliwe tylko na
+dwóch "górnych" torach. Tam właśnie należy wpuszczać wszystkie
+pospieszne, ekspresa i te osobowe, które nie są EZT.
+
+AUTORZY:
+
+Plik STC: Piotr Kilczuk poprawki: Grzegorz Wąsowicz
+
+Plik ROZ: Grzegorz Wąsowicz
+
+ŻYCZYMY MIŁEGO ZARZĄDZANIA KRYNICĄ!!!
+
+2004

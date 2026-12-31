@@ -1,0 +1,28 @@
+Stacja------> Spała
+Plan Stacji-> obserwacje własne
+Rozkład-----> Rejonowy rozklad jazdy pociągów Łódź 1988/89
+Wyjazd------> Tomaszów Mazowiecki prędkość szlakowa 30 km/godz
+Stacja Spała jest maleńką stacyjką położoną  prawie za płotem  (patrząc w stronę kozła oporowego)
+Ośrodka wypoczynkowego dla kolejarzy.
+
+
+Ruch
+-brak przewozów towarowych
+-godziny odjazdu pociągow służbowych podane są w przybliżeniu
+--pociągi kursowaly w dni świąteczne i wolne od pracy do 25.IX
+-brak nastawni dwie zwrotnice przestawiane ręcznie
+
+jest to pierwsza w moim życiu stacja przepraszam więc za ewentualne niedociągnięcia   
+
+
+Autor Adam Sosnowski
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com
+
+Wykorzystano  programy EDK i patfinder
+w przygotowaniu
+Koluszki
+Mikołajów
+Pękowice
+Żakowice Południowe
+i inne stacje woj. łódzkiego 
+

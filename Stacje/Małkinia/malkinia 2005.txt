@@ -1,0 +1,48 @@
+Stacja Małkinia leży na lini Warszawa - Białystok (Kuźnica Białostocka) oraz Siedlce - Ostrołęka,
+niestety w wyniku cięć na kolei ta druga została zamknieta dla ruchu pasażerskiego, dlatego główny
+ruch to przeloty 1<->2 oraz pociągi osobowe, kończące bieg w Małkini. Jest ona ostatnią stacją
+Kolei Mazowickich, można więc spotkać jednostki w zielono-białym malowaniu. Z kolei ZPR
+w Białymstoku stosuje malowanie niebiesko-żółte, łatwo więc będzie rozróżnić składy z obu
+kierunków.
+
+Układ torowy stacji zgodny z rzeczywistością w 95%. W rzeczywistości peron 3 połączny jest
+z peronem 1 z lewej strony i skosem od niego odchodzi, co było nie do zrobienia w tej symulacji.
+
+BS - budynek stacyjny
+
+Wjazdy/wyjazdy:
+
+	1 - Tłuszcz (Warszawa);
+	2 - Białystok;
+	3 - Ostrołęka;
+	4 - Siedlce.
+
+Perony i tory postojowe/towarowe:
+	- peron 1 i 2 - pociągi do/z Warszawy i Białegostoku oraz przelotowe;
+	- peron 3 - autobus do Ostrołęki;
+	- droga wyjazdowa z peronu 3 w kierunku Ostrołęki oraz trasy przelotowe z tego wjazdu
+		biegną pierwszym torem towarowym "od dołu" (czyli nad peronem R) - należy więc
+		pamietać, aby w ciągu dnia był on wolny;
+	- Literami "R" oznaczyłem perony dodatkowe; na nich zazwyczaj będzie nocował autobus;
+	- grupa czterech torów za peronem 1 (patrząc w kierunku Białegostoku) służy do postoju
+		składów z Warszawy oraz wiekszości z Białegostoku
+	- żeberka na wysokości peronu 2 (z jego prawej strony) zajmują loki czekające na skład oraz
+		niektóre EZT do Białegostoku.
+
+Lokomotywownia:
+	- najbliższa, to Białystok;
+	- czas zamówienia 60 min.
+	- czas naprawy 120 min.
+	- aby wjechać lokomotywą na stację, należy dojechać do pierwszego punktu manewrowego
+		przy wjeździe 2 i stamtąd na perony;
+
+Składy i obiegi:
+	- obiegi oraz zestawienia składów fikcyjne;
+	- wahadełko do Ostrołęki jest niestety tylko wspomnieniem - kiedyś kursowało tam kilka
+		par pociągów, obecnie linia jest zamknięta dla ruchu pasażerskiego;
+	- również pociągi towarowe kursują wg. "mojego rozkładu"; reszta zgodna ze SRJP.
+
+----------------------
+Adam Kamiński
+adam@bopos.pl
+09-11-2005

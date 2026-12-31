@@ -1,0 +1,35 @@
+Kołobrzeg, jesień-zima 2002, aktualizacja 23.09.2002
+
+W rozkładzie jazdy na jesień-zimę 2002, w porównaniu z sezonem letnim
+zachodz± zmiany w zestawieniach niektórych poci±gów, co - mimo znacznie mniejszego
+ruchu na stacji czyni grę do¶ć ciekaw±.
+
+Ponieważ informacje o kolejno¶ci danej czę¶ci w składzie s± od wersji 1.13 wy¶wietlane po 
+najechaniu myszk± na wagon symbolizuj±cy dan± czę¶ć poci±gu, zrezygnowałem z pisania specjalnego 
+"help'a".
+
+Co nowego (poprawionego):
+
+1. Dodane poci±gi towarowe (wg dodatku 4B). Ruch towarowy w Kołobrzegu nie jest duży, na dobę
+s± raptem 2 poci±gi, w tym jeden dodatkowy (wahadło z kamieniem Rogoznica-Jaworzyna Sl.)
+Poci±g z Białogardu należy rozł±czyć i jedn± czę¶ć przetoczyć do portu (nie jest to już jazda 
+poci±gowa, tylko manewry, st±d brak numeru poc.). Ponieważ tory do portu s± według relacji
+naocznych ¶wiadków "umiarkowanie wy¶lizgane", jeden poci±g na dobę wystarczy. I tak rozkładowo
+więcej brutt tam nie ma.
+
+2. Poci±g do Płot/Goleniowa jest w trakcji podwójnej (2xSP42). W rzeczywisto¶ci w obiegu s± 3
+składy, wszystkie rano znajduj± się w Kołobrzegu. Skład do Płot o 3:10 wraca o 6:27. Skład do 
+Trzebiatowa o 19:45 jest w Trzebiatowie ł±czony ze składem z Goleniowa i oba wracaj± prowadzone
+przez 2xSP42 o 21:18.
+
+3. Poprawilem sklady niektorych pociagow wg wskazowek autora poprzedniej wersji Kołobrzegu.
+
+4. Małe zmiany w samym schemacie stacji, m.in. likwidacja torów postojowych przy wyjeĽdzie
+na Goleniów (w rzeczywisto¶ci tory te s± tak krótkie, że nie wjedzie na nie nawet pojedynczy
+EN57). St±d w tym miejscu s± teraz punkty postojowe dla lokomotyw - w rzeczywisto¶ci wykorzystywane).
+
+Przyjemnej pracy.
+Rafał Moszczyński
+
+Wszelkie uwagi proszę na: ramosz@poczta.onet.pl
+

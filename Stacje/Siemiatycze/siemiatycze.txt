@@ -1,0 +1,39 @@
+******************** INFORMACJE O STACJI ********************
+
+--- OGÓLNE ---
+Stacja: Siemiatycze (średniej wielkości stacja na szlaku Siedlce - Czeremcha [tab. 541 SRJP])
+Rozkład: na podstawie SRJP 2004 (okres wakacyjny - obecnie niektóre kursy obsługują szynobusy - 
+ta wersja stacji niebawem)
+Schemat stacji: plan torowy
+
+--- WYJAZDY ---
+WYJAZD nr 1: Siedlce
+WYJAZD nr 2: Czeremcha (i dalej: Hajnówka, Białystok, Siemianówka)
+
+--- LOKOMOTYWOWNIA ---
+Czas oczekiwania na przyjazd lokomotywy (CM Białystok): 1,5 godziny (90 minut)
+Czas naprawy lokomotywy: 3,5 godziny (210 minut)
+Lokomotywą wezwaną należy podjechać do pierwszego punktu postojowego.
+Podobnie rzecz ma się, kiedy odsyłamy lokomotywę (z punktu postojowego przed wyjazdem 1).
+
+--- ROZKŁAD ---
+Rozkład jazdy pociągów pasażerskich jest dokładnym odzwierciedleniem ruchu na stacji w okresie
+wakacyjnym.
+Rozkład jazdy pociągów towarowych jest fikcyjny.
+
+Tworząc stację wiem już, że od 12 XII 2004 nie będzie żadnego bezpośredniego pociągu
+Siedlce - Białystok oraz zlikwidowany zostanie pociąg rel. Warszawa Zach. - Hajnówka - Warszawa Zach.
+
+--- W PRZYGOTOWANIU ---
+Stacje: Gorzów Wielkopolski, Mszczonów, Puszcza Mariańska, Siedlce, Skierniewice.
+
+--- AUTOR ---
+Michał Rudnicki, Skierniewice
+m.rudnicki@gazeta.pl
+www.transport.rar.pl
+
+Proszę o wszelkie uwagi na podany wyżej adres e-mail.
+Przy tworzeniu stacji korzystałem z Edytora dla Kolejarza oraz PathFindera.
+
+*************************************************************
+

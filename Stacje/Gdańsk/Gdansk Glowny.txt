@@ -1,0 +1,14 @@
+
+
+                        Do użytkowników symulacji Gdańsk Gł. 
+
+  Aby symulacja działała bezbłędnie,należy w ustawieniach.ustawić opóżnienia  pociągów osobowych na 0, ponieważ według moich informacji opóżnienia na linii SKM zdarzają się bardzo rzadko.
+
+Symulacja została zainspirowana programem firmy JZK-Gdańsk,której dziękuję za udostępnienie praw do użycia danych zawartych w tym programie.
+
+
+ Wszelkie sugestie dotyczące symulacji GDAŃSK GŁÓWNY i SOMONINO proszę kierować na adres:
+
+                                          heniekf@wp.pl
+
+

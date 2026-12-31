@@ -1,0 +1,18 @@
+Stacja------> Spała
+Plan Stacji-> obserwacje własne
+Rozkład-----> PMK
+Wyjazd------> Tomaszów Mazowiecki 
+Stacja Spała jest maleńką stacyjką położoną  prawie za płotem  (patrząc w stronę kozła oporowego)
+Ośrodka wypoczynkowego dla kolejarzy.
+ tym razem uruchomiono specjalne pociagi z okazji Doźynek prezydenckich w dniu 16 IX 2012
+
+Ruch
+-brak przewozów towarowych
+
+-brak nastawni dwie zwrotnice przestawiane ręcznie
+
+
+Autor Adam Sosnowski
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com
+ 
+Wykorzystano  programy EDK i patfinder

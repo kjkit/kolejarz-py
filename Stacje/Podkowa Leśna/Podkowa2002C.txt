@@ -1,0 +1,25 @@
+Stacja------> Podkowa Leśna Główna
+Plan Stacji->Dostarczony przez Piotra Gołębiowskiego
+Rozkład-----> SRJP 2002
+Wyjazd---1-->Nowa Wieś,Komorów,Pruszków,Opacz,Warszawa Śródmieście
+Wyjazd---2-->  Kazimierówka ,Grodzisk Mazowiecki
+Wyjazd---3--> Polesie ,Milanówek Graniczna
+wersja  C dni wolne i święta
+Symulacja ukazuje powolną degradację WKD (spadek liczby połączeń,zamykanie stacyjek w Milanówku )
+jest to niestety moja ostatnia symulacja tej stacji bo
+-gra staje się nudna
+-nie udało się dostać zeszytu 110 obejmującego WKD bo pracownicy WKD nie chcą udostępnić nawet nieaktualnych służbówek
+-jeszcze na głowę nie upadłem żeby wydawać 50-300 zł na SRJP ( na allegro czy gdzieś indziej) przed 1975 kiedy zamknięto stację Milanówek PKP
+
+ 
+
+
+
+ PLIK ROZ
+Adam Sosnowski
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com
+PLIK STC
+Piotr Gołębiowski 
+e-mail: hgolebiowski[wytnij to]@interia.pl
+ www.ryflak.za.pl 
+Wykorzystano  programy EDK i patfinder i Eroz

@@ -1,0 +1,14 @@
+Stacja------> Koluszki
+Plan Stacji-> autentyczny na podstawie planu urządzeń srk i planu świetlnego i obserwacji własnych
+Rozkład-----> 2004 według służbowych zeszytów 101,161,171,180,272, 2abcd 4b +Ścienny odj/przyj
+Wjazd-1---->Skierniewice,Kutno,Łowicz,warszawa,Terespol,Małaszewicze
+Wjazd-8 u góry---->Wagonownia i baza remontażowo montażowa,Bocznica Odlewni żeliwa(nieczynna),Jednostka wojskowa Regny(nieczynna) kilka razy do roku jeżdża tam wagony do naprawy na polecenie dyspozytora nie są ujęte w służbowym rozkładzie jazdy
+Wjazd-2---->CPN,baza magazynowo-przeładunkowa NAFTOBAZY obecnie PKN ORLEN
+Wjazd-3---->Słotwiny,Tomaszówmazowiecki,Drzewica,Radom,Skarżysko-kamienna,Idzikowice(połaczenie z CMK)
+Wjazd-4---->praktycznie tylko przyjazdy EN57 z Łodzi Fabr i niektóre towarowe
+Wjazd-5---->Piotrków trybunalski,Radomsko,Częstochowa,Gliwice,Katowice,Kraków,Zabrzeg Czarnolesie,Praga,Budapeszt
+Wjazd-6---->Gałkówek, Łódź Kaliska-lokomotywownia,Łódź Olechów-stacja rozrządowa,lokomotywownia,postój
+            pustych EZT ,Zgierz,Kutno,Płock,Bydgoszcz,Gdańsk,Poznań,Rzepin,Sieradz,ostrów wielkopolski
+            Franfurkt n/Odrą,Wrocław,
+rozkład 2002/2003 jest ostatnim rozkłademw którym kursowały pociagi łódź fab-gliwice i łódź warszawa o 19 z łodzi
+w kolejnych rozkładach widać degradację ruchu dalekobieznego

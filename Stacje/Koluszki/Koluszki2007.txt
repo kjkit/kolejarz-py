@@ -1,0 +1,15 @@
+Stacja------> Koluszki
+Plan Stacji-> autentyczny na podstawie planu urządzeń srk i planu świetlnego i obserwacji własnych
+Rozkład-----> Wyciąg z elektronicznego wewnętrznego rozkłady jazdy pociagów (KWR moduł SKPZ)
+do grona prywaciarzy dołączył ORLEN KOLTRANS z jedna parą pociagów na razie nie ujety w symulacji z uwagi na uruchomieniu
+w późniejszym terminie. w KWR są ujęte tz trasy katalogowe (F na początku rodzaju pociagu) załozyłem ,że zostały wykupione 
+przez przewożników
+nie ująłem pociagów z wagonami do naprawy z uwagi na rzadkie ich kursowanie
+oraz lokomotyw do/z naprawy ZNLE gliwice bo nie chce mi się wierzyć by lokomotywy doz ostrowa wielkopolskiego czekały całą noc
+przyjechawszy kilka minut po odjexdzuie łącznika
+wersja ważna do 31 stycznia 2007 od 1 lutego wpowadzono zmiany w kursowaniu osobowych
+z drzewicy do łodzi fabr omija koluszki w zamian za to uruchomiono osobowy koluszki-łódź
+dołozono o 10.38 osobowy tomaszów-fabryczna i o 12 fabryczna -koluszki
+i o 21 skierniewice fabryczna
+zlikwidowano poc o 6.45 ze skierniewic o 22 do łodzi fabr i o osobowy o 19 na odcinku koluszki-skierniewice
+pociąg z łodzi kursujacy z łodzi o 21 przesunieto godzine wcześniej

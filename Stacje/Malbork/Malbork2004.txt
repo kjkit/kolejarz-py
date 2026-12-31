@@ -1,0 +1,26 @@
+Stacja Malbork
+Rozkład na rok 2004
+Wersja 1.0
+
+obiegi i zestawienia są fikcyjne
+rozkład zgodny z planowanym na rok 2004
+
+wyjazdy:
+1 - Iława, Warszawa
+2 - Tczew, Gdynia
+3 - Elbląg, Olsztyn
+4 - Kwidzyn, Toruń
+5 - Małdyty (trasa nieczynna)
+
+peron 4 - używana jest tylko dolna krawędź peronu
+
+w przygotowaniu wersja ze zgodnymi obiegami i zestawieniami
+mile widziane uwagi
+
+autor: Paweł Podgórski (Malbork) - sarionn@xl.wp.pl
+wygląd stacji na podstawie stacji Malbork 1993, 
+autorstwa Henryka Forysia
+
+MIŁEJ PRACY !!!
+
+

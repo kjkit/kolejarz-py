@@ -1,0 +1,128 @@
+		------------------------------------------------
+			Stacja Radom
+		------------------------------------------------
+
+Przedstawiamy użytkownikom Kolejarza stację Radom. Jest to znane chyba miasto, w którym schodzą się
+	dwie linie: carska linia ze Śląska na Ukrainę przez Dęblin oraz z Warszawy w kierunku Łodzi
+	przez Tomaszów Mazowiecki.
+Schemat obejmuje tak na prawdę dwie stacje - Radom osobowy, gdzie wspomniane wyżej linie się schodzą
+	oraz leżący między nim a Lublinem Radom Wschodni, będący stacją towarową. Dlatego też pociągi
+	zatrzymujące się w Radomiu w rzeczywistości mają postój właśnie tam.
+
+Układ torowy zgodny z rzeczywistością co do rozjazdu. Między obiema stacjami odległość wynosi
+	ok. 300 metrów i dodatkowo łuk prawie 90 stopni. Dlatego też na potrzeby Kolejarza
+	"wyprostowaliśmy" ten łuk oraz połączyliśmy okręgi zwrotnicowe obu stacji wspólnymi punktami
+	manewrowymi.
+
+
+	----------------------------------------------------------
+		Wjazdy/wyjazdy:
+	----------------------------------------------------------
+
+	1 - Skarżysko Kamienna (dalej Kraków, Katowice, Stalowa Wola Rozwadów...);
+	2 - Dęblin (Lublin, Warszawa dla pociągów towarowych, Ukraina);
+	3 - Tomaszów Mazowiecki (Łódź, Idzikowice);
+	4 - Bocznica "Raffilu";
+	5 - Warka (Warszawa);
+	6 - Elektrociepłownia Radom;
+	7 - Lotnisko Radom (dokładnie baza paliw lotniska).
+
+
+	------------------------------------------------------------
+		Perony
+	------------------------------------------------------------
+
+	1 - peron jednokrawędziowy - przy nim kończą lub rozpoczynaja bieg pociągi do/z Warszawy
+		i okolic oraz część pociągów z Drzewicy;
+	2 - peron dwukrawędziowy przelotowy - zatrzymują sie przy nim pociagi przelotowe, oraz część
+		pociagów do/z Drzewicy ustawione są tu także przebiegi bezpośrednie;
+	3 - peron dwukrawędziowy - przy nim kończą lub rozpoczynają bieg pociągi
+		do/z Dęblina oraz Skarżyska, a także część składów do/z Drzewicy.
+
+
+	------------------------------------------------------------------------
+		Tory postojowe/towarowe/inne:
+	------------------------------------------------------------------------
+
+	- mimo zaznaczonych na schemacie kilku wykolejnic część z nich jest używana i dlatego ruch
+		przez nie jest jak najbardziej właściwy;
+	- "S" - tor spółki "PKP Energetyka", gdzie stacjonuje sieciowiec oraz stonka, używana czasem
+		do manewrów na Wschodnim;
+	- "E, Z" - EZT, czyli postoje jednostek, głównie z Warszawy (wjazd 5) oraz autobusu z Drzewicy
+		(wjazd 3), choć czasem z braku miejsca mogą stać tam również jednostki z Dęblina
+		czy Skarżyska;
+	- "Ż" - żeberko na północnym krańcu peronu 3, tam z reguły czekają sobie jednostki
+		z/do Dęblina i Skarżyska oraz czasem autobus z/do Drzewicy;
+	- jeden tor na Wschodnim i jeden na "głównym" zajęty jest przez węglarki - stan taki
+		utrzymuje się od kilku lat, wobec czego wagonów tych nie można z tamtąd ruszyć;
+	- podobnie rzecz ma się z drezynką przy peronie 1 - z reguły stoi nieużywana
+		i taka niech pozostanie;
+	- "ZŁOM" - nazwa mówi sama za siebie - tu mieści sie punkt ładowania na wagony złomu,
+		tor ostatnio w ogóle nie używany.
+
+
+	--------------------------------------------------------
+		"Semafory stacyjne"
+	--------------------------------------------------------
+
+	Aby usprawnić ruch na stacji (w sumie na dwóch stacjach) i jednocześnie bardziej go urealnić
+		wprowadziłem na torach głównych wychodzących w "lewą" stronę stacji strzałki,
+		oznaczające: semafor wyajzdowy (w kierunku Dęblina) oraz semafory wjazdowe 
+		(z kierunków Dęblina i Warszawy). Zasada jest prosta:
+	- semafor wjazdowy - gdy na stacji panuje duży ruch i chwilowo zajęte są wszystkie przebiegi
+		umożliwiające pociągowi przelotowemu przejazd przez stacje, lub pociągowi 
+		zatrzymującemu się wjazd na odpowiedni tor, wtedy podjeżdża się takim składem pod
+		semafor (czyli do strzałki), dzięki czemu wjazd zostaje zwolniony;
+	- semafor wyjazdowy - !UWAGA! dotyczy TYLKO pociągów przelotowych, które wjeżdżając na stację
+		nie mają jak jej opuścić (zajęty wyjazd). Wtedy podjeżdżamy składem pod semafor
+		(strzałkę), wjazd zostaje zwolniony, a i symulacja przebiega sprawniej.
+
+
+	--------------------------------------------------------
+		Lokomotywownia:
+	--------------------------------------------------------
+
+	- najbliższa to oczywiście Skarżysko Kamienna;
+	- czas zamówienia 30 min.
+	- czas naprawy 90 min.
+	- w rzeczywistości tamara i 401De przyjeżdżają po składy z elektrowni oraz "Raffilu",
+		jednakże w warunkach symulacyjnych nie udało się nam tego odtworzyć,
+		dlatego ściągane są z szopy w Skarżysku.
+
+
+	--------------------------------------------------------
+		Składy i obiegi:
+	--------------------------------------------------------
+
+	- składy pociągów rzwczywiste w 100% - stan aktualny: czerwiec 2006;
+	- obiegi pociągów wierne, ale nie do końca rzeczywiste - za mało danych;
+	- rozkład jazdy pociągów osobowych "kibelków" na podstawie rozkładu wakacyjnego 2006, 
+		kiedy to poprzez remont tunelu średnicowego w Warszawie większość składów miała
+		wydłużone relacje do Mińska Mazowieckiego lub Siedlec;
+	- rozkład jazdy pociągów dalekobieżnych zgodny z "cegłą" na rok 2006;
+	- rozkład poc. towarowych na podstawie Służbowego RJP z roku 1999; do jazd PKP dodaliśmy
+		3 pary pociągów, aby gra była ciekawsza;
+	- ruch "prywaciarzy" oraz pociągu sieciowego został podyktowany przez wyobraźnię Mateusza;
+	- oba składy towarowe kończące bieg w Radomiu Wschodnim odstawiamy na tory przy rampie
+		i wieczorem ok. godziny przed planowanym odjazdem przestawiamy na tory "odjazdowe".
+	- dodaliśmy wahadełko do Drzewicy - szynobusik, który miał kursować na tej trasie,
+		ale KM chyba o nim zapomniało...
+
+
+	------------------------------------------
+		AUTORZY
+	------------------------------------------
+   ___________________________________________________
+1. projekt, pomysł, rysunki, złożenie do kupy rozkładu:
+		Mateusz Szalla
+		szalli@wp.pl
+		gg: 6931927
+   _______________________________________________
+2. opracowanie komputerowe schematu oraz rozkładu:
+		Adam Kamiński
+		adam@bopos.pl
+		gg: 6676645
+
+
+Wołomin & Radom 2006
+2006-09-18

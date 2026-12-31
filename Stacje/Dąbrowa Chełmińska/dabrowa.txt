@@ -1,0 +1,26 @@
+Dąbrowa Chełmińska 1984
+Bardzo mała stacyjka na odcinku Bydgoszcz Wschód-Chełmża
+Dzisiaj ruch pasażerski jest zaieszony (3.04.2000)
+,a ruchu towarowego nie ma żadnego.
+Rozkład jazdy pociągów pasażerskich 84/85
+-"-     -"-    -"-     towarowych  1990
+
+Lokomotywonia 
+czas oczekiwania na przyjazd loka 45 min (lok. Byd.Gł.)
+
+Uwagi:
+Do stacji dołączono dwa pliki z rysunkami taboru 
+należy je skopiować do katalogu Tabor
+
+W przygotowaniu: 
+Szubin86,Kcynia(jeszcze nie wiem który rok)
+
+
+Przy tworzeniu stacji pomogły następujące programy:
+Edytor dla Kolejarza 2.35
+PathFinder 2.0
+StationInfo 1.0
+
+Wszelkie uwagi i pytania kierować na adres:
+Bartłomiej Jasiński
+btmtk@poczta.fm

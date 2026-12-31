@@ -1,0 +1,25 @@
+Szepietowo, to nieduża stacja linii Warszawa 
+	- Kuźnica Białostocka, leżąca między Małkinią, a Łapami.
+
+Układ torowy zgodny z rzeczywistością w 98%.
+
+Wjazdy/wyjazdy:
+
+	1 - Małkinia (Warszawa);
+	2 - Łapy (Białystok);
+	
+Lokomotywownia:
+	- najbliższa, to Białystok;
+	- czas zamówienia 60 min.
+	- czas naprawy 120 min.
+
+Składy i obiegi:
+	- obiegi składów fikcyjne;
+	- poc. osobowe i pospieszne wg "cegły";
+	- poc. towarowe całkowicie fikcyjne;
+	- osobowy do Białegostoku 4:30 po przyjeździe nocuje przy peronie 1.
+
+----------------------
+Adam Kamiński
+adas_kaminski@o2.pl
+28-09-2005

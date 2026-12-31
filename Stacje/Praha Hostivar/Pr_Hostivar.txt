@@ -1,0 +1,9 @@
+Praha-Hostivař GVD 2003
+
+Výjezd 1: směr Praha Vršovice
+Výjezd 2: směr Praha Uhříněves - Benešov - Tábor - Č. Budějovice
+Výjezd 3: směr Praha Libeň
+Výjezd 4: Vlečka Kovošrot
+Výjezd 5: Vlečka INPRO
+
+Ve stanici je fiktivní depo, aby stanice fungovala ve v.1.35.

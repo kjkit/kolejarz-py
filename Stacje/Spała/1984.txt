@@ -1,0 +1,27 @@
+Stacja------> Spała
+Plan Stacji-> obserwacje własne
+Rozkład-----> Służbowy rozkład jazdy pociągów pasażerskich zeszyt I-4 z roku 1984
+Wyjazd------> Tomaszów Mazowiecki prędkość szlakowa 30 km/godz
+Stacja Spała jest maleńką stacyjką położoną  prawie za płotem  (patrząc w stronę kozła oporowego)
+Ośrodka wypoczynkowego dla kolejarzy.
+
+
+Ruch
+-brak przewozów towarowych
+-pociągi oznaczone są jako kursujące na zarządzenie , kursowały więc prawdopodobnie
+w okresie dożynek , kiedy do miasta przyjeżdzali rolnicy władza itd.
+-brak nastawni dwie zwrotnice przestawiane ręcznie
+
+jest to pierwsza w moim życiu stacja przepraszam więc za ewentualne niedociągnięcia   
+
+
+Autor Adam Sosnowski
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com
+ 
+Wykorzystano  programy EDK i patfinder
+w przygotowaniu
+Koluszki
+Mikołajów
+Pękowice
+Żakowice Południowe
+i inne stacje woj. łódzkiego 

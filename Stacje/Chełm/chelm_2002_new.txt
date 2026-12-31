@@ -1,0 +1,39 @@
+		Witam !
+	Rozkład niniejszy nie jest idealnym odzwierciedleniem ruchu kolejowego w Chełmie latem 2002 roku. Jest to spowodowane tym, że w okresie tym ruch towarowy rozpoczął dopiero podnoszenie się po pogromie, jaki zgotował mu ruch  kołowy (drogowy). Na stacji są sytuacje, gdy przejeżdża kilka pociągów dziennie, a czasem tylko kilka na tydzień. Dołożyłem jednak trochę pociągów towarowych i tak znajdujących się przecież w rozkładzie. Ale po przeczytaniu pewnego artykułu w "Sygnałach" dołożyłem jeszcze jedno wahadło węglarek na Ukrainę.
+	Stacja znajduje się na linii Warszawa - Dorohusk - Granica Państwa.
+Kierunek 1 - Rejowiec (Lublin, Warszawa),
+kierunek 2 - Dorohusk (Granica Państwa),
+kierunek 4 - Włodawa,
+kierunek 3 - Chełm Wschodni - pomimo, że kier. 2 także prowadzi do Chełma Wsch., to kier. 3 jest używany do zjazdu ezt na postój na tej stacji oraz wyjazdu/wjazdu pociągów do/z cementowni "Chełm" (żeby było śmieszniej, to i tak pociągi przecinają wtedy tory kierunku 2).        	Wjazdy/wyjazdy pociągów towarowych mogą odbywać się tylko z torów towarowych położonych w centralnej części stacji. Notabene torów tych w rzeczywistości jest więcej, lecz już od kilku lat są zastawione węglarkami (właściciel węgla zbankrutował, czy coś takiego), więc i tak są nieprzejezdne.
+	Lokomotywownia w rzeczywistości nie jest zelektryfikowana, jednak program nie umożliwia jazd lokomotyw luzem jako pociągów, które w rzeczywistości przyjeżdżają właśnie z kier. 3 z Punktu Kontrolnego. Jeśli chodzi o lokomotywownię, to poszedłem także na inne uproszczenie. Otóż w Chełmie są właściwie dwie "szopy" (licząc PK na Wschodnim, to trzy), jednak sprawdziłem reakcję programu na zrobienie odpowiedniego planu - z niekorzystnym skutkiem, choć być może ja coś źle wykonywałem (nie potrafię wstawić przy rozpoczęciu gry różnych lokomotyw do różnych lokomotywowni).
+	W parku również nie ma tyle torów ile znajduje się w grze. Składy ustawione są na dwóch torach jeden za drugim, a część przyjeżdżających późnym wieczorem "nocuje" w peronach.
+	Jedno zdanie o zobrazowaniach pociągów. Nie dysponowałem odpowiednimi rysunkami ukraińskiego wagonu sypialnego (choć wykorzystałem w rzeczywistości doczepiony jeden polski), ale sam stworzyłem bitmapy autobusu szynowego SN81 oraz wagonów do przewozu kredy dopuszczonego do ruchu tylko na odcinku Chełm - Rejowiec (do Rejowca wożą kredę, a do Chełma margiel).
+Zestawienia składów pociągów osobowych są takie, jak w rzeczywistości.
+	Przejścia lokomotyw w większości są autentyczne, jednak prgram nie umożliwia (na razie?) jazd luzem - z konieczności połączyłem nie które zjazdy lokomotyw z wyjazdami.
+	Jako, że SN81 na czas przeglądu jest zastępowany przez SP32 z jedną klasą, tutaj także w jednym z pociągów zamiast autobusu jedzie lokomotywa z jednym wagonem.
+	Dla zabawy także dołączyłem do jednego z pociągów salonkę z Jagodina do Warszawy. Także dla rozrywki przejeżdża przez stację (niejednokrotnie) pociąg sieciowy.
+	Pociąg do Jagodzina i Dorohuska o 5.14 odjeżdża podwójną trakcją: EU07 i SP32 (EU07 jako pierwsza!). Praktycznie SP32 jedzie luzem, ale były kiedyś takie rozkłady, w których obie maszyny jeździły sprzęgnięte. Skład do Jagodina ma byc w pierwszej czesci zestawu!
+
+Plan przejść lokomotyw (22420 i 22421, to SP32 - pozostałe EU07):
+	11133	0.30	-->	22421	5.14	oraz
+	22420	10.41	-->	22421	5.14		(dorobione)
+
+	112	6.33	-->	27100	7.15
+	12103	10.45	-->	21122	11.13
+	11121	12.57	-->	117	15.20
+	11125	16.07	-->	11126	17.06
+	118	16.43	-->	21104	18.35		(dorobione)
+	12125	18.56	-->	11124	15.41		(dorobione)
+	72101	20.51	-->	11114	5.21
+	32123	21.36	-->	23122	4.50		(dorobione)
+Być może, że gdy ukaże się wersja Kolejarza zliczająca punkty karne, dadzą się wychwycić błędy przy przejściach - wtedy proszę o kontakt.
+
+	Elektrowozy oznaczone jako chełmskie umieściłem w lokomotywowni tylko na wypadek np. awarii lokomotywy pociągu przelotowego.
+
+	Życzę przyjemnej zabawy!
+				Artur Garbacz
+
+PS. Oczywiście pliki rysunków należy skopiować do foldera Tabor.
+
+strony3.wp.pl/wp/arturgarbacz
+e-mail - najaktualniejszy znajduje się na powyższej stronie.

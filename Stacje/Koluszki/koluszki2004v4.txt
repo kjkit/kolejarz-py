@@ -1,0 +1,58 @@
+Stacja------> Koluszki
+Plan Stacji-> autentyczny na podstawie planu urządzeń srk i planu świetlnego i obserwacji własnych
+Rozkład-----> 2004 według służbowych zeszytów 101,161,171,180,272,390+dodatki 2abcd 4b +Ścienny odj/przyj
+Wjazd-1---->Skierniewice,Kutno,Łowicz,warszawa,Terespol,Małaszewicze
+Wjazd-8 u góry---->Wagonownia i baza remontażowo montażowa,Bocznica Odlewni żeliwa(nieczynna),Jednostka wojskowa Regny(nieczynna) kilka razy do roku jeżdża tam wagony do naprawy na polecenie dyspozytora nie są ujęte w służbowym rozkładzie jazdy
+Wjazd-2---->CPN,baza magazynowo-przeładunkowa NAFTOBAZY obecnie PKN ORLEN
+Wjazd-3---->Słotwiny,Tomaszówmazowiecki,Drzewica,Radom,Skarżysko-kamienna,Idzikowice(połaczenie z CMK)
+Wjazd-4---->praktycznie tylko przyjazdy EN57 z Łodzi Fabr i niektóre towarowe
+Wjazd-5---->Piotrków trybunalski,Radomsko,Częstochowa,Gliwice,Katowice,Kraków,Zabrzeg Czarnolesie,Praga,Budapeszt
+Wjazd-6---->Gałkówek, Łódź Kaliska-lokomotywownia,Łódź Olechów-stacja rozrządowa,lokomotywownia,postój
+            pustych EZT ,Zgierz,Kutno,Płock,Bydgoszcz,Gdańsk,Poznań,Rzepin,Sieradz,ostrów wielkopolski
+            Franfurkt n/Odrą,Wrocław,
+CO NOWEGO
+poprawienie rozkładu jazdy lokomotyw luzem
+dodanie widoków składu według 2a,b,c,d,4b
+dodanie pociągów przewoźnika PCC Rail szczakowa(dawniej KP szczakowa)
+Ruch
+UWAŻAĆ ABY POCIĄGI Z WJAZDU 1 KIEROWAĆ NA DOLNA CZĘŚĆ PERONÓW , Z POZOSTAŁYCH NA GÓRNĄ-INACZEJ PRZEBIEGI SĄ SPRZECZNE
+z dodatku 4b wynika że pociągi zdawcze po przyjeździe ze słotwin jadą po postoju z powrotem do słotwin jak zrobiłem trochę odstępstw do dodatku,
+bo jeżdzenie w te i z powrotem z pustymi cysternami nie ma moim zdaniem sensu
+
+zrezygnowałem z pociągów z wagonami do naprawy i lokomotyw luzem od nich bo tory do wagonowni są zarośnięte , 
+Bardzo ważny węzeł kolejowy od momentu wybudowania w 1868r linii do Łodzi 
+Lokomotywy
+Ty2,sp32 kursowały do pierwszej połowy lat osiemdziesiątych z pociągami do Skarżyska , Opoczna
+EN 56 j.w. lecz na trasie łódź -skierniewice
+EP07,EP09 pojawiają się od czasu do czasu z pociągami warszawa-łódź,łódź-warszawa
+EN57 pocżatkowo żółto-granatowe potem pomarańczowe a coraz częściej niebiesko-żółte(nowe malowanie obowiązujące wszystkie ZPR)
+EU07,ET22 jak zawsze wszędzie popularne
+EP05,EP08 kursowały do początku lat dziewiędziesiątych z pociągami dalekobieżnymi,expresami ( na podstawie zeszytu 101 z 1990)
+3E,4E, ,TEM2 sprzęgnięte ze sobą widziałem kilka razy z pociagiem przewożnika PCC RAil
+ET41 ET42 widzialem kilka razy w koluszkach z pociągami rozpoczynającymi bieg z roku na rok
+coraz mniej
+ET 40 nie było ich tutaj
+<->,-> relacja
+Perony
+z uwagi na możliwości kolejarza schemat nie odzwierciedla rzeczywistej wielkośći i długości peronów
+Peron1-pośpieszne 1<->7 oraz EZT ze Skierniewic kończące bieg 
+peron 4 to w rzeczywistości peron 1a
+Peron1A-EZT zaczynajace  i kończące bieg ->7  ->6 -ze składów kończących bieg przy peronie 1 i wachadła 6<->6 7<->7 
+Peron2 EZT do Skierniewic oraz pociągi 1<->6 i pozostałe EZT zaczynające bieg ->6
+często stoją tu pociągi towarowe które mają kilka minut postoju
+Peron3 ->4 i ->6 
+to ogólne wskazówki należy zerkać na rozkład jazdy
+
+Inne
+Lokomotywownia Łódź olechów czas zamówienia 21 minut czas naprawy 60 minut
+KL-"grzybek"-nastawnia,zależnośći realizowane przez urządzenia przekaźnikowe ,pulpit kostkowy,PBL
+KLM Nastawnia manewrowa realizuje przebiegi koło toru wyciągowego(punkt manewrowy nad wyjazdem 1)
+obiegi ezt z wyjątkiem kilku nieścisłości według dodatku 2D (piątek roboczy)
+pociag relacji wałbrzych szczawienko-słotwiny według dodatku 4b może skończyć bieg w koluszkach
+w kolejarzu nie ma możlwości wysyłania pociągu w trasie alternatywnej 
+rozkład jazdy pociągów do cpn nie jest nigdzie normowany ,więc  jest fikcyjny,sporadyczne są kursy do składu opału zwłaszcza w okresie zimy .
+
+często zdarza się że ledwo pociąg wyjechał wyjazdem 1 a już " zgłasza się " następny taka sytuacja ma często miejsce  w rzeczywistości
+na uwagi dotycżce rozkładu, przebiegów itd. czekam pod adresem nastawniadysponujaca-wytnijto@gmail-wytnijto.com
+wykorzystano programy eroz pathfinder i edk dziękuję Pawłu Jóźwickiemu za cenne uwagi i wszystkim kolejarzom za okazaną życzliwość 
+

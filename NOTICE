@@ -1,0 +1,36 @@
+Kolejarz Python (kolejarz-py)
+=============================
+
+Port oraz dalszy rozwój symulatora ruchu kolejowego Kolejarz (v1.77)
+w języku Python 3 z interfejsem PySide6 (Qt6).
+
+1. Kod portu Python/Qt6, dokumentacja SDD, testy i nowe funkcje
+---------------------------------------------------------------
+Copyright (c) 2026 kjkit (https://github.com/kjkit/kolejarz-py)
+
+Kod źródłowy portu w Pythonie/PySide6, specyfikacja SDD (katalog docs/),
+testy automatyczne oraz nowe funkcjonalności rozwijane powyżej wersji v1.77
+udostępniane są na licencji GNU General Public License v3.0 (GPL-3.0).
+Pełny tekst licencji znajduje się w pliku LICENSE.
+
+2. Oryginalny program Kolejarz v1.77 (Borland C++ Builder 6)
+------------------------------------------------------------
+Autorzy oryginału:
+- Piotr Fulmański
+- Paweł Jóźwicki
+
+Oryginalne repozytorium C++: https://github.com/paweljj/kolejarz
+Archiwalny fork C++:         https://github.com/kjkit/kolejarz
+
+3. Oryginalne zasoby gry (Stacje, Tabor, Kafelki, Dźwięki)
+----------------------------------------------------------
+Pliki w katalogach:
+- Stacje/
+- assets/tabor/
+- assets/tiles/
+- assets/audio/
+
+stanowią własność ich pierwotnych autorów (rozpowszechniane w oryginale
+jako freeware) i NIE podlegają relicencjonowaniu na warunkach GPL-3.0.
+Pełna lista twórców stacji, rozkładów jazdy, grafik taboru i dźwięków
+znajduje się w oryginalnej dokumentacji gry oraz w oknie „O programie”.

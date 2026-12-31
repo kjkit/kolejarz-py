@@ -1,0 +1,21 @@
+                  Bielsk Podlaski 2009/2010
+
+WYJAZD:
+1-kierunek Czeremcha
+2-kierunek Białystok
+
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znajduje sie w Czeremsze i Białymstoku, ale na potrzeby gry w nagłych przypadkach umieściłem ją na samym dole stacji
+
+
+UKŁAD TOROWY:
+Układ torowy stacji z w wlasnych obserwacji.
+
+SKŁADY I LOKOMOTYWY:
+Autobusy szynowe na postawie obserwacji własnych. Towarowe to czysta fikcja, ale pociągi towarowe bywają na stacji,
+najczęsciej w relacji Czeremcha-Bielsk
+
+ROZKŁAD JAZDY:
+Stacja napisana na postawie sieciowego rozkładu jazdy pociagów,obejmuje wszytskie pociągi od Pon do Nd
+

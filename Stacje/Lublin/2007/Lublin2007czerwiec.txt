@@ -1,0 +1,102 @@
+Tu stacja Lublin, tu stacja Lublin...
+
+Ten help będzie się różnił od poprzednich - nie mam tyle czasu 
+(a wiecie, ile godzin zabierało mi jego napisanie?)
+
+Zrobimy tak - nowym graczom radzę poczytać plik Lublin2006.txt, a następnie to, co poniżej.
+Starzy "wyjadacze" mogą graniczyć się do hepla poniżej - sprawdźmy formę FAQa:)
+
+1. STACJA
+1.1 Co to za nowe miejsce oznaczone literą "M"?
+	Idąc wzorem poprawionej w ubiegłym roku symulacji Lublin1985 umożliwiłem wysyłanie 
+	i odbiór luzaków z i na Tatary na tor defacto manewrowy. Uwaga! Nie można z niego 
+	ustawić przebiegów w innych kierunkach.
+1.2 Poniżej torów dla EZT jest sporo loków "wycofanych". Dlaczego nie da się ich przestawić?
+	To celowy zamył. Tor łącznikowy "po lewej stronie stacji" między torami postojowymi 
+	dla e-loków a częścią towarową jest zastawiony przez elektrowozy i spalinówki 
+	wycofane do napraw (lub złomowania?). W grze udało mi się ustawić tam tylko SU45, 
+	a reszta stoi trochę poniżej. Manewrować trzeba przy nastawni LbC.
+1.3 Czy "kibelki" cały czas odstawia się tylko na tory oznaczone literami "E,Z,T"?
+	Potwierdziły się przypuszczenia sprzed roku, że w ciągu dnia niektóre ezety są 
+	odstawiane na tory postojowe dla tradycyjnych składów wagonowych.
+
+2. ROZKŁAD
+2.1 Co to za rozkład?
+	Oparłem się o dodatki (dawne oznaczenie): 2a/b/c/d i dane z KWR. Symulacja obrazuje 
+	sytuację z rozkładu 2006/7 po 2. korekcie - stan na pierwszy tydzień czerwca. W ruchu 
+	pasażerskim przedstawiłem maksymalną liczbę pociągów - w zasadzie są to założenia 
+	pod sezon wakacyjny i dzień roboczy, ale uwzględniłem też np. weekendowe CISY. 
+	Rozkład pociągów towarowych to rozkład podstawowy i pociągi rzeczywiście kursujące 
+	na przełomie maja i czerwca. To samo dotyczy ruchu służbowego (w tym pociągów 
+	technologicznych) i luzaków. W odróżnieniu od Lublina2006 nie zaufałem "trasom 
+	katalogowym" z KWR - część znich nie została wykorzystana, a i co do relacji można 
+	było mieć zatsrzeżenia. 
+2.2 Które pociągi w tej symulacji odjeżdżają z toru oporowego przy peronie 1?
+	Są to pociągi odjeżdżające o godz.:
+	5.20 4411 do Stalowej Woli Płd.
+	6.10 21504 BYSTRZYCA do Kutna
+	7.20 Ex21410 NIDA do Gdyni Gł.
+	7.54 4413 do Stalowej Woli Płd.
+	10.30 27100 WIENIAWSKI do Poznania Gł.
+	12.25 4415 do Stalowej Woli Płd.
+	16.08 4417 do Stalowej Woli Rozw.
+	18.08 413 do Rzeczycy
+2.3 Czy obieg składu REJA jest przedstawiony realnie?
+	Pod koniec maja faktycznie skład REJA przyjeżdżający przed 14.00 przestał przechodzić 
+	na REJA odjeżdżającego po 14.00. Te wagony de facto stoją dobę i przechodzą na REJA
+	następnego dnia. W Kolejarzu nie można tego zasymulować. Żeby jednak uniemożliwić
+	proste przestawianie z REJA na REJA, wpadłem na pomysł na połączenie jego obiegu z
+	obiegiem wahadła jeżdżącego z wagonami do/z naprawy w ZNTK w Hrubieszowie. Dlatego 
+	też wagony te po przyjeździe są odstawiane "do naprawy" pod zadaszone tory.
+2.4 Jakie są powody niekonsekwencji numeracji pociągów technologicznych oraz luzaków?
+	To pytanie do PKP PLK. W tej grze fikcyjne są już tylko numery składów bocznicowych. 
+	W pozostałych zmiana może dotyczyć tylko konieczności zastąpienia 0 na początku 
+	przez 9, bo "Kolejarz" tego nie	toleruje.
+2.5 Dlaczego w tej symulacji nie ma zdawek do bocznicy oznaczonej numerem 7?
+	W zasadzie została tam tylko bocznica Cukrowni Lublin, a ruch pociągów odbywał się
+	tam w sezonie buraczanym. Teraz go nie ma, a mówi się, że w ciągu roku Cukrownia
+	Lublin zostanie zlikwidowana. Może wreszcie ten nieznośny fetor na stacji zniknie:)
+2.6 Skąd pewność, że pociąg turystyczny 12601/82600 jest do/z Kołobrzegu?
+	W ubiegłym roku pisałem, że nie znam stacji końcowej tego pociągu. Dopiero z 
+	obserwacji dowiedziałem się, że jechał do Giżycka, ale w tym roku będzie to łącznik 
+	do pociągu Warszawa Zach. - Kołobrzeg. Będzie jeździł na zmiany turnusów kolonijnych.
+	A numer 82600 oznacza nawet bezpośredni kurs z Kołobrzegu, choć raz miał pojechać
+	tylko ze Sławna.
+
+3. TABOR
+3.1 Dlaczego tak mało jest lokomotyw serii EU07 i SU45?
+	Fakt, że dodatki przewidują ich pracę przy każdym pociągu pasażerskim nie oznacza, 
+	że to one prowadzą pociągi. Obecnie w Lublinie są duże braki obu tych serii. Braki 
+	te wypełniają: SM42 oraz ET22 (także z CM Bydgoszcz, ale nie da się teraz wprowadzić 
+	tablicy prawdopodobieństwa dotyczącej także Zakładu Taboru - ich obecność 
+	zasygnalizowałem obsługą pary brutta). Gracz jako dyspozytor decyduje, co wysyła 
+	- a to zależy od tego, co akuratma pod ręką:) Jak w życiu:) Dodam tylko, że trochę 
+	"siódemek" jest w naprawie, część odstawionych, a SU45 poszły zwiedzać Roztocze:)
+	Co ciekawe te "siódemki" stały się sławne na całą Polskę po strajku w lubelskim Cargo,
+	żeby później ostudzić emocje i podkreślić ich odmienność własnościową - należą do PKP
+	Przewozy Regionalne - stały później w nietypowym miejscu, na torach postojowych wraz
+	z resztą taboru PKP PR. Wiosną pojechały do Opola lub Oleśnicy uwaga... przez Kraśnik
+	na haku ciągnącej je spalinówki:)
+3.2 Dlaczego niektóre wagony i lokomotywy nie wyglądają tak, jak w rzeczywistości?
+	To prawda. Np. wagony Bhr oraz loki prywaciarzy zastąpiłem innymi, bo po prostu nie 
+	ma ich teraz narysowanych. Pomóż i zrób brakujące tekstury, a jeśli zostaną 
+	zaakaceptowane przez grono fachowców, ja różnież z przyjemnością je dołączę w 
+	następnych wersjach.
+3.3 Dlaczego niektóre loki w oznaczeniu Zakładu Taboru mają "Lublin*" (z gwiazdką)?
+	Jeśli czegoś nie opisałem w tym pliku, zerknij do pliku "Lublin2006.txt" - 
+	w katalogu z ubiegłoroczną wersją. A jeśli tam nie ma odpowiedzi na jakieś pytanie - 
+	napisz: ltek@wp.pl (pierwsza litera to L) - odpowiem, a Twoje wątpliwości wzbogacą 
+	FAQ-a. Najwięcej maili przez ostatnie pół roku dotyczyło tej kwestii, dlatego po
+	namyśle część sugestii dotyczących obiegów loków z gwiazdką lub bez poprawiłem, jak
+	też "wyprostowałem" sprawę ET41 czekających w rezerwie na ewentualne zastępstwo za
+	maszyny uszkodzone.
+
+
+Miłej zabawy!
+Autor: Michał Lipiński
+
+Korzystałem z programów: 
+Edytor (stacji) dla Kolejarza (EdK), PathFinder (PF) oraz eRozkład (eR).
+
+Stacja Lublin powróci... w rozkładach z lat 1980-85(już jest)-90-95-2000-05(już jest)-07, 
+ale najpierw Dęblin2007 - cierpliwości...:)

@@ -1,0 +1,63 @@
+
+		__________________________________
+
+		     KOŁOBRZEG - ROZKŁAD 2004
+		__________________________________
+
+W rozkładzie jazdy na lato 2004 występuje dużo pociągów łączonych, taki, a nie inny wygląd prac
+manewrowych na stacji (przełączanie wagonów między poc, formowanie właściwej kolejności wagonów)
+wynika z dodatku 2b do SRJP, jak i własnych obserwacji.
+	
+		__________________________________
+
+			      STACJA
+		__________________________________
+
+Układ torowy stacji wykonany przez Rafała Siejakowskiego (z moimi małymi przeróbkami)
+jest dokładnym odzwierciedleniem stanu rzeczywistego. "Nieczynne" bocznice na schemacie
+stacji są w rzeczywistości wykorzystywane przez wczasy wagonowe. Na potrzeby gry tory
+znajdujące się na północ od lokomotywowni jak również tor do lokomotywowni zostały
+zelektryfikowane; na prawdziwej stacji w tym miejscu znajduje się niezelektryfikowana
+hala dla EZT; wciąganiem i wyciąganiem lokomotyw i EZT z hali i szopy zajmuje się
+lokomotywka SM03. Niestety, ponieważ w Kolejarzu nie jest możliwe wepchnięcie EZT przez
+lokomotywę spalinową na tory bez trakcji, SM03 pozostaje w zasadzie bezrobotna;
+ewentualnie można jej użyć do wyciągania EZT i pojedynczych loków z torów postojowych.
+Wyciąganie nią dłuższych składów byłoby już mało realne lub w ogóle niemożliwe (raczej
+trudno za pomocą lokomotywy o mocy silnika 150KM ruszyć 12 wagonów).
+Wyjazd nr 1 - Koszalin, Trójmiasto
+Wyjazd nr 2 - Białogard, Poznań, Szczecin
+Wyjazd nr 3 - Goleniów (i dalej Szczecin)
+Wyjazd nr 4 - Kołobrzeg Port
+
+		__________________________________
+
+                     KILKA RAD DOTYCZĄCYCH GRY
+		__________________________________
+
+Dolny tor peronu I (ślepy) jest krótki i mieści zazwyczaj składy osobowe, czasem krótkie
+składy dalekobieżne - do 6 wagonów. Bywają sytuacje, że trzeba podstawiać dwa składy
+na jeden tor.
+Składy w większości czekają na torach postojowych poniżej wyjazdu na Białogard (nr 2),
+w razie potrzeby używane są również niezelektryfikowane tory u góry schematu.
+Manewry zazwyczaj wykonuje tylko jedna lokomotywa SM42 (najczęście pada na nr 1005).
+EZT oraz szynobus stacjonują na torach koło lokomotywowni. Lokomotywy albo w lokomotywowni,
+albo na punktach postoju dla lokomotyw powyżej wyjazdu na Goleniów (nr 3).
+
+
+		__________________________________
+
+			       INNE
+		__________________________________
+
+*brak jest pociągów towarowych, nie zdobyłem żadnych danych
+*powstanie rozkładu ułatwił program StationInfo 1.0
+*Wszelkie uwagi nt. stacji, przebiegów, składów itp. proszę przesyłać na mój e-mail: 
+
+		_____________________________________
+ 		                     
+			  mk_koszalin@pf.pl
+		_____________________________________
+
+Miłej zabawy!
+Marek Skrzypkowski
+www.mk.koszalin.prv.pl

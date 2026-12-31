@@ -1,0 +1,57 @@
+             
+                Kępno 2005
+
+Stacja jako nieliczna na sieci PKP jest dwupoziomowa, podobnie jak Kostrzyn.
+Wlaściwa stacja położona na linii Herby Nowe - Oleśnica, górne perony obsługują linie Kluczbork - Poznań.
+Linia wybudowana i oddano do eksploatacji w marcu 1872, jako Oleśnica - Podzamcze (obecnie Wieruszów).
+W 1926 r. wybudowano linię Kalety - Podzamcze oraz łącznice wschodnią.
+Zelektyfikowano a pażdzierniku 1981 r odcinek Herby Nowe - Kępno oraz łacznice wschodnia i zachodnia
+--------------------------------
+
+Kierunki:
+ 1 - Wieruszów ( Herby Nowe ),
+ 2 - Hanulin ( Ostrów Wlkp. ) - łącznica wschodnia,
+ 3 - Syców ( Oleśnica - zamknieta dla ruchy pasażerskiego ),
+ 4 - Hanulin ( Ostrów Wlkp. ) - łącznica zachodnia,
+ 5 - Namysłów ( zamknieta dla ruchu ),
+ 6 - Hanulin ( Ostrów Wlkp. ) - łącznica środkowa (tylko ruch manewrowy),
+ 7 - Hanulin ( Ostrów WLKP. ) - linia Kluczbork - Poznań
+ 8 - Słupia ( Kluczbork ) - linia Kluczbork - Poznań
+
+Zakład Taboru Ostrów Wielkopolski oddalony o 42 km, na miejscu Sekcja Taboru (lokomotywownia).
+Czas oczekiwania na przyjazd loka 5 minut.
+
+--------------------------------------------
+
+Układ torowy odwzorowany w 100% (stan na dzień 29.06.2004).
+
+--------------------------------
+Rozkład jazdy i składy są tak jak w rzeczywistości.
+Dodatkiem poprawiającym atrakcyjność są poc. towarowe, które kursowały do 
+grudnia 2002 i nie wiadomo czemu zostaly "zdjęte", mimo iz nie brak czasów
+na ich przejazd, jak i stan infrastruktury jest bardzo dobry.
+Pociągi kursują z szybkością:
+kierunek  pasażerskie   towarowe
+    1	  95 km/godz    70 km/godz
+    2	  60 km/godz	40 km/godz
+    3	  80 km/godz	50 km/godz
+    4	  50 km/godz	40 km/godz
+    5	  niekursują	30 km/godz
+
+------------------------------------
+
+    UWAGA !!!
+
+ Dla umożliwenia wymiany uszkodonje lokomotywy na górnych peronach dodałem możliwość jazdy na nie.
+
+-------------------------------------
+Przy tworzeniu symulacji pomogły:
+Edk 2.35 PathFinder 2.0 eRozkład 0.72
+
+Wszelkie uwagi kierować pod adres:
+Roman Sołtysiak 
+http://sserv.republika.pl
+soltysr@wp.pl
+GG 5152320
+
+Copyright 17.07.2005

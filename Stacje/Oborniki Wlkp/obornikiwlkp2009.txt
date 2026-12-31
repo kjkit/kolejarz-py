@@ -1,0 +1,34 @@
+STACJA OBORNIKI WIELKOPOLSKIE - LATO 2009
+
+OBORNIKI WLKP. to stacja pasażersko - towarowa obecnie o małym znaczeniu,
+na linii Poznań Główny - Piła Główna. Powstała ona 15.05.1879 r.,
+a zelektryfikowano ją 21.11.1990 roku. Istniała  tu jeszcze od 01.02.1910 r.
+linia Oborniki Wlkp. - Wronki, którą z braku zainteresowania przewozami
+pasażerskimi i towarowymi ostatecznie 01.06.2008 roku rozebrano.
+
+Rozkład pasażerski autentyczny z lata 2009 roku.
+Rozkład towarowy według własnych obserwacji.
+Lokomotywownia CM Poznań Franowo. Czas zamówienia loków 120 minut.
+
+Parowóz Pt 47-65 MT Wolsztyn czynny w chwili tworzenia symulatora oraz używany
+skład w kolorze oliwkowym w specjalnym pociągu „Pod parą” umieściłem
+z sympatii do parowozów.
+
+Odzwierciedlenie torowiska w 90%. Ruch sterowany jest semaforami świetlnymi.
+Stacja posiada 2 niezadaszone perony w sumie o 3 krawędziach.
+Wyświetlanie PERONÓW - Opcje/Ustawienia/Kolory/Zaznaczamy - Wyświetlaj
+rysunek jako tło dla schematu stacji.
+
+UWAGA! Zalecane ustawienie zegara symulatora: 4 - 4,5.
+
+Kierunki:
+1. Bocznice zakładów „Metalplast” - kierunek południowo - wschodni
+2. Poznań Główny, Katowice, Kraków, Wrocław - kierunek południowy
+3. Piła główna, Kołobrzeg, Koszalin, Słupsk - kierunek północny
+
+Autor: Szymon Woelke
+graf_pol@poczta.onet.pl
+
+
+
+Stacja została stworzona 2009-11-01 przy pomocy programu PathFinder 2.0., EdyTorTor 1.01 i eRozkład 0.72.

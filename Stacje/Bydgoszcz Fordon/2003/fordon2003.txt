@@ -1,0 +1,19 @@
+Bydgoszcz Fordon 2003
+
+Symulacja ukazuje jak PKP utrzymuje ruch na bocznych liniach
+(obraz nędzy i rozpaczy)
+Układ torowy odwzorowany w 100% (stan na dzień 29.01.2003)
+Rozkład jazdy i składy są również tak jak w rzeczywistości
+
+Lokomotywownia Bydgoszcz Wschód 
+czas oczekiwania na przyjazd loka 15 minut
+Lokomotywownię wstawiłem tylko po to aby w razie zepsucia 
+się EZT było czym  zabrać ową jednostkę.
+Przy tworzeniu symulacji pomogły:
+Edk 2.35
+Station Info 1.0
+PathFinder 2.0
+
+Wszelkie uwagi kierować pod adres:
+Bartłomiej Jasiński
+btmtk@poczta.fm

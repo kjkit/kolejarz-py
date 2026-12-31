@@ -1,0 +1,54 @@
+******************** INFORMACJE O STACJI ********************
+
+--- OGÓLNE ---
+Stacja: Żyrardów
+Rozkład: opracowany na podstawie SRJP (12.12.2004-10.12.2005)
+Rozkład jazdy jest dla każdego piątku roku szkolnego. Dodatkowo, dla urozmaicenia gry umieściłem kilka
+pociągów, m.in. POGORIA rel. Ełk/Suwałki-Bielsko Biała Główna-Ełk/Suwałki kursująca jedynie w okresie
+wakacji, pociągi pielgrzymkowe uruchamiane 15 VIII, a także specjalne pociągi na przystanek
+WOODSTOCK uruchomione w dniach 03.08.2005 (do Kostrzyna) i 07.08.2005 (z Kostrzyna).
+Obiegi EZT: na podstawie dodatków do SRJP
+
+--- WYJAZDY ---
+WYJAZD nr 1: Skierniewice (najbliższa stacja: Sucha Żyrardowska)
+WYJAZD nr 2: Warszawa (najbliższa stacja: Międzyborów)
+WYJAZD nr 3: Zakłady Przemysłu Pończoszniczego STELLA S.A./Zakłady Lniarskie ŻYRARDÓW S.A.
+WYJAZD nr 4: POLMOS Żyrardów
+WYJAZD nr 5: Zakłady Technicznych Wyrobów Włókienniczych
+WYJAZD nr 6: Zakłady STABAR
+
+Uwaga! Wiele torów wyjazdowych do zakładów jest mocno zarośnięta, jednak
+z racji tego, że tory tam są to zostały na schemacie umieszczone.
+
+--- PERONY I TORY POSTOJOWE ---
+PERON 1 (tor północny): pociągi jadące w kierunku Skierniewic a także kończące bieg w Żyrardowie
+PERON 2 (tor południowy): pociągi jadące w kierunku Warszawy
+
+TORY POSTOJOWE DLA POC. OSOBOWYCH: EN57 stacjonują na torze za peronem pierwszym
+w kierunku Skierniewic
+
+--- LOKOMOTYWOWNIA ---
+Czas oczekiwania na przyjazd lokomotywy (CM Warszawa): 60 minut
+Czas naprawy lokomotywy: 2 godziny (120 minut)
+Lokomotywą z Zakładu Taboru należy podjechać do pierwszego punktu postojowego.
+Lokotowywą, którą chcemy odesłać do Zakładu Taboru, należy podjechać do punktu postojowego przed
+wyjazdem nr 1, a następnie odesłać do lokomotywowni.
+
+--- ROZKŁAD ---
+Rozkład jazdy pociągów pasażerskich jest dokładnym odzwierciedleniem ruchu na stacji.
+Rozkład jazdy pociągów towarowych jest stworzony na podstawie służbowego rozkładu jazdy pociągów
+towarowych obowiązującego w 1999 roku. Jednak został przeze mnie trochę urozmaicony poprzez
+zastosowanie odłączania i przyłączania grup wagonów. Fikcyjne są grupy wagonów odjeżdżające do fabryk
+i zakładów przemysłowych.
+
+--- INNE STACJE ---
+*Mińsk Mazowiecki
+*Puszcza Mariańska
+*Skierniewice
+*Siemiatycze
+
+--- AUTOR ---
+Michał Rudnicki, Skierniewice
+michal.rudnicki@gazeta.pl
+
+*************************************************************

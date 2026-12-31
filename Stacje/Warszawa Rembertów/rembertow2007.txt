@@ -1,0 +1,100 @@
+		------------------------------------------------------------------------
+			Stacja Warszawa Rembertów
+		------------------------------------------------------------------------
+
+Oto Warszawa Rembertów - stacja "rozrządowa" węzła Wschodniego dla pociągów jadących ze wschodu.
+	Tutaj tory rozgałęziają się na grupę podmiejską i dalekobieżną (idące do Warszawy Wschodniej),
+	oraz towarową, biegnącą do Warszawy Wschodniej Towarowej.
+Schemat obejmuje część osobową z jedynym peronem na stacji, oraz część towarową, w tym rampy
+	rozładowcze do materiałów sypkich. A po lewej stronie przedstawiłem wiernie odwzorowane
+	wiadukty do bezkolizyjnego rozdzielenia torów.
+
+Układ torowy - w części pasażerskiej - zgodny z rzeczywistością co do rozjazdu. Jedyny części błąd
+	części towarowej, to mniejsza ilość torów w rampach wyładowczych, ale moim zdaniem błąd
+	nieistotny, gdyż i tak pociągów nie ma dużo.
+Obecnie - po modernizacji - torami głównymi są tory dalkobieżne, a głównymi dodatkowymi
+	- podmiejskie. W ten sposób pociągi dalekobieżne mogą przejeżdżać	przez stację bez zwolnień.
+
+
+	----------------------------------------------------------
+		Wjazdy/wyjazdy:
+	----------------------------------------------------------
+
+	1 - Warszawa Wschodnia Osobowa - pociągi podmiejskie (KM);
+	2 - Warszawa Wschodnia Osobowa - pociągi dalekobieżne (PR, IC);
+	3 - Warszawa Wschodnia Towarowa+przelotowe pociągi towarowe na drugą stronę Wisły;
+	4 - Mińsk Mazowiecki;
+	5 - Zielonka i dalej na Białystok;
+	6 - Elektrociepłownia Kawęczyn;
+
+
+	------------------------------------------------------------------------
+		Tory postojowe/towarowe/inne:
+	------------------------------------------------------------------------
+
+	- Tory niezelektryfikowane mniej więcej na środku schematu, na górze, to wspomniane rampy
+		do materiałów sypkich oraz tory, skąd odjeżdżają składy do EC Kawęczyn;
+	- tory postojowe z prawej strony peronu zostały wybudowane z myślą o postojach SKM-ek,
+		kiedy dojeżdżały ode tylko do Rembertowa. Obecnie, w wyniku przedłużenia trasy
+		do Sulejówka, w Rembertowie stają tylko dwa składy SKM. Tory te można swobodnie
+		wykorzystywać w przypadku uszkodzonych lokomotyw - wtedy lok dobry, po przyjeździe
+		na stację może poczekać na skład właśnie na tych torach;
+	- peron jest tylko jeden, wyspowy; przy nim zatrzymują się wszystkie "osobówki", natomiast
+		wszystkie składy przelotowe przejeżdżają przez stację torami "dalekobieżnymi".
+
+
+	--------------------------------------------------------
+		"Semafory stacyjne"
+	--------------------------------------------------------
+
+	Aby usprawnić ruch na stacji i jednocześnie bardziej go urealnić, wprowadziłem na torach
+		głównych i głównych dodatkowych wychodzących w "lewą" stronę stacji strzałki,
+		oznaczające semafory wyjazdowe. Zasada działania jest prosta:
+	- semafor wyjazdowy - dotyczy pociągów, które nie mogą opuścić stacji z powodu zajętego
+		wyjazdu. Wtedy podjeżdżamy składem pod semafor (strzałkę) i czekamy na zwolnienie
+		wyjazdu. Tym samym nasz pociąg zwalnia miejsce w peronach lub na wjeździe z Siedlec
+		lub Zielonki - poprawia się ruch na stacji i elimunuje częściowe opóźnienia.
+
+
+	--------------------------------------------------------
+		Lokomotywownia:
+	--------------------------------------------------------
+
+	- najbliższa to oczywiście Warszawa Olszynka Grochowska;
+	- czas zamówienia 30 min.
+	- czas naprawy 120 min.
+	- przy wjeździe do elektrociepłowni umieściłem pole postojowe z dwoma tamarami. Są to
+		lokomotywy należące do EC Kawęczyn, które wciągają węgiel do zakładu i wyciągają
+		puste węglarki z powrotem na stację. Kolejarz nie pozwala na przyjazd lokomotywy
+		luzem i powrót ze składem, dlatego w symulacji tamary są "ściągane" właśnie z tego
+		pola. Jest to chyba najbardziej zbliżony manewr do realnego.
+
+
+	--------------------------------------------------------
+		Składy i obiegi:
+	--------------------------------------------------------
+
+	- składy pociągów nierzewczywiste brak odpowiednich danych;
+	- obiegi pociągów SKM i dalekobieznych rzeczywiste - za stronami internetowymi PKP;
+	- rozkłady jazdy pociągów osobowych, SKM i dalekobieżnych zgodne z "cegłą" na rok 2007;
+	- rozkład poc. towarowych - relacje na podstawie innych symulacji, godziny wedle wyobraźni;
+
+
+	------------------------------------------
+		AUTORZY
+	------------------------------------------
+   ___________________________________________________
+1. pomysł:
+		Mateusz Białkowski
+		mati1215@poczta.onet.pl
+		gg: 5524737
+   _______________________________________________
+2. przygotowanie danych,
+     opracowanie komputerowe schematu oraz rozkładu:
+		Adam Kamiński
+		adam@bopos.pl
+		gg: 6676645
+
+
+Wołomin 2007
+2007-02-27

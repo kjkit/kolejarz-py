@@ -1,0 +1,8 @@
+Stacja------> Koluszki
+Plan Stacji-> autentyczny na podstawie planu urządzeń srk i planu świetlnego i obserwacji własnych
+Rozkład-----> 2004 według służbowych zeszytów 101,161,171,180,390,192,194 +Ścienny odj/przyj 
+rozkład jazdy 2005 aż roi się od służbowych ezt
+wersja rj ważna od 7 lutego (po protestach pasażerów dołożono kilka porannych pociągów)
+w symulacji brakuje pociągów ptigk rybnik i ptigk zabrze- nie wiem w których zeszytach ujęty jest
+rozkład tych przewoźników  PKP cargo powoli wycofuje się z koluszek
+

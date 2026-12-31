@@ -1,0 +1,27 @@
+Železniční stanice Kamenné Žehrovice byla v minulosti důležitou stanicí, která 
+zajišťovala odvoz uhlí z dolů. V současnosti je již těžba uhlí zastavena.
+
+Výjezd 1: směr Kladno - Praha
+Výjezd 2: směr Lužná u Rak. - Chomutov
+Výjezd 3: vlečka na Důl Schoeller
+Výjezd 4: vlečka na Důl Nosek
+Výjezd 5: vlečka na Důl Wanieck
+
+Pro snažší orientaci mají vlečkové vlaky čtyřmístná čísla.
+Výjezd 3: 3001, 3002, atd.
+Výjezd 4: 4001, 4002, atd.
+Výjezd 5: 5001, 5002, atd.
+
+Obsluhu vlečky Důl Wanieck provádí lokomotivy Dolu Nosek.
+Po příjezdu z dolu Nosek lokomotiva nejprve odveze prázdné vozy na Důl Wanieck,
+přiveze ložené vozy a potom teprve odveze zátěž pro Důl Nosek
+
+Vozy určené k vykládce v Žehrovicích se odstavují na 2. kolej, což je kolej, v jejímž 
+pokračování je výjezd 3.
+
+Lokomotivní depo ve stanici ve skutečnosti není. 
+
+Simulace zachycuje provoz kolem roku 1980. 
+
+Jindřich Čížek
+jindrcizek@quick.cz

@@ -1,0 +1,129 @@
+		-----------------------------------------------------------------------------------
+			Stacja Warszawa Wschodnia 2007
+		-----------------------------------------------------------------------------------
+
+Tej stacji przedstawiać chyba nie trzeba. Jedna z obsługujących najwięcej pociągów na dobę stacja
+	stanowi punkt przesiadkowy pasażerów jadących "na drugi koniec Polski" 
+	oraz bazę wypadową mieszkańców stolicy i okolic.
+
+Układ torowy zgodny z rzeczywistością co do rozjazdu. Schemat otrzymałem o Michała Rudnickiego,
+	który nie jest jego autorem. Trochę go zmieniłem na potrzeby Kolejarza, jednakże jeśli
+	znajdzie się Autor tegoż schematu, proszę o kontakt - będę wdzięczny za formalną zgodę
+	na użytkowanie schematu,
+
+
+	----------------------------------------------------------
+		Wjazdy/wyjazdy:
+	----------------------------------------------------------
+
+	1 - Warszawa Centralna, a dalej W-wa Zachodnia i cała Polska zachodnia,
+		półncno-zachodnia i południowo-zachodnia (pociągi dalekobieżne);
+	2 - Warszawa Śródmieście, a dalej W-wa Zachodnia i zachód Mazowsza
+		(pociągi podmiejskie, SKM);
+	3 - Warszawa Gdańska / Warszawa Praga - Gdańsk, Olsztyn;
+	4 - Mińsk Mazowiecki / Białystok, a dalej Siedlce lub Dęblin
+		(pociągi dalekobieżne);
+	5 - Warszawa Rembertów, a dalej Mińsk Maz. lub Tłuszcz
+		(pociągi podmiejskie, SKM);
+	6 - Dęblin (pociągi dalekobieżne);
+	7 - Warszawa Olszynka Grochowska, a dalej Otwock (pociągi podmiejskie).
+
+	------------------------------------------------------------
+		Perony
+	------------------------------------------------------------
+
+Perony 1-5 obsługują pociągi dalekobieżne, 5-8 pociągi podmiejskie:
+
+	1, 2 - pociągi przelotowe i rozpoczynające bieg na Wschodniej, jadące w kierunku
+		Warszawy Zachodniej;
+	3 - peron dodatkowy do obsługi wszystkich pociągów, które "nie zmieściły się" rozkładowo
+		w pozostałych peronach;
+	4, 5 - pociągi przelotowe i konczące bieg na Wschodniej, jadące od strony W-wy Zachodniej,
+		a także niektóre pociągi podmiejskie;
+	6 - pociągi jadące w kierunku W-wy Zachodniej;
+	7 - pociągi jadące od strony W-wy Zachodniej.
+
+W praktyce składy rozpoczynające bieg na II peronie podstawiane są na jego górną krawędź, ponieważ
+	pociągi z wjazdu 3 (Gdynia) moga wjechać jedynie na krawędź dolną.
+Pociągi jadące do Gdyni wjeżdżają na górną krawędź peronu IV.
+Pociągi podmiejskie zatrzymujące się 	przy peronie V zajmują jego dolną krawędź,
+	z której możliwy jest wjazd/wyjazd na tory podmiejskie.
+
+
+	------------------------------------------------------------------------
+		Tory postojowe:
+	------------------------------------------------------------------------
+
+	- "L" żeberko dla lokomotyw przeczepiających się między poszczególnymi składami,
+		w praktyce ekploatowane głównie przez krakowskie EP09;
+	- tory pomiędzy peronami III i IV również służą lokomotywom, szczególnie przyjeżdżającym
+		z Gdyni i Lublina;
+	- tor na przedłużeniu peronu IV także pełni rolę żeberka dla lokomotyw - przy nim nocuje
+		ET22 z Białegostoku, przyprowadzająca Starostę i czekająca na powrotny skład
+	- tory postojowe na przedłużeniu peronu VI, to dwa żeberka dla jednostek,
+		które nie potrzebują zjeżdżać na Grochów, w praktyce składy, które po przyjeździe
+		mają niedużo czasu do odjazdu w podróż powrotną;
+	- tory w prawym dolnym rogu, to stacja postojowa W-wa Grochów. Cztery grupy IC służą
+		składom dalekobieżnym, trzy EZT - podmiejskim.
+
+
+	--------------------------------------------------------------------------
+		Uwagi co do ruchu pociągów
+	--------------------------------------------------------------------------
+
+Ze względu na ciagłe zmiany w rozkładzie (m.in. na odcinku Skierniewice - Koluszki) przyjąłem
+	jako wyjściowy rozkład z okolic marca 2007. Wtedy jeszcze zdarzały się "bipy" do Radomia
+	i Skarżyska Kamiennej.
+Składy dalekobieżne, wyjeżdżające z Grochowa, muszą zatrzymać się w punkcie manewrowym,
+	oznaczonym strzałką w lewo - tam znajduje się w rzeczywisości semafor wjazdowy.
+	W symulacji połączyłem semafor z miejscem na manewry.
+Składy dalekobieżne, zjeżdżające na Grochów, zatrzymują się w punkcie manewrowym, oznaczonym
+	strzałką w prawo i stamąd mogą wjechać na odpowiednie tory.
+Warto założyć sobie, że dwie grupy postojowe z lewej strony, to grupy przyajzdowe, a dwie po stronie
+	prawej - odjazdowe. Składy przyjeżdżają na grupę przyjazdową, skąd lokomotywa zjeżdża
+	na szopę, a wagony przetacza grochowska stonka.
+Pociągi Przewozów Regionalnych, rozpoczynające/kończące bieg na Wschodnim, mają stację
+	postojową na Szczęśliwicach. Z tego względu wprowadziłem pociągi służbowe (puste składy)
+	przyjeżdzające od strony W-wy Centralnej, bądź też Gdańskiej. Dlatego należy zwracać
+	uwagę, którym wyjazdem odbędzie się zjazd na Szczęśliwice, aby nie być w ostatniej
+	chwili zaskoczonym.
+Grupa wagonów pociągu "KASZTAN", kończąca bieg na Wschodnim, może być przetoczona
+	na Grochów dwojako: jako oddzielny skład, prowadzony SM42, albo doczepiona
+	do innego składu (najbliżej jest "CHOPIN"). Sprowadzenie go na 23:13 odbywa się takoż.
+
+	--------------------------------------------------------
+		Lokomotywownia:
+	--------------------------------------------------------
+
+	- Warszawa Olszynka Grochowska;
+	- czas zamówienia  2 min.
+	- czas naprawy     90 min.
+
+
+	--------------------------------------------------------
+		Składy i obiegi:
+	--------------------------------------------------------
+
+	- składy pociągów rzeczywiste w 90%;
+	- obiegi pociągów rzeczywiste w 95%;
+	- nie rozpisałem pociągów łączonych POROGIA i WIGRY.
+
+
+	------------------------------------------
+		AUTORZY
+	------------------------------------------
+   ____________________________________________________________
+1. pomysł, opracowanie schematu na podstawie pliku od kolegi Michała Rudnickiego,
+	rozkład pociągów spółki PKP PR oraz KM, obiegi lokomotyw:
+		Adam Kamiński
+		adam@bopos.pl
+		gg: 6676645
+
+   _______________________________________________
+2. rozkład pociagów spółki PKP IC oraz SKM Warszawa:
+		Igor Bubicz
+		igorb@op.pl
+		gg: 7657537
+
+Wołomin & Legionowo 2007
+2007-07-04 (końcowe zmiany 2007-09-19)

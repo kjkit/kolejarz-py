@@ -1,0 +1,64 @@
+******************** INFORMACJE O STACJI ********************
+
+--- OGÓLNE ---
+Stacja: Żyrardów
+Rozkład: opracowany na podstawie SRJP (11.12.2005-09.12.2006)
+Rozkład jazdy jest dla każdego piątku roku szkolnego. Dodatkowo, dla urozmaicenia gry umieściłem kilka
+pociągów, m.in. POGORIA rel. Ełk/Suwałki-Bielsko Biała Główna-Ełk/Suwałki kursująca jedynie w okresie
+wakacji, pociągi pielgrzymkowe uruchamiane 15 VIII
+Obiegi EZT: na podstawie dodatków do SRJP
+
+--- WYJAZDY ---
+WYJAZD nr 1: Skierniewice (najbliższy przystanek osobowy: Sucha Żyrardowska)
+WYJAZD nr 2: Warszawa (najbliższy przystanek osobowy: Międzyborów)
+WYJAZD nr 3: Zakłady Przemysłu Pończoszniczego STELLA S.A./Zakłady Lniarskie ŻYRARDÓW S.A.
+WYJAZD nr 4: POLMOS Żyrardów
+WYJAZD nr 5: Zakłady Technicznych Wyrobów Włókienniczych
+WYJAZD nr 6: Zakłady STABAR
+
+Uwaga! Wiele torów wyjazdowych do zakładów jest mocno zarośnięta, jednak
+z racji tego, że tory tam są to zostały na schemacie umieszczone.
+
+--- PERONY I TORY POSTOJOWE ---
+PERON 1 (tor północny): pociągi jadące w kierunku Skierniewic a także kończące bieg w Żyrardowie
+PERON 2 (tor południowy): pociągi jadące w kierunku Warszawy
+
+TORY POSTOJOWE DLA POC. OSOBOWYCH: EN57 stacjonują na torze za peronem pierwszym
+w kierunku Skierniewic
+
+--- LOKOMOTYWOWNIA ---
+Czas oczekiwania na przyjazd lokomotywy (CM Warszawa): 60 minut
+Czas naprawy lokomotywy: 2 godziny (120 minut)
+Lokomotywą z Zakładu Taboru należy podjechać do pierwszego punktu postojowego.
+Lokotowywą, którą chcemy odesłać do Zakładu Taboru, należy podjechać do punktu postojowego przed
+wyjazdem nr 1, a następnie odesłać do lokomotywowni.
+
+--- ROZKŁAD ---
+Rozkład jazdy pociągów pasażerskich jest dokładnym odzwierciedleniem ruchu na stacji.
+Rozkład jazdy pociągów towarowych jest w 90% prawdziwy. Dziękuję z tego miejsca Piotrowi
+Gołębiowskiemu za udostępnienie rozkładu jazdy pociągów towarowych. Fikcyjne są zestawienia
+składów towarowych oraz pociąg towarowy PCC RAIL przyjeżdżający do Żyrardowa (aczkolwiek
+kilka razy taki transport do Żyrardowa przyjechał - stąd pociąg ten w moim rozkładzie).
+Pewna nieścisłość pojawia się około godziny 17:00. Pomiędzy kończącym bieg pociągiem z Siedlec,
+a przyspieszonym do Skierniewic powinien pojechać pociąg towarowy. W rzeczywistości pociąg
+kończący bieg szybko zjeżdża na tor postojowy ustępując miejsca towarowemu. W Kolejarzu jednak
+nie jest to możliwe (konieczność postoju 5 minut przy peronie), toteż celem płynniejszej gry
+ten pociąg towarowy został przesunięty na godzinę późniejszą.
+
+--- INNE STACJE ---
+*Celestynów
+*Mińsk Mazowiecki
+*Puszcza Mariańska
+*Radziwiłłów Mazowiecki
+*Sochaczew
+*Skierniewice
+*Siemiatycze
+
+--- AUTOR ---
+Michał Rudnicki, Skierniewice
+michal.rudnicki@gazeta.pl
+
+Nieoficjalne Forum Kolei Mazowieckich
+www.kmforum.boo.pl
+
+*************************************************************

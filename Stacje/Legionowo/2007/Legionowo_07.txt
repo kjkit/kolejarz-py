@@ -1,0 +1,71 @@
+		------------------------------------------------
+			Stacja Legionowo
+		------------------------------------------------
+
+Przedstawiamy użytkownikom Kolejarza stację Legionowo. Jest to miasto, w którym od lini
+	Warszawa - Gdynia odchodzi połączenie Legionowo - Tłuszcz. Z tego powodu przez stację
+	przewijają się pociągi towarowe jadące zarówno na północ jak i północny wschód Polski.
+
+Układ torowy zgodny z rzeczywistością co do rozjazdu.
+
+
+	----------------------------------------------------------
+		Wjazdy/wyjazdy:
+	----------------------------------------------------------
+
+	1 - Warszawa;
+	2 - Nasielsk (Ciechanów, Gdynia, Olsztyn);
+	3 - Legionowo Piaski (Radzymin, Tłuszcz, Białystok);
+	4 - Warszawa ( tor dodatkowy );
+	5 - skład węgla w Legionowie;
+
+	------------------------------------------------------------
+		Perony
+	------------------------------------------------------------
+
+	1 - peron dwukrawędziowy przelotowy;
+	2 - peron dwukrawędziowy - przy górnej krawędzi zatrzymują się pociagi w kierunku Piasków,
+		przy dolnej - niektóre, przelotowe pociągi osobowe z Warszawy do Działdowa;
+	3 - peron jednokrawędziowy, załadunkowy. 
+            Zatrzymują się tu składy z Warszawy Pragi w celu rozładunku drewna.
+
+
+	------------------------------------------------------------------------
+		Tory postojowe/towarowe/inne:
+	------------------------------------------------------------------------
+
+	- "E" miejsce postoju drezyny PKP Energetyka;
+        - Pociągi towarowe z wjazdów 3 – 4/1, 1/4 – 3 powinny przejeżdżać torem 
+          między peronem I, a II.
+
+	--------------------------------------------------------
+		Lokomotywownia:
+	--------------------------------------------------------
+
+	- najbliższa to oczywiście Warszawa Odolany;
+	- czas zamówienia  60 min.
+	- czas naprawy     90 min.
+
+
+	--------------------------------------------------------
+		Składy i obiegi:
+	--------------------------------------------------------
+
+	- składy pociągów rzeczywiste w 90% - stan aktualny: kwiecień 2007;
+	- obiegi pociągów rzeczywiste w 100%;
+
+	------------------------------------------
+		AUTORZY
+	------------------------------------------
+   ___________________________________________________
+
+		Igor Bubicz
+		igorb@op.pl
+		gg: 7887862
+
+               Adam Kamiński
+            adi.kaminski@gmail.com
+                gg: 6676645
+
+Legionowo & Wołomin 2007
+02-05-2007

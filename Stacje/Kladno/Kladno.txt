@@ -1,0 +1,21 @@
+Stanice Kladno leží na trati 120 Praha - Chomutov
+
+Výjezd 1: směr Unhošť, Jeneč, Hostivice - zde se trať dělí:
+                            - trať 120 směr Praha Masarykovo nádraží
+                            - trať 122 směr Praha Smíchov - Praha hl. n.
+
+Výjezd 2: směr Kam. Žehrovice, Stochov, Lužná u Rak. zde se dělí na:
+                            - trať 120 Lužná - Žatec - Chomutov
+                            - trať 124 Lužná - Rakovník
+
+Výjezd 3: směr Kladno Ostrovec - Kladno Dubí - Kralupy n/Vlt - trať 093
+
+GVD 2001/2 - Jsou zde téměř všechny vlaky, které jsou v grafikonu, 
+tzn. i vlaky jedoucí podle potřeby. 
+Byly vypuštěny pouze ty rušící vlaky, jejichž jízdní řád kolidoval
+s jízdou pravidelných vlaků. 
+Vzhled stanice byl, vzhledem k rozsáhlosti, upraven a v detailech neodpovídá
+skutečnosti.  Program také neumožňuje na trianglu otočit soupravu.
+
+Připomínky zasílejte, prosím, na adresu jindrcizek@quick.cz
+                             

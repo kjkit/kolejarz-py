@@ -1,0 +1,90 @@
+
+                     
+                        STACJA LEGIONOWO PIASKI ( lato 2007 )
+
+                      
+ Posterunek Legionowo Piaski jest położony na lini Legionowo - Tłuszcz.
+ Ponadto od szlaku do Legionowa odgałęzia się tutaj tor w kierunku Gdyni, 
+ umożliwiający opuszczenie Legionowa bez konieczności zmiany kierunku jazdy pociągu.
+ Na schemacie umieściłem również wjazd na bocznicę PEC-u gdzie znajduje się skład 
+ samochodów osobowych i niewielka lokalna EC. Ruch na stacji przez cały rok jest 
+ stosunkowo duży, ponieważ kursują tędy pociągi z Polski północno-wschodniej do 
+ Warszawy oraz w kierunku Gdyni.
+
+
+ Układ torowy zgodny z rzeczywistością co do rozjazdu.
+
+
+	----------------------------------------------------------
+		Wjazdy/wyjazdy:
+	----------------------------------------------------------
+
+	1 - Legionowo, a dalej Warszawa Praga, Warszawa Gdańska;
+
+	2 - Wieliszew, a dalej Radzymin, Tłuszcz, Małkinia;
+
+	3 - Chotomów, a dalej Nasielsk, Gdynia Gł. Osobowa;
+
+	4 - boczn. PEC ( skład samochodów, EC )
+
+	------------------------------------------------------------
+		Peron
+	------------------------------------------------------------
+
+ Przy peronach dochodzi zazwyczaj do mijanek pociągów. Tor przelotowy leży przy dolnej krawędzi peronu.
+ Górny jest mocno zniszczony, wybrakowany w śróby i jest używany tylko do mijanek lub dłuższych postojów
+ pociągów towarowych. Zaraz za peronem po jego lewej stronie znajduje się przejazd kolejowy obsługiwany 
+ z nastawni (LP). 
+
+	------------------------------------------------------------------------
+		Tory postojowe:
+	------------------------------------------------------------------------
+
+ Do dyspozycji mamy 3 tory postojowe, na których prowadzone są manewry. 
+
+      - Tor nr 1 ( niezelektryfikowany ) stąd ruszają składy na boczn. PEC, nie rozpoczynają stąd nigdy pociągi
+        do Legionowa czy dalej;
+      - Tor nr 2 i 3 ( zelektryfikowane ) tu kończą i rozpoczynają bieg wszystkie pociągi towarowe;
+
+      - Tor z kozłem oporowym to dawna bocznica, ale na skutek kradzieży, dewastacji został tylko jego niewielki
+        fragment, który służy jako "parking" dla loków odpoczywających na Piaskach.
+
+	--------------------------------------------------------------------------
+		Uwagi co do ruchu pociągów
+	--------------------------------------------------------------------------
+
+ Z ograniczonych możliwości gry zrezygnowałem z 2 obiegów luzem lokomotywy SM42, która po dostarczeniu składu z 
+ samochodami wraca do Legionowa, a następnie również luzem przyjeżdża już po opróżniony skład. Zamiast tych 
+ kursów lok spokojnie stoi na Piaskach i czeka na wahadło. Co do prywaciarzy, to tealistyczne składy, obiegi i 
+ godziny ma wyłącznie pociąg z samochodami z Koln. Reszta bywa w Legionowie, ale kiedy niestaty nie wiem.
+ Lokomotywa należąca co PEC-u to SM30, w grze ma jednak nieco inne barwy. 
+ WAŻNE ! Aby gra była relistyczna należy pociągi towarowe jeśli kończą bieg kierować od razu na tory postojowe,
+ a nie na perony, w przeciwieństwie do pociągów osobowych.
+
+	--------------------------------------------------------
+		Lokomotywownia:
+	--------------------------------------------------------
+
+	- Warszawa Odolany;
+	- czas zamówienia  70  min.
+	- czas naprawy     120 min.
+
+	--------------------------------------------------------
+		Składy i obiegi:
+	--------------------------------------------------------
+
+	- składy pociągów rzeczywiste w 50%;
+	- obiegi pociągów rzeczywiste w 80%;
+
+	------------------------------------------
+		AUTOR
+	------------------------------------------
+   _______________________________________________
+
+		Igor Bubicz
+		igorb@op.pl
+		gg: 7887862
+
+
+Legionowo 2008
+02-12-2007

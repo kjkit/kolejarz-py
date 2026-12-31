@@ -1,0 +1,55 @@
+           SPYTKOWICE dla KOLEJARZa wersja 1.63
+
+Spytkowice są stacją położoną na linii Kraków Płaszów-Oświęcim,
+oraz Trzebinia-Wadowice.
+
+WJAZDY:
+1-kierunek: Kraków Płaszów dla pociągów osobowych
+                  Kraków Prokocim Towarowy dla pociągów towarowych
+3-kierunek Oświęcim
+5-kierunek Wadowice
+6-kierunek Trzebinia
+
+WYJAZDY:
+2-kierunek: Kraków Płaszów dla pociągów osobowych
+                  Kraków Prokocim Towarowy dla pociągów towarowych
+4-kierunek Oświęcim
+5-kierunek Wadowice
+6-kierunek Trzebinia
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znajduje sie w Krakowie Płaszowie.
+Czas zamówienia: 70 minut
+
+UKŁAD TOROWY:
+Układ torów przedstawiony z dokładnością co do rozjazdu.
+Widok na układ torów od strony budynku stacji.
+Litery BS na schemacie stacji oznacza budynek stacji.
+Litery N na schemacie stacji oznaczają nastawnie.
+Litery PLAC na schemacie stacji oznaczają przy dolnym torze 
+niezelektryfikowanym plac wyładowczy.
+
+SKŁADY I LOKOMOTYWY:
+Na podstawie własnych obserwacji.
+Obiegi składów EZT na podstawie dodatku 2D.
+
+ROZKŁAD JAZDY:
+Rok 2003 lato.
+Na podstawie Komputerowego Rozkładu Jazdy Pociągów HAFAS 
+oraz dodatku 4B do rozkładu pociągów towarowych.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Aby lokomotywa z lokomotywowni wjechał na stacje należy wybrać trasę do 
+pierwszego punktu postojowego dla lokomotyw od wjazdu pierwszego.
+Natomiast trasa przejazdu lokomotywy do lokomotywowni odbywa sie z obu 
+punktow postojowych dla lokomotyw do wyjazdu drugiego.
+Skład rozłączany do stacji Spytkowice należy przetoczyć na bocznice przy
+placu wyładowczym.
+
+AUTOR:
+Krzysztof Wądolny       nmwadoln@imim-pan.krakow.pl
+Przy pisaniu układu torowego stacji korzystałem z programu Pathfinder 1,1
+
+PODZIĘKOWANIA:
+Bardzo dziekuję Panu mgr inż. Janowi Mamajko za dostarczenie dodatku 4B do 
+rozkładu pociągów towarowych.

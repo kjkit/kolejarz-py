@@ -1,0 +1,136 @@
+		-----------------------------------------------------------------------------------
+			Stacja Warszawa Grochów 2007
+		-----------------------------------------------------------------------------------
+
+Stacja postojowa, będąca - można powiedzieć - dwoma oddzielnymi stacjami, obsługującymi
+	pociągi spółki PKP Intercity, oraz Koleje Mazowieckie, z wciśniętą między nie szopą
+	lokomotyw pasażerskich z CM Warszawa. Odległość, jaka dzieli Grochów od Wschodniej, 
+	czy Gdańskiej, oraz specyfika ruchu, który się tu odbywa, pozwoliła na napisanie
+	oddzielnej symulacji samego Grochowa.
+Przy Grochowie funkcjonuje p.o. W-wa Olszynka Grochowska na linii do Otwocka - jest to
+	znaczne ułatwienie dojazdu pracownikom szopy, czy wagonowni.
+
+
+	----------------------------------------------------------
+		Wjazdy/wyjazdy:
+	----------------------------------------------------------
+
+	1 - Warszawa Wschodnia - składy dalekobieżne;
+	2 - Warszawa Wschodnia - składy podmiejskie KM;
+	3 - post. odg. Warszawa Michałów i dalej w stronę Gdańskiej i Pragi;
+	4 - Warszawa Wschodnia od p.o. Olszynka Grochowska;
+	5 - Otwock.
+
+
+	------------------------------------------------------------
+		Perony
+	------------------------------------------------------------
+
+Peron jest jeden, przy p.o. Olszynka Grochowska. Resztę wprowadziłem, aby umożliwić składom
+	przyjazd na Grochów.
+
+
+	--------------------------------------------------------------
+		Opis schematu
+	--------------------------------------------------------------
+
+	- tory "EZT" - dwie grupy torów postojowych, przy czym tylko jedna z nich (dolna)
+		ma połączenie z torami "dalekobieżnymi", co jest ważne w przypadku
+		podsyłów do W-wy Gdańskiej i Woli;
+	- tor "L" - wyjazdowy tor z szopy, stąd ruszają "luzaki" jako podsył na Wschodni;
+	- tory "odjazd" - grupa odjazdowa składów IC, stąd wyruszają wszystkie pociągi
+		tej spółki;
+	- tory "przyjazd" - analogicznie grupa torów, na które wjeżdżają pociągi IC po przyjeździe
+		na Grochów
+	- H - hala jednostek KM, tam obywają się przeglądy, naprawy, 
+		tam też "nocują" niektóre jednostki;
+	- PK - punkty kontrolne jednostek; aby skład pojechał dalej, musi zatrzymać się
+		na którymś z nich;
+	- HALE - zespół dwóch hal ("górna" całopociągowa, "dolna" krótsza) do napraw i przeglądów
+		wagonów lub całych składów IC;
+	- WAG - największa grupa torów na Grochowie, gdzie stoją składy IC po "obrobieniu"
+		po przyjeździe i przed wyjazdem na grupę wyjazdową. Tu należy je odstawiać;
+	- tory W - grupa torów dodatkowych, na których stoją wagony czekające na naprawy,
+		bądź też nie będące obecnie w eksploatacji. W pobliżu jest także zakład
+		i bocznica "WARSu", jednakże nie zamieściłem jej w symulacji;
+	- CNTK - Centrum Naukowo-Techniczne Kolejnictwa - ośrodek doświadczalny i jego
+		uproszczona infrastruktura torowa;
+	- tory H - zadaszone tory, na których następuje sprawdzanie działania hamulców
+		po powrocie składów z trasy;
+	- tory M - myjka dla wagonów;
+
+
+
+	------------------------------------------------------------------------
+		Obsługa Grochowa: składy IC
+	------------------------------------------------------------------------
+
+Pociąg wjeżdżają wjazdem 1 lub 3 i stają na torach przyjazdowych. Następnie lokomotywa planowa
+	odczepia się i zjeżdża do szopy, a skład przejmuje grochowska "stonka". Częstym
+	widokiem jest jednorazowe obrabiaine dwóch składów naraz, więc w symulacji także
+	możemy tak postępować.
+Po podczepieniu jedziemy po "wianku" - na stanowisko hamulców, na myjkę i na tory
+	postojowe "WAG", gdzie ustawiamy wagony według własnego pomysłu.
+Co najmniej 2 godziny przed wyjazdem każdy skład należy wyprowadzić na grupę odjazdową,
+	tu podczepia się lokomotywa planowa i czeka na odjazd (wyjazd 1 lub 3).
+W symulacji nie dało się zobrazować ruchu pociągu po wianku, dlatego podczepiona na początek
+	składu stonka po objechaniu wianka ląduje na końcu pociągu. Metodą jest podczepianie
+	stonki... na końcu składu:-)
+
+
+	------------------------------------------------------------------------
+		Obsługa Grochowa: składy KM
+	------------------------------------------------------------------------
+
+Pociągi wjeżdżają zasadniczo wjazdem 2 i od razu zjeżdzają na tory postojowe. Potem fakultatywnie
+	przerzucane są do hali.
+Przy wyjeździe z torów postojowych każdy skład musi zatrzymać się w punkcie kontrolnym,
+	a potem w miejscu rzeczywistej SBL-ki - na schemacie jest to tor ze strzałką. Dopiero
+	stąd pociąg wyjeżdża na Wschodni.
+Pociągi jadące z W-wy Gdańskiej lub Woli przyjeżdżają wjazdem 3 i przejeżdzają torami
+	dla lokomotyw na "dolną" grupę postojową EZT.
+W drodze powrotnej jednostki także wyjeżdżają torem dla lokomotyw (jadą "pod prąd") na tory
+	przyjazdowe IC i stąd odjeżdżają wyjazdem 3 na Gdańską/Wolę.
+
+
+	--------------------------------------------------------
+		Lokomotywownia:
+	--------------------------------------------------------
+
+Hala lokomotywowni nie jest zbyt pojemna, mieści się w niej "na oko" ok. 25 lokomotyw,
+	dlatego też część z nich musi stać przed halą. Na schemacie jest to "obok" hali.
+Loki, które zjeżdżają z trasy, wjeżdżają na halę. Te, które wyjeżdżają na trasę, wystawiane są
+	co najmniej 2-3 godziny przez wyjazdem przed halę i tam myte.
+
+
+	--------------------------------------------------------
+		linia otwocka
+	--------------------------------------------------------
+
+Linia ta na odcinku W-wa Wschodnia - W-wa Gocławek obsługuje jedynie pociągi KM.
+	W przypadku popsutych składów lokootywa jest ściągana prosto z szopy. 
+	W rzeczywistości przy peronie nie ma żadnych rozjadów, ale ze względu na pewne 
+	ograniczenia lok jest wyciągany prosto z szopy na dolną krawędź toru od strony Gocławka.
+	Jeśli popsuty jest pociąg w stronę Wschodniej, lok manewruje na górną krawędź,
+	poczepia się i ciągnie skład do Wschodniej.
+
+
+	--------------------------------------------------------
+		Składy i obiegi:
+	--------------------------------------------------------
+
+	- składy pociągów IC rzeczywiste w 100% ze stroną www.intercity.pl;
+	- składy pociągów KM wzięte "na oko", częściowo ze służbowego RJP;
+	- obiegi pociągów rzeczywiste w 90%;
+
+
+	------------------------------------------
+		AUTOR
+	------------------------------------------
+
+	Adam Kamiński
+	adi.kaminski@gmail.com
+	gg: 6676645
+
+Wołomin 2007
+2007-12-01

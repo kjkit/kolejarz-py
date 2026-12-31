@@ -1,0 +1,27 @@
+Witam na sennej stacyjce Jeleśnia !!!
+
+Jeleśnia jest to mała, senna stacyjka znajdująca się w tabeli 137 SRJP
+(Sucha Besk.--- Żywiec) Znajduje się tu jedna z dwóch mijanek
+(druga znajduje się w Żywcu Sporyszu). Od 2004 roku pojawił się na tej
+linin szynobus SA109-002, ale z nowym rozkładem do życia przywrócono EZT 
+i tak pozostało.
+
+STACJA:
+Wjazd/wyjazd <-> 1 KIERUNEK: Sucha Beskidzka 
+Wjazd/wyjazd <-> 2 KIERUNEK: Żywiec, Czechowice Dziedzice.
+
+Autorem schematu stacji jest Krzysztof Wadolny (nmwadoln@al.imim-pan.krakow.pl), 
+a do EdK przelałem go ja :)
+
+ROZKŁAD:
+Symulacja ta obrazuje rozkład dla roku 2007. Rozkład jazdy pociągów towarowych jest 
+zgodny z rzeczywistoscią, lecz zestawienia składów towarowych i pociągów turystycznych
+(uruchamiany na zarządzenie dnia 31.VIII/1.XI.2007 - pociąg kolonijny) są całkowicie wymyślone.
+Rozkład jazdy pociągów pasażerskich (zestawienia i obiegi) zgodne z rzeczywistością i dodatkiem d. 
+
+Życzę miłej zabawy !!!
+
+				         Piotr Gołębiowski
+				      hgolebiowski@interia.pl
+				       http://ryflak.rail.pl
+					  kwiecień 2007 r.

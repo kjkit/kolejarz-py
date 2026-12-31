@@ -1,0 +1,29 @@
+                  WISŁA GŁĘBCE dla Kolejarza 1.63
+
+WYJAZD:
+1-kierunek Goleszów
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znaduje sie w Czechowicach Dziedzicach. 
+Czas oczekiwania na elektrowóz - 80 minut.
+
+UKŁAD TOROWY:
+Układ torowy stacji jest napisany z dokładnościa co do rozjazdu. 
+Widok na układ torów od strony budynku stacji.
+
+SKŁADY I LOKOMOTYWY:
+Lokomotywy, wagony oraz jednostki sa autentyczne na postawie obserwacji 
+własnych. Przewozy towarowe na tej trasie nie są prowadzone.
+
+ROZKŁAD JAZDY:
+Stacja napisana na postawie elektronicznego rozkładu jazdy HAFAS z zimy 2004.
+Obejmuje dni tygodnia od poniedziałku do piatku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Aby elektrowóz z lokomotywowni wjechał na stacje należy wybrac trasę do 
+pierwszego punktu manewrowego od wjazdu. Tory postojowe istnieją, ale wjazd 
+na nie jest dozwolony tylko na odpowiedzialność pracownika kolei. 
+
+AUTOR:
+Krzysztof Wadolny            nmwadoln@imim-pan.krakow.pl
+Przy pisaniu układu torowego stacji korzystałem z programu Pathfinder 1,1

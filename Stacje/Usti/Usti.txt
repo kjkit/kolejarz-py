@@ -1,0 +1,28 @@
+Železniční stanice Ústí nad Labem hlavní nádraží leží v km 516,925 dvoukolejné elektrifikované tratě 
+Praha-Bubeneč - Děčín hlavní nádraží. (trať 090 v simulaci vjezd 1-2)
+Je stanicí odbočnou pro tratě:
+Ústí nad Labem hl.n. - Chomutov (trať 130 vjezd 3)
+Ústí nad Labem hl.n. - Ústí n.L. západ (tzv. Krásnobřezenská spojka - KB kolej vjezd 4)
+Stanice je řízena dvěma výpravčími ve směně, reléovým zabezpečovacím zařízením.
+ 
+Mezi vjezdy 3 a 4 je tzv. staré depo zvané Plato kde je prováděna údržba a úklid osobních vozů a souprav 
+Pro potřeby chodu simulace jsme zde umístili i depo - ve skutečnosti je umístěno až cca o 4. km dále 
+směrem po trati 130.
+U vjezdu 2 jsou tři odstavné koleje zvané "Pod Marijánskou skálou" slouží k odstavení souprav při denních 
+špičkách. 
+Nad kolejí číslo 1 je kusá kolej ve skutečnosti označená 1a - tzv. bílinský šturc - odtud odjíždí většinou 
+osmsetdesítky směr Bílina.
+Jinak jsme museli vjezdové zhlaví od Choutova (3) mírně upravit pro potřeby simulace.
+
+Grafikon vlakové dopravy je stávající 2001/2002 - všední den - zpracovaný dle platných pomůcek. 
+Vlaky nákladní dopravy a vlaky pro kamiónovou dopravu zde samozřejmě projíždí. Mírně jsme byli donuceni
+upravit i oběhy některých souprav, neboť tyto dojíždí nebo odjíždí formou posunu po KB koleji do obvodu
+Ústí n.L. západ. Rovněž jsme nepřečíslovávali vlaky - ve směru Děčín - Chomutov z lichého na sudé 
+a obráceně.  
+
+Závěrem nám dovolte, abychom touto cestou poděkovali Gustavovi Czivišovi za velkou podporu při sestavování
+nádraží - bez něj bychom to nikdy nedali dohromady.
+
+Rádi uvítáme Vaše postřehy a poznatky na e-mailu  Vysoky.Jakub@seznam.cz
+
+S pozdravem Vysoký Jakub a František 

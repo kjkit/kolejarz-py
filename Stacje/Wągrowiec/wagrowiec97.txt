@@ -1,0 +1,43 @@
+STACJA WĄGROWIEC - 1997/1998 zima
+
+Stacja Wągrowiec powstała w 1888 roku. Przez 100 lat była
+ważnym węzłem kolejowym, ponieważ była na skrzyżowaniu
+linii kolejowych Poznań Wschód - Bydgoszcz Gł.
+i Inowrocław - Drawski Młyn.
+Obecnie (2009 r.) linia w kierunku Rogoźna Wlkp. 
+i Damasławka jest nieczynna, a linia do Bydgoszczy
+jest wykorzystywana w ruchu pasażerskim tylko
+do stacji Gołańcz.
+
+Linie w określonych kierunkach powstawały w następujących
+latach: do Rogoźna Wlkp. (1888),Damasławka (1889), Poznania
+(1908) i Bydgoszczy (1908).
+
+Odzwierciedlenie torowiska w 90%. Rozkład jazdy pociągów pasażerskich
+oryginalny, poza składem  linii Wolsztyn - Wolsztyn nr 77152
+„Parowozem przez Wielkopolskę”, który dodałem do urozmaicenia.
+Podczas budowy symulatora przyjazd pociągu osobowego relacji
+Poznań - Wągrowiec nr 66137 musiałem przyspieszyć o 11 minut
+ze względu na program Kolejarz.
+Rozkład jazdy pociągów towarowych fikcyjny.
+
+Wyświetlanie PERONÓW - Opcje/Ustawienia/Kolory/Zaznaczamy - Wyświetlaj
+rysunek jako tło dla schematu stacji.
+
+Obecnie Lokomotywownia Wągrowiec jest spaloną ruiną. Pożar zniszczył 
+wydzierżawione zabudowania warsztatowe, halę wachlarzową i obrotnicę
+10 stycznia 2002 roku. Do lat 90 - tych pełniła funkcję pomocniczej 
+i obsługiwała parowozy serii Ol49 i Ty43 w ruchu pasażerskim 
+i towarowym. Na dzień dzisiejszy stację obsługuje Lokomotywownia Poznań.
+
+Kierunki:
+1. Damasławek - kierunek wschodni
+2. Poznań - kierunek południowy
+3. Bocznice Zakładów Usług Technicznych (ZUT) - kierunek zachodni
+4. Rogoźno - kierunek zachodni (linia nieczynna)
+5. Gołańcz, Kcynia, Bydgoszcz - kierunek północny
+
+Autor: Szymon Woelke
+graf_pol@poczta.onet.pl
+
+Stacja została stworzona 2008-09-09 przy pomocy programu PathFinder 2.0.

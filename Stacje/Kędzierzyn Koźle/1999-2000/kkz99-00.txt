@@ -1,0 +1,48 @@
+                  KĘDZIERZYN-KOŹLE ZACHODNIE  dla Kolejarza
+
+Zapraszam do symulacji jednej z kilku stacji na terenie mojego
+rodzinnego miasta-Kędzierzyna Koźla.
+Kędzierzyn-Koźle Zachodnie jest stacją położoną na linii Kędzierzyn Koźle-Nysa.
+
+WYJAZDY:
+1-Kędzierzyn-Koźle następna stacja: Kędzierzyn-Koźle Przystanek
+2-Nysa  następna stacja: Pokrzywnica
+3-Baborów następna stacja: Reńska Wieś  (linia zniszczona przez powódź)
+
+UKŁAD TOROWY:
+Realistyczny, na podstawie własnych obserwacji.
+
+LOKOMOTYWOWNIA:
+Lokomotywownia jest w Kędzierzynie-Koźlu.
+Czas zamówienia: 20 minut
+Gdy przyjedzie pociąg z zepsutą lokomotywą należy najpierw odesłać uszkodzonego loka
+do szopy a dopiero potem zamówić nowego. 
+Przy zmianie lokomotywy w pociągu jadącym w kierunku Kędzierzyna-Koźla lokomotywa
+z szopy musi przyjechać niewłaściwym torem, tak więc należy z lokomotywowni
+wybierać trasę od razu na peron 1.
+
+SKŁADY I LOKI:
+Składy częściowo fikcyjne, częściowo na podstawie własnych obserwacji.
+Jeśli chodzi o loki to nie ma reguły. Raz może przyjechać SU46, raz SU45
+a innym razem jeszcze coś innego.
+W symulacji jednak musi być zawsze ta sama lokomotywa, więc zrobiłem
+mniej więcej tyle samo pociągów z SU46 co z SU45.
+
+ROZKŁAD JAZDY:
+Rok 1999/2000
+Na podstawie Sieciowego Rozkładu Jazdy Pociągów.
+Pociągi towarowe są w 100% fikcyjne (nie mam dostępu do odpowiednich rozkładów).
+W rozkładzie uwzględnione są pociągi do Baborowa. 
+Były one zaplanowane i wydrukowane w rozkładzie jazdy,
+jednak nie mogły jeździć z powodu
+zniszczenia linii przez powódź w 1997r.
+
+
+Podczas budowy schematu stacji korzystałem z Edytora MK.
+
+ŻYCZĘ MIŁEGO ZARZĄDZANIA KĘDZIERZYNEM-KOŹLEM ZACHODNIM!!!!
+
+Grzegorz Wąsowicz    kolejoman@poczta.onet.pl     
+Zapraszam na www.republika.pl/kolejoman
+                          
+

@@ -1,0 +1,10 @@
+Stacja------> Żabno
+Plan Stacji-> autentyczny na podstawie planu semaforka i planu znalezionego na aukcji internetowej
+Rozkład-----> 1990 zeszyt 344
+Wjazd-1----> Niedomickie Zakłady Celulozowe
+Wjazd-2----> Tarnów
+Wjazd-3----> Szczucin koło Tarnowa
+zestawienia  składów fikcyjne
+czasy  do mijanek skrócone z uwagi na uniknięcie opóźnienia pociagu przyjezdającego 10 minut po północy 
+Stacja Żabno obsługiwała Niedomickie Zakłady Celulozowe korzystające z materiałów niebezpiecznych i zamknięte w 1992 obecie uzywany jest
+tylko wjazd od strony Tarnowa i obsługiwany jest tutejszy skład opału.

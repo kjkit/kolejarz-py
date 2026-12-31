@@ -1,0 +1,64 @@
+                     OPOLE GŁÓWNE  dla  KOLEJARZA
+                      !!! TERAZ W NOWEJ ODSŁONIE !!!
+
+Opole Główne jest stacją położoną 40km na południowy wschód od Wrocławia.
+Obsługuje głównie pociągi regionalne i przelotowe pociągi pospieszne.
+
+ZMIANY W STOSUNKU DO WERSJI POPRZEDNIEJ:
+-Poprawa schematu stacji, zamiana kwadratów na tory towarowe
+-Wyeliminowanie zbędnych przebiegów
+-Poprawki w rozkładzie jazdy, zrobienie prawidłowych pantografów u elektrowozów i EZT
+-Ustawienie składów we właściwych miejscach na początku gry
+
+WYJAZDY:
+
+1-Wrocław, Nysa    następna stacja: Opole Zachodnie
+2-Kędzierzyn Koźle, Strzelce Opolskie    następna stacja: Opole Groszowice
+3-Fosowskie    następna stacja: Suchy Bór Opolski
+4-Jelcz Laskowice   następna stacja: Opole Wschodnie
+
+UKŁAD TOROWY:
+Na podstawie własnych obserwacji
+
+ROZKŁAD:
+Rok 2003
+Pociąg sieciowy do Ozimka jest fikcyjny.
+
+KIERUNKI Z PERONÓW:
+Peron 1 , tor górny - pociągi przelotowe z kierunku Kedzierzyna-Koźla
+                                i Strzelec Opolskich w kierunku Wrocławia i pociągi
+                                w kierunku Wrocławia podstawiane w Opolu
+Peron 1 , tor dolny - pociągi podstawiane i kończące bieg w Opolu w i z
+                                kierunku Kędzierzyna-Koźla
+Peron 2 , tor górny - pociągi podstawiane i kończące bieg w Opolu w i z
+                                kierunku Strzelec Opolskich
+Peron 3 - pociągi w i z kierunku Fosowskich
+Peron 4 , tor górny - pociągi w i z kierunku Fosowskich oraz Jelcza Laskowic
+Peron 4 , tor dolny - pociągi przelotowe z kierunku Fosowskich w kierunku
+                                Wrocławia i z kierunku Wrocławia w kierunku
+                                Fosowskich
+Peron 5 - Pociągi w i z kierunku Nysy
+
+LOKOMOTYWOWNIA:
+Czas zamówienia: 10 minut
+
+UWAGI DO KIEROWANIA RUCHEM:
+Pociągi w/z kierunku 2 najwygodniej ustawiać na górnych torach postojowych
+Pociągi w/z kierunku 3 i Nysy najlepiej ustawiać na torach postojowych
+przy lokomotywowni
+
+Do stworzenia przebiegów użyto PathFindera
+
+AUTORZY:
+
+PLIK STC stworzył: Darek Dawidowicz
+Do najnowszej wersji Kolejarza przystosował go: Grzegorz Wąsowicz
+
+PLIK ROZ stworzył: Darek Dawidowicz
+Wprowadził poprawki i przystosował do najnowszej wersji Kolejarza: Grzegorz Wąsowicz
+
+Uwagi proszę kierować na adres kolejoman@poczta.onet.pl 
+
+    ŻYCZYMY MIŁEGO ZARZĄDZANIA RUCHEM W OPOLU GŁÓWNYM !!!
+
+2004

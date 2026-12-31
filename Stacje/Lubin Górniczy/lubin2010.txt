@@ -1,0 +1,51 @@
+STACJA Lubin Górniczy - wrzesień 2010
+
+Stacja kolejowa w mieście Lubinie w województwie dolnośląskim nazywa
+się Lubin Górniczy i funkcjonuje od 25 grudnia 1869 roku, kiedy to
+wybudowano linię do Legnicy. Już w 1871 roku wybudowano linię do
+stacji Rudna (obecnie Rudna Gwizdanów) dzięki czemu uzyskano połączenie
+z trasą kolejową Zielona Góra - Wrocław. Natomiast w 1898 powstało
+połączenie z Głogowem co pozwoliło dotrzeć do Rawicza. Linię do Chocianowa
+uruchomiono 15 września 1910 roku - do 1985 roku prowadzono na niej
+regularny ruch pasażerski i towarowy, a do 1987 roku tylko towarowy.
+W 1992 roku oficjalnie linia została zamknięta z powodu kradzieży torów
+przez złomiarzy.
+Linia Legnica - Lubin Górniczy - Rudna Gwizdanów została zelektryfikowana
+30 sierpnia 1986 roku.
+
+Budynek stacyjny jest bardzo zniszczony i zamknięty.
+Stacja posiada 3 perony (4 krawędzie peronowe) - obecnie w użyciu są
+2 perony. Peron III służył kiedyś pracownikom KGHM i kursował z niego
+pociąg osobowy do kopalni. Obecnie zarośnięty. Perony nie są zadaszone.
+Tory niezelektryfikowane nad peronem II są nieużywane i częściowo zarośnięte
+z powodu braku zainteresowania i likwidacji rozjazdu łączącego z torami
+zelektryfikowanymi z lewej strony w kierunku Legnicy - w grze dla
+ułatwienia i możliwości używania dodatkowych torów rozjazd istnieje.
+Tory dodatkowe z lewej strony stacji są wykorzystywane.
+Wieża wodna jest nieużywana i częściowa zdewastowana.
+Lokomotywownia jest używana przez drogowców PKP PLK (ISE Legnica) - 
+w grze ta lokomotywownia to faktycznie TOR POSTOJOWY między wjazdem 2,
+a 3. Natomiast systemowa LOKOMOTYWOWNIA jest przypisana do lokomotywowni
+w Legnicy.
+
+Rozkład pasażerski autentyczny.
+Rozkład towarowy jest fikcją.
+Obecnie na linii odbywa się tylko ruch towarowy, głównie PMT KGHM Lubin.
+
+Odzwierciedlenie torowiska w 90%.
+Wyświetlanie PERONÓW - Opcje/Ustawienia/Kolory/Zaznaczamy - Wyświetlaj
+rysunek jako tło dla schematu stacji.
+
+UWAGA! Zalecane ustawienie zegara symulatora: 4 - 4,5.
+
+Kierunki:
+1. Legnica, Wrocław Główny, Jelenia Góra, Katowice - kierunek południowy
+2. Bocznica Miejskiego Przedsiębiorstwa Energetyki Cieplnej „Termal” S.A. - kierunek południowy
+3. Chocianów (rozebrana) - kierunek południowy - zachód
+4. Lubin Kopalnia, Polkowice (wyłącznie ruch towarowy) - kierunek północny
+5. Rudna Gwizdanów, Głogów, Leszno, Szczecin - kierunek północny
+
+Autor: Szymon Woelke
+graf_pol@poczta.onet.pl
+
+Stacja została stworzona 2011-01-09 przy pomocy programu PathFinder 2.0.

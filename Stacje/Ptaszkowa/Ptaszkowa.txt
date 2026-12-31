@@ -1,0 +1,35 @@
+                                PTASZKOWA  dla  KOLEJARZA
+
+Ptaszkowa jest przystankiem osobowym położonym na linii Stróże-Nowy Sącz.
+
+WYJAZDY:
+1-kierunek: Nowy Sącz  następna stacja: Mszalnica
+2-kierunek:  Stróże    następna stacja: Grybów
+
+UKŁAD TOROWY:
+Realistyczny, na podstawie własnych obserwacji.
+Rozjazd po stronie wyjazdu nr 1 dodany na potrzeby gry.
+
+SKŁADY I LOKI:
+Na podstawie własnych obserwacji.
+
+ROZKŁAD JAZDY:
+Jesień 2003  
+Na podstawie Internetowego Rozkładu Jazdy
+Godziny przejazdów pociągów pospiesznych i ekspresowych
+są ustalone "na oko". 
+
+LOKOMOTYWOWNIA:
+Lokomotywownia jest w Nowym Sączu. 
+Czas zamówienia: 25 minut.
+Przy zamawianiu lokomotywy należy zwrócić uwagę,
+aby miała podniesiony prawidłowy pantograf (tylny).
+Gdy przyjedzie pociąg z uszkodzoną lokomotywą, 
+należy najpierw odesłać zepsutą do szopy a dopiero
+potem zamówić nową.
+
+Przy budowie stacji korzystałem z Edytora MK.
+
+ŻYCZĘ MIŁEGO ZARZĄDZANIA PTASZKOWĄ!
+
+Grzegorz Wąsowicz   kolejoman@poczta.onet.pl

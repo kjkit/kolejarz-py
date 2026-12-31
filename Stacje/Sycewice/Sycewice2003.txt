@@ -1,0 +1,79 @@
+Sycewice to mała stacja umiejscowiona równo pośrodku Sławna i Słupska linii "bałtyckiej"
+Szczecin-Gdańsk (tab. 380 SRJP). Jest jedną z wielu na tej linii małych stacyjek służących
+do mijanek na tej jednotorowej przecież linii. Do stworzenia tej stacji zachęcił mnie Maciej
+Koplin ze Sławna, który nadesłał mi plik stacji i rozkład pociagów towarowych. Początkowo byłem
+niezbyt przychylnie nastawiony do tego projektu, ale nowa wersja Kolejarza, która teraz w pełni
+obsługuje właśnie takie mijanki spowodowała, że zrobiliśmy wspólnie tą stację.
+
+		__________________________________
+
+			   ROZKŁAD 2003
+		__________________________________
+
+*Rozkład jest oparty na okresie letnim. 
+*Obiegi i składy pociągów dalekobieżnych według dodatku 2b do SRJP 02/03 ze zmianami wg poprawek
+do Sieciowego RJP:
+	*pos 18501/81500: dodane kuszetki i sypialne (ilość taka jak w rozkładzie 01/02)
+	*pos 58501/85500: odjęta kuszetka
+	*pos 81110/18111: dodany wagon barowy
+	*NEx 38703/83702: całkowicie nowy skład
+*Mogą występować błędy w obiegach i składach EZT.
+
+------
+*Aktualnie rozkład ten jest nieważny. Od 25 kwietnia obowiązuje do odwołania nowy rozkład - zmienione
+są godziny odjazdów 33 pociągów, ponieważ po zrobieniu badań torów okazało się, że na odcinku od
+Koszalina do Lęborka (119 km) trzeba wprowadzić zmniejszoną prędkość szlakową (jest 50-60 km/h,
+wcześniej było: Koszalin-Słupsk 100 km/h, Słupsk-Lębork 120 km/h). Pociągi pos przyjeżdżają więc od
+60 do 80 minut później (Słowiniec, jadąc z Poznania jedzie przez Miastko do Słupska - omija Białogard
+i Koszalin) osobowe mają kilkunastomin. zmiany. Ostatnio jest jeszcze gorzej - przebadali odcinek 
+Koszalin-Białogard: od 8 maja jeździ się tam 50 km/h....
+------
+
+		__________________________________
+
+			      STACJA
+		__________________________________
+
+
+* Układ torów na stacji jest rzeczywisty, stacja stworzona przez Macieja Koplina 
+* Wjazdy/wyjazdy na stacji:
+- nr 1 : wyjazd na Sławno, Koszalin, Szczecin, Poznań
+- nr 2 : wyjazd na Słupsk, Gdańsk
+
+* Najbliższa lokomotywownia jest w Gdynii, ale ze względu na odległość, loka można ściągnąć ze Słupska
+(gdzie zawsze stacjonuje jakaś lokomotywa). Czas dojazdu loka ze Słupska od zamówienia wynosi 20 minut.
+
+		__________________________________
+
+			       INNE
+		__________________________________
+
+*powstanie rozkładu ułatwił program StationInfo 1.0
+*powstanie stacji program Edytor dla Kolejarza (EdK) Wersja 2.35 kompilacja 5003 oraz PathFinder 2.0
+*Wszelkie uwagi nt. przebiegów i składów proszę przesyłać na mój e-mail: 
+
+		_____________________________________
+ 		                     
+			  mk_koszalin@pf.pl
+		_____________________________________
+
+*Uwagi nt. stacji proszę przesyłać na mój e-mail: 
+
+		_____________________________________
+ 		                     
+		       m.koplin.pkp@interia.pl
+		_____________________________________
+
+*No i zapraszam do odwiedzin mojej strony internetowej, gdzie można znaleźć najnowsze rozkłady:
+
+		_____________________________________
+ 		                     
+			www.mk.koszalin.prv.pl
+		_____________________________________
+
+		
+
+Miłej pracy!
+Marek Skrzypkowski
+Maciej Koplin
+

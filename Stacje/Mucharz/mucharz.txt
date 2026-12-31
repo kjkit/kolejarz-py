@@ -1,0 +1,36 @@
+                  Mucharz dla Kolejarza 1,63
+
+Mucharz był stacją położoną na linii Wadowice - Skawce.
+Linia została zlikwidowana od rozkładu 1987/88.
+Natomiast torowisko od stacji Mucharz do Skawiec
+zostało rozebrane w 1993 roku.
+ 
+WYJAZDY:
+1-kierunek Wadowice
+2-kierunek Skawce
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znajdowałą się w Suchej Beskidzkiej.
+Czas oczekiwania na parowóz - 30 minut
+
+UKŁAD TOROWY:
+Układ torów przedstawiony z dokładnością co do rozjazdu.
+Widok na układ torów od strony budynku stacji.
+
+SKŁADY I LOKOMOTYWY:
+Fikcyjne.
+
+ROZKŁAD JAZDY:
+Stacja napisana na podstawie Sieciowego Rozkładu Jazdy Pociągów 
+z roku 1974/75. Pociągi towarowe są fikcyjne i mają na celu 
+uaktrakcyjnienie symulacji, gdyż dotarcie do materiałów sprzed
+trzydziestu laty jest praktycznie niemożliwe.
+Obejmuje dni tygodnia od poniedziałku do piątku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Aby parowóz wjechał na stacje należy wybrać trase do
+pierwszego punktu manewrowego od wjazdu drugiego.
+
+AUTOR:
+Krzysztof Wądolny   nmwadoln@imim-pan.krakow.pl
+Przy pisaniu układu torowego stacji korzystałem z programu Pathfinder 1,1

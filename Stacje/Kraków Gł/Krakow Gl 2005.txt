@@ -1,0 +1,30 @@
+Stacja: Kraków Główny
+Rozkład jazdy: 2004/2005
+
+Układ torowy:
+
+1 - wyjazd na Kraków Płaszów (poc. w kier. Zakopanego i Tarnowa)
+2 - wyjazd na Warszawę (poc. w kier. Kielc)
+3 - wyjazd na Katowice (poc. w kier. Wrocławia, Poznania, Szczecina)
+4 - wyjazd na tory postojowe dla jednostek (KGz)
+
+Tory postojowe w prawym górnym rogu to tory postojowe stacji Kraków Główny Towarowy (KG Zachód)
+
+Najbliższa lokomotywownia:
+
+Lok. spalinowe - Kraków Płaszów
+Lok. elektyczne - Kraków Prokocim
+
+Na stacji Kraków Główny oraz torach postojowych dyżurują dwie SM42 w czasie dnia i jedna w nocy.
+Rozkład uwzględnia pociągi RETRO, pociągi turystyczne oraz służbowe, a także manewry polegające
+na przełanczaniu wagonów konferencyjnych.
+
+Pociągi osobowe w kierunku Tarnowa (wyjazd 1) zwykle odjeżdżają z peronu I.
+Pociągi PKP IC do Warszawy (wyjazd 2) zwykle odjeżdzają z peronu V.
+
+Obiegi i zestawienia składów zgodne z dodatkami na rok bieżący.
+
+Życzymy miłego zarządzania stacją!
+
+Marek Orlef
+Tomasz Żakowski

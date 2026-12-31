@@ -1,0 +1,46 @@
+=============================================================
+------------------OGÓLNE----------------------------------------------------------------------------
+Stacja: Wrocław Główny (Osobowy)
+Rozkład: na podstawie Sieciowego RJP (1989/1990)
+Schemat stacji: Jest autorstwa Arkadiusza Mizerskiego (wielkie dzięki!) w oparciu o faktyczny schemat torowy. Jest wprawdzie parę  
+różnic np. torów wjazd/wyjazd w kierunku zachodnim jest 3, ale jak zasymulować gdy losowo prawie jeżdżą po nich pociągi na pięć 
+kierunków  (na odcinku post. odgał. Wrocław Grabiszyn - Wrocław Główny Osobowy). Brakuje też dwutorowej zelektryfikowanej łącznicy
+Wrocław Brochów WBB - Wrocław Główny Towarowy WGB), ale z ponieważ rozkład nie zawiera pociągów towarowych, więc i ta łącznica
+nie jest potrzebna (jeżdżą po niej tylko pociągi towarowe). Poza tym jestem pełen uznania dla autora stacji, bo jest odtworzony 
+bardzo wiernie. Wjazd/Wyjazd w kierunku Strzelina (nr4) jeszcze wówczas niezelektryfikowany.
+Składy: na podstawie własnych obserwacji (w tamtych latach studiowałem).
+Ograniczenia: Ruch towarowy całkowicie przesunięty na obwodnicę Wr.Brochów-Wr.Gądów. Nie ma go zatem tutaj
+-----------------TORY i PERONY--------------------------------------------------------------------------
+Tory postojowe ponad PERONEM 1: zarezerwowane dla wagonów pocztowych
+PERON nr 1: kierunki Warszawa, Poznań
+PERON nr 2: kierunki Warszawa, Poznań, Jelenia Góra, Laskowice Jelcz
+PERON nr 3: kierunki Legnica, Opole, Zielona Góra, Jelenia Góra
+PERON nr 4: kierunki Legnica, Międzylesie, Zielona Góra
+PERON nr 5: w zasadzie tylko Kobierzyce (wyjazd 8 - z peronu ślepego) peron przelotowy dla przypadkowych
+pociągów, które jak pamiętam przyjeżdżały i odjeżdżały z peronu 5
+-----------------WYJAZDY--------------------------------------------------------------------------
+WYJAZD nr 1: kierunki Kluczbork, Gdynia p. Gniezno, Łódź, Warszawa
+		Rawicz, Poznań, Krzyż, Szczecin, Bydgoszcz, Gdynia,
+			(także IC w kierunku: Warszawa i Lublin - FREDRO, ŚLĘŻA, BYSTRZYCA)
+WYJAZD nr 2: kierunki Głogów, Zielona Góra, Rzepin, Szczecin
+			Legnica, Żagań, Węgliniec, granica niemiecka
+				Jaworzyna Śl., Wałbrzych, Jelenia Góra
+WYJAZD nr 3: kierunki Laskowice Jelcz, Opole, Katowice, Warszawa p opole, Kraków Przemyśl
+WYJAZD nr 4: kierunki Kłodzko, Międzylesie, granica czeska
+			 Kobierzyce, Jaworzyna Śl., Wałbrzych (trasa jednotorowa dziś już zamknięta)
+----------LOKOMOTYWOWNIA----------------------------------------------------------------
+Czas oczekiwania na wyjazd lokomotywy: 6 minut.
+Czas naprawy lokomotywy: 1,5 godziny
+----------ROZKŁAD-----------------------------------------------------------------------
+W paru miejscach nie wiedziałem jak podesłać składy do stacji z których EZT odjeżdżają wcześnie rano
+Stąd pojawiły się pewne "puste składy" o fikcyjnych godzinach odjazdu. Jakoś tam dotrzeć muszą,
+a nie posiadam służbowych rozkładów by wiernie to odzwierciedlić.
+----------W PRZYGOTOWANIU...--------------------------------------------------------------
+Inne rozkłady (rozkłady 2004)
+---------------------AUTOR--------------------------------------------------------------------------
+Ireneusz Szymański, Polkowice
+ireksz@klub.chip.pl
+=============================================================
+wszelkie uwagi dotyczące rozkładu proszę przesyłać na mój adres,
+a dotyczące stacji na adres arekmiz@wp.pl
+

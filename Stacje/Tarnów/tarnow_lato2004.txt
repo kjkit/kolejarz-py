@@ -1,0 +1,141 @@
+_________________________________________________________________________________________
+
+              Opis stacji TARNÓW:
+_________________________________________________________________________________________
+Różnice:
+  letni rozkład jazdy od zimowego różni się zaledwie kolkoma szczegółami:
+	1.w zimie kursował jeden pociąg relacji Wrocław-Przemyśl/Zamość
+	w lecie kursują dwa: Wrocław-Zamość/Zagórz i Wrocław-Przemyśl
+	2.od początku lipca zostały wycofane m.in 4 pociągi osobowe z/do Tarnowa
+_________________________________________________________________________________________
+
+Układ torowy stacji: 
+      w 100% zgodny z orginałem, napisany na podstawie obserwacji
+   przy pomocy programu Edytor MK ver.1.04 dla Kolejarza v.0.59.
+      
+      Widok przedstawiony na monitorze jest analogiczny do mapy, czyli
+   północ jest u góry.
+                Budynek stacyjny znajduje się przy zelektryfikowanym torze peronu 1.
+ Skróty występujące przy stacji:
+ BS - Budynek Stacyjny
+ ND - Nastawnia Dysponująca
+ GW - Granicznik Wątok - wjazd do lokomotywowni od wschodniej strony stacji
+ GZ - Granicznik Zachód - wjazd do lokomotywowni od zachodniej strony stacji
+ ISE - sekcja eksploatacji - postój drezyny
+CMST - Sekcja Utrzymania i Napraw Taboru Trakcyjnego Zakładu Taboru N.Sącz - lokomotywownia (opisana poniżej) 
+
+Lokomotywownia: 
+      W rzeczywistości lokomotwownia w Tarnowie obsługuje w większości
+   lokomotywy serii: SM42, ET41, ET21 oraz jednostki serii EN57. Terenem
+   lokomotywowni są wiec także dwie grupy postojowe zelektryfikowane
+   u dołu stacji. Administracyjnie należy do PKP Cargo i jest sekcją
+   Zakładu Taboru w Nowym Sączu (CM Nowy Sącz).
+   Pojemność: 30
+   Czas oczekiwania: 3 minuty
+   
+
+Perony:
+    [1]- przylegający do budynku stacyjnego - obejmuje 3 tory:
+          *tor nr 8 (z lewej strony budynku stacyjnego)-"niezelektryfikowany"-
+                - do roku 2000 obsługiwał pociąci o składzie SP42+4*Bhp do Szczucina,
+                  obecnie stacjonuje tam pług odśnieżny
+          *tor nr 6 (przy budynku stacyjnym) 
+                - obsługuje pociągi osobowe w kierunku Krakowa, Rzeszowa, Przemyśla
+          *tor nr 4 (poniżej toru nr 6 - wąski peron między torem 4 i 6)
+                - obsługuje pociągi osobowe do Rzeszowa, Przemyśla, Dębicy
+    [2]- peron przy torach głównych, obsługuje pociągi tranzytowe przejeżdżające
+              przez Tarnów - obejmuje 2 tory:
+          *tor nr 1 - kierunek Dębica, Zamość, Rzeszów, Przemyśl, Zagórz, Nowy Sącz,
+                          Krynica, Koszyce, Budapeszt, Bukareszt
+          *tor nr 2 - kierunek Kraków, Wrocław, Gliwice, Zielona Góra, Szczecin, Poznań, 
+                          Świnoujście, Warszawa, Częstochowa, Gdynia
+    [3]- peron najbardziej oddalony - obejmuje 2 tory:
+          *tor nr 7 
+                   } - obsługują niektóre pociągi tranzytowe oraz osobowe do Krakowa, Rzeszowa i Krynicy
+          *tor nr 9  
+    [ ]- obok budynku stacyjnego - stanowi bocznicę dla urzędu pocztowego
+
+Tory towarowe:
+        * grupa 3 torów pod wjazdem nr 1  - są to bocznice-żeberka przy rampach 
+        * grupa 3 torów (1 nieprzejezdny) nad wjazdem nr 2 - bocznice do składu węgla
+        * grupa 3 torów w lewym dolnym rogu stacji - postój wagonów gospodarczych Zakładu
+                 Naprawy Infrastruktury z Dębicy
+        * tory nad peronem nr 1 - teren Sekcji Eksploatacji Zakładu Infrastruktury - postój drezyny 
+        * pozostałe tory równoległe do peronów - postój, mijanka, manewry składów towarowych
+
+Tory postojowe:
+        * 2 grupy niezelektryfikowane nad lokomotywownią - postój składów do Rzeszowa
+        * 2 grupy zelaktryfikowane obok lokomotywowni - postój jednostek EZT 
+
+Kierunki:
+   *[<--],[-->] - nr 1 - kierunek Kraków, najbliższa stacja Tarnów Mościce 
+   *[<--],[-->] - nr 2 - kierunek Dębica, najbliższa stacja Wola Rzędzińska
+   *[<->]       - nr 3 - (dla pociągów pasażerskich) kierunek Stróże, 
+                    z ominięciem stacji Tarnów Filia, najbliższa mijanka Kłokowa
+   *[<->]       - nr 4 - (dla pociągów towarowych) do stacji rozrządowej Tarnów Filia
+   *[<->]       - nr 5 - kierunek Szczucin k/Tarnowa, najbliższa mijanka Łukowa Tarnowska 
+   *[<->]       - nr 6 - bocznica do Zakładów Mechanicznych w Tarnowie
+
+Punkty manewrowe dla lokomotyw o szczgólnym przeznaczeniu:
+   * zakończenie żeberka nad wyjazdem nr 1, obok wyjazdów nr 6 i 5
+   * 2 punkty po prawej stronie od peronu nr 3
+          - służą do postoju lokomotyw od pociągów osobowych z Rzeszowa oraz łącznika
+              expresu PIENINY z Nowego Sącza i pospiesznego z Zagórza do Wrocławia (EU07 z CM Kraków lub CM Żurawica)
+
+_________________________________________________________________________________________
+
+Ruch:
+   Stacja charakteryzuje się natężonym ruchem tranzytowym z postojem lub bez w relacjach 
+     1-->2, 2-->1, 1-->3/4, 3/4-->1. Uruchamia także wiele pociągów osobowych do Krakowa, 
+     Rzeszowa i Krynicy. Niewielki jest ruch manewrowy, gdyż rozrząd pociągów towarowych 
+     odbywa się na pobliskiej stacji Tarnów Filia. 
+  
+ * rozkład jazdy pociągów pasażerskich odwzorowany w 100% na podstawie
+     wiarygodnych źródeł i odzwierciedla sytuację letniego rozkładu 2004
+*rozkład jazdy pociągów towareowych odwzorowany w 100% na podstawie
+     wiarygodnych źródeł i odzwierciedla sytuację rozkładu 2003
+  * podglądy składów są opisane na podstawie własnych obserwacji
+ * obiegi niektórych składów są zaobserwowane, pozostałe są domyślne
+_________________________________________________________________________________________
+
+Fikcja:
+ Całkowicie nieprawdziwe jest, to iż do Szczucina kursują autobusy szynowe. Są to co prawda
+plany lokalnego samorządu i Zakładu Przewozów Regionalnych z Krakowa, ale skutecznie
+blokowane przez brak środków.
+ Godziny odjazdu pociągów do Szczucina oraz Dąbrowy Tarnowskiej i ich numery są zaczerpnięte 
+z rozkładu 1999/2000. Autobusy powinny stacjonować na torze 8 przy peronie 1  
+(niezelektryfikowany ślepy peron u góry)
+
+Niezgozności z rzeczywistością spowodowane brakiem danych:
+ * fikcyjne godziny odjazdu oraz numery pociągów służbowych  
+ * fikcyjne godziny odjazdu oraz numery i składy pociągów towarowych w kierunkach nr 5 i 6 
+ * domyślne podglądy niektórych składów towarowych
+ * przejazd transportu wojskowego z Niemiec na poligon na Ukrainę
+          - kiedyś widziałem taki pociąg, ale to było dawno :-) 
+
+_________________________________________________________________________________________
+
+Wskazówki:
+ *nieuniknione są opóźnienia pospiesznych, które przyjeżdżają w pierwszych minutach
+   po północy
+ * w związku z dużym natężeniem ruchu wskazane jest kierowanie się hierarchią
+    rodzajów pociągów, więc pociągi towarowe, nawet te tranzytowe należy 
+    w przypadku oczekiwania pasażerskich odstawiać na boczny tor w celu mijania. 
+_________________________________________________________________________________________
+
+Źródła:
+  * Elektroniczny Rozkład Jazdy Pociągów HAFAS 1999/2000
+  * Służbowy Rozkład Jazdy Pociągów Towarowych - zeszyty 322, 323
+  * Kieszonkowy Rozkład Jazdy Pociągów Stacji Kraków Główny 2004
+  * Atlas Lokomotyw 2002 autorstwa Pawła Terczyńskiego
+  * własne obserwacje
+_________________________________________________________________________________________
+s.d.k.K.M._________________________________________________________________________________
+
+Autor: 
+  Łukasz Grocholski
+
+E-mail:
+  xuk@wp.pl
+
+31.12.03

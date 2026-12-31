@@ -1,0 +1,36 @@
+                            KRYNICA dla KOLEJARZA
+
+WYJAZDY:
+Jedyny wyjazd jest na Muszynę.
+
+LOKOMOTYWOWNIA:
+Wszystko stacjonuje w położonym nieopodal Powroźniku.
+Czas zamówienia: 15 minut
+
+SKŁADY I LOKI:
+Na podstawie własnych obserwacji.
+Obiegi EZT są fikcyjne.
+
+ROZKŁAD JAZDY:
+Rok 2004
+Na podstawie broszury z tabelami rozkładu jazdy pt. "Koleją po Małopolsce"
+Godziny przyjazdów i odjazdów pustych składów są ustalone "na oko".
+
+UWAGI DO RUCHU POCIĄGÓW:
+Manewry w Krynicy ograniczają się tylko do zmiany czoła pociągu.
+Wszystkie prace manewrowe wykonywane są w oddalonym o 5km
+Powroźniku. Tam też stacjonują wszystkie składy i lokomotywy.
+EZT najlepiej wpuszczać na tor znajdujący się najniżej na schemacie.
+Przepięcie loka na drugi koniec składu jest możwliwe tylko na
+dwóch "górnych" torach. Tam właśnie należy wpuszczać wszystkie
+pospieszne i expresa.
+
+AUTORZY:
+
+Plik STC: Piotr Kilczuk poprawki: Grzegorz Wąsowicz
+
+Plik ROZ: Grzegorz Wąsowicz
+
+ŻYCZYMY MIŁEGO ZARZĄDZANIA KRYNICĄ!!!
+
+2004

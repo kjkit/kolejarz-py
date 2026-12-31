@@ -1,0 +1,62 @@
+Stacja Wołomin
+
+Układ torowy zgodny z rzeczywistością w 99% (pomyliłem sie co do jednego rozjazdu).
+
+Wjazdy/wyjazdy:
+
+	1 - Zielonka (i dalej na Warszawę);
+	2 - Tłuszcz (i dalej na Białystok);
+	3 - bocznica do Zakładu Stolarki Budowlanej S.A. oraz Zakładu Poszukiwań Nafty i Gazu;
+	4 - była bocznica Huty Szkła Wołomin (rozebrana);
+	- ślepy tor nad torami w kierunku Warszawy prowadził kiedyś do Hurtowni Spożywczej,
+		gdzie niegdzie widnieją jeszcze kawałki szyn oraz podkłady.
+
+
+Tory postojowe/towarowe:
+	- tory równoległe do peronu służą jako przelotowe dla towarowych oraz postojowe dla składów
+		do/z Naftgazu i Stolarki;
+	- tor niezelektryfikowany na górze zabezpieczony jest wykolejnicami i ostatnio
+		nie widać było, jakoby coś po nim jeździło;
+	- tory po prawej stronie od peronów, niejako "pomiędzy" nimi - postojowe dla EZT do/z Warszawy,
+		kończących bieg w Wołominie;
+	- oznaczone literami "R" - rampa wyładowcza - na nich nalezy ustawiać węglarki;
+	- tory nad wjazdem 3 to bocznica Zakładu "PKP Energetyka" - tu stoi sieciowiec i stonki.
+		Aby wyjechać lub wjechać na bocznice, należy podjechać składem/lokiem
+		do punktu manewrowego przy nastawni (N) i dopiero stąd skierować się na wybrany tor;
+
+Lokomotywownia:
+	- najbliższa, to Warszawa Grochów;
+	- czas zamówienia 45 min.
+	- czas naprawy 90 min.
+	- aby wjechać lokomotywą na stację, należy dojechać do pierwszego punktu manewrowego
+		przy wyjeździe 1 i stamtąd na perony;
+	- analogicznie przy odsyłaniu loka do szopy - dojeżdżamy do tegoż punktu manewrowego
+		i zjeżdżamy na Grochów.
+
+
+Składy i obiegi:
+	- obiegi składów fikcyjne;
+	- poc. osobowe wg. "cegły" (z wyjątkiem poc.kończącego bieg w Wołominie - kiedyś tak było...);
+	- dla poc. pospiesznych określiłem czas "na oko", nie mając dojścia do służbowego RJP;
+	- poc. towarowe całkowicie fikcyjne. Przyjąłem, że zarówno Stolarka jak i Naftgaz zwiększyły
+		swoje obroty o kilkaset procent:-) Stąd tak duży ruch na wyjeździe nr. 3 Co prawda
+		odbywa się to tak, iż stonka wpycha składy do zakładu, a potem odbiera inne i normalnie
+		wraca na stację, jednakże ze względu na ograniczenia Kolejarza odbywa się to w sposób
+		"pociagowy" - najpierw lok, a za nim skład;
+	- przyjąłem zasadę, że byki po przyprowadzeniu towarowego nie zjeżdżają same do szopy, 
+		tylko czekają na inny skład, jadący z powrotem. Jedyny wyjątek stanowi poc. rel.
+		Gliwice Sośn. - Wołomin - Gliwice Sośn. (4:05 - 20.40), z którego katowicki byczek po
+		przyprowadzeniu składu jedzie na szopę i wraca po niego wieczorem.	
+	- Z tego właśnie względu należy pamiętać, aby do poc.tow. 
+		Stolarka - Poznań (godz. 11:20) doczepić dwa byki z Odolan z wcześniejszych
+		pociągów, a do poc. tow. Warszawa Praga - Naftgaz (godz. 19:00)
+		przeczepić byka na stonkę, gdyż Kolejarz nie wychwycił zmiany loków.
+	- Wołomin obsługują dwie stonki, które w nocy stoją na torze "PKP Energetyka",
+		chyba, że któraś wyjeźdża z sieciowcem - wtedy do dyspozycji mamy tylko jedną;
+
+!Wielkie dzięki Pawłowi Jóźwickiemu, bez którego ta stacja nie ruszyłaby chyba nigdy:-)!
+
+----------------------
+Adam Kamiński
+adas_kaminski@o2.pl
+28-06-2005

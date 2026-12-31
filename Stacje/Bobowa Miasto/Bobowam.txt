@@ -1,0 +1,47 @@
+                           BOBOWA MIASTO   dla   KOLEJARZA
+
+Bobowa Miasto jest usytuowana na linii Tarnów-Stróże.
+Jest to chyba stacja o najprostszym układzie torowym na świecie.
+Jest tylko jeden tor i peron, zero rozjazdów.
+
+WYJAZDY:
+1- Kierunek: Stróże następna stacja: Jankowa
+2- Kierunek: Tarnów następna stacja: Bobowa
+
+ZMIANY:
+Drugi tor omijający peron został dodany tylko na potrzeby gry,
+aby można było zmienić lokomotywę w pociągu w kierunku Tarnowa
+w przypadku awarii.
+
+UWAGI DOTYCZĄCE KIEROWANIA RUCHEM:
+W przypadku awarii lokomotywy: 
+Należy najpierw odesłać zepsutą lokomotywę do szopy, 
+a dopiero potem zamówić sprawną. Gdy lokomotywa
+zostanie zamówiona, a w międzyczasie na stację
+przybędzie jakiś pociąg przelotowy należy kazać
+czekać mu tak długo aż lokomotywa przybędzie z szopy
+i pociąg w którym była zmieniana zostanie odprawiony.
+
+Nie należy dopuścić, aby obydwa wyjazdy były zajęte
+jednocześnie. W takim przypadku należy jednemu z
+pociągów kazać czekać.
+
+LOKOMOTYWOWNIA:
+Najbliższe lokomotywownie są 
+w Tarnowie i Nowym Sączu (mniej więcej
+taki sam dystans), ale w Stróżach też
+chyba jakieś stacjonują i właśnie stamtąd
+możemy zamawiać lokomotywy. 
+Czas zamówienia: 15 minut.
+Przy zamawianiu lokomotywy należy zwrócić uwagę, aby miała podniesiony
+prawidłowy pantograf (tylny).
+
+Przy budowie stacji korzystałem z Edytora MK.
+Rozkład jazdy z roku 2003 na podstawie Internetowego Rozkładu Jazdy.
+Składy na podstawie własnych obserwacji.
+
+ŻYCZĘ MIŁEGO ZARZĄDZANIA STACJĄ BOBOWA MIASTO
+
+Grzegorz Wąsowicz     kolejoman@poczta.onet.pl
+
+Zapraszam na www.republika.pl/kolejoman

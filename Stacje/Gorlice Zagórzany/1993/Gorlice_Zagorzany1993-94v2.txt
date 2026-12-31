@@ -1,0 +1,16 @@
+Stacja Gorlice Zagórzany
+Wersja: 2,10 2003-05-11
+Autor: Rafał Kolczyński
+e-mail: Meteorkkr@wp.pl
+
+Tory wychodzące ze stacji:
+1- kierunek Stróże
+2- kierunek Jasło, Zagórz
+3- kierunek Gorlice
+
+W rzeczywistości pociągi do Gorlic czekają na te z kierunku Stróży i Jasła, czyli jeżeli te są opóźnione to te do Gorlic odjeżdżają też opóźnione (a za to są punkty karne...).
+
+Jest to druga wersja stacji, już z pociągami towarowymi.
+Przy tworzeniu stacji korzystałem z EdytoraMK oraz PathFindera.
+Dziękuję za pomoc przy tworzeniu stacji i rozkładu panu Jóźwickiemu.
+Pozdrawiam wszystkich miłośników Kolejarza.

@@ -1,0 +1,27 @@
+=============================================================
+------------------OGÓLNE----------------------------------------------------------------------------
+Stacja: WIERZCHUCIN ver. 0.1
+Rozkład: na podstawie Rejonowego RJP (wakacje 2002)
+Schemat stacji: autentyczny
+Składy: na podstawie dodatku 2c do SRJ i własnych obserwacji
+Ograniczenia: brak pociągów towarowych (będą w kolejnej wersji)
+-----------------WYJAZDY--------------------------------------------------------------------------
+WYJAZD nr 1: kierunek Maksymilianowo., Bydgoszcz Gł.;
+(linia 201 Nowa Wieś Wlk.-Gdynia P. Centr.)
+WYJAZD nr 2: kierunek Lipowa Tuch., Bąk, Kościerzyna, Gdynia Gł.;
+(linia 201 Nowa Wieś Wlk.-Gdynia P. Centr.)
+WYJAZD nr 3: kierunek Laskowice Pom., Grudziądz, Jabłonowo Pom.;
+(linia 208 Działdowo-Chojnice)
+WYJAZD nr 4: kierunek Tuchola, Chojnice;
+(linia 208 Działdowo-Chojnice)
+----------LOKOMOTYWOWNIA----------------------------------------------------------------
+Najbliższa lokom.: Bydgoszcz (CM Bydgoszcz)
+Czas oczekiwania na przyjazd lokomotywy: 55 minut.
+Czas naprawy lokomotywy: 3 godziny
+----------W PRZYGOTOWANIU...--------------------------------------------------------------
+Stacja Starogard Gdański
+---------------------AUTOR--------------------------------------------------------------------------
+Bartosz Chilicki, TCZEW
+bartchi@poczta.onet.pl
+=============================================================
+wszelkie uwagi przesyłać na w/w adres

@@ -1,0 +1,24 @@
+Stacja------> Rokiciny
+Plan Stacji-> obserwacje własne
+Rozkład-----> Rejonowy rozklad jazdy pociągów Łódź 1990/92  SRJ poc pasażerskich zeszyt 101 +dod 2C,2D SRJ poc tw zeszyt 121 z roku 1990
+Wyjazd-1---->Koluszki Łódź Warszawa
+Wyjazd-2---->Piotrków trybunalski Częstochowa Katowice  
+Stacja Rokiciny była ważną stacją do momentu wybudowania linii kolejowej z Koluszek do Łodzi - kursowały stąd powozy konne
+poprawiłem plan stacji
+
+Ruch
+-towarowy i pasażerski znaczny
+-godziny odjazdu pociągow są dokładne
+-jedna nastawnia
+-w przypadku nieścisłości natury logicznej -  pokrywanie się godzin odjazdów w tym
+samym kierunku zwlaszcza pociągów dodatkowych do rzeczywistego czasu odjazdu  takowych dodałem
+jedną minutę
+z powodu braku dodatków 2A 2B zestawienia pociągow dalekobieżnych są fikcyjne
+natomiast zestawienia towarowych nie są nigdzie normowane
+Autor Adam Sosnowski
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com
+w rzeczywistości torów jest więcej , ale są zarośnięte i nie używane w symulatorze jak i w rzeczywistości
+
+Wykorzystano  programy EDK i Pathfinder i Eroz
+zgodnie z obietnicą dołożyłem nowe rozkłady 2000 i 2002 ale tylko pociągów towarowych 
+pozdrawiam wszystkich miłośników Kolejarza

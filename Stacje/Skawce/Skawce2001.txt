@@ -1,0 +1,12 @@
+1-kierunek Kraków Płaszów
+2-kierunek Zakopane
+Układ torów przedstawiony z dokładnością co do rozjazdu.
+Widok na układ torów od strony budynku stacji.
+Stacja napisana na postawie rozkładu jazdy z zimy 2003.
+Obejmuje dni tygodnia od poniedziałku do piatku.
+Najbliższa lokomotywownia znaduje sie w Krakowie Płaszowie.
+Czas oczekiwania na elektrowóz - 90 minut
+Aby elektrowóz wjechał na stacje należy wybrac trase do
+pierwszego punktu postojowego dla lokomotyw od wjazdu pierwszego.
+Krzysztof Wądolny   nmwadoln@imim-pan.krakow.pl
+ 

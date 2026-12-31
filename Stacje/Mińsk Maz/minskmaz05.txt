@@ -1,0 +1,54 @@
+******************** INFORMACJE O STACJI ********************
+
+--- OGÓLNE ---
+Stacja: Mińsk Mazowiecki (stacja graniczna III strefy komunikacyjnej aglomeracji warszawskiej)
+Rozkład: opracowany na podstawie SRJP (12.12.2004-10.12.2005)
+Rozkład jazdy jest dla każdego piątku roku szkolnego. Dodatkowo, dla urozmaicenia gry umieściłem kilka
+pociągów, m.in. ex NIDA rel. Lublin-Gdynia Gł., nocny pospieszny rel. Świnoujście-Lublin kursujące jedynie
+w okresie wakacji, a także specjalny pociąg na przystanek WOODSTOCK uruchomiony w dniu 04.08.2005
+(do Kostrzyna) i 07.08.2005 (z Kostrzyna).
+Pociągi w kierunku do/z Lublina jadące łącznicą - stan na dzień 10.08.2005.
+Obiegi EZT: na podstawie dodatków do SRJP
+
+--- WYJAZDY ---
+WYJAZD nr 1: Warszawa (najbliższy przystanek osobowy: Wrzosów)
+WYJAZD nr 2: Siedlce (najbliższy przystanek osobowy: Mińsk Mazowiecki Anielina)
+WYJAZD nr 3: Tłuszcz
+WYJAZD nr 4: Pilawa
+WYJAZD nr 5 i WYJAZD nr 6: na teren ZNTK Mińsk Mazowiecki
+
+--- PERONY I TORY POSTOJOWE ---
+PERON 1: pociągi kończące bieg w Mińsku Mazowieckim;
+PERON 2: kilka pociągów kończących bieg w Mińsku Mazowieckim;
+PERON 3: pociągi przelotowe.
+W celu graficznego przedstawienia układu peronów proszę włączyć opcję "rysunek jako tło".
+
+TORY POSTOJOWE DLA POC. OSOBOWYCH: nie ma jako takich torów postojowych. Pociągi kończące
+bieg czekają na godzinę odjazdu przy peronie (z wyjątkiem dwóch pociągó służbowych w godzinach
+16:30-17:00) - wóczas należy skorzystać z torów towarowych.
+
+--- LOKOMOTYWOWNIA ---
+Czas oczekiwania na przyjazd lokomotywy (CM Warszawa): 40 minut
+Czas naprawy lokomotywy: 2 godziny (120 minut)
+Lokomotywą z Zakładu Taboru należy podjechać do pierwszego punktu postojowego.
+Lokotowywą, którą chcemy odesłać do Zakładu Taboru, należy podjechać do punktu postojowego przed
+wyjazdem nr 1, a następnie odesłać do lokomotywowni. Analogicznie z pociągami wyjeżdżającymi
+i przyjeżdżającymi do/z ZNTK - należy wjechać na tory towarowe przed wyjazdami 5/6.
+
+--- ROZKŁAD ---
+Rozkład jazdy pociągów pasażerskich jest dokładnym odzwierciedleniem ruchu na stacji.
+Rozkład jazdy pociągów towarowych jest fikcyjny.
+
+--- INNE STACJE ---
+*Celestynów
+*Puszcza Mariańska
+*Siemiatycze
+*Skierniewice
+*Żyrardów
+
+--- AUTOR ---
+Michał Rudnicki, Skierniewice
+michal.rudnicki@gazeta.pl
+www.kmforum.boo.pl
+
+*************************************************************

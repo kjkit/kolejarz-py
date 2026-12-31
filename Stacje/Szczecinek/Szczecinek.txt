@@ -1,0 +1,14 @@
+Stacja Szczecinek jest stacją węzłową. 
+
+wyjazd 1 --> Kołobrzeg
+wyjazd 2 --> Słupsk
+wyjazd 3 --> Chojnice
+wyjazd 4 --> Poznań
+wyjazd 5 --> Runowo Pom.
+
+Rozkład pociagów pasażerskich zaczerpnięty z SRJP z aktualizacjami, pociągi towarowe - godziny odj/przyj
+są fikcyjne, tylko relacje pociągów są zgodne. Brak lokalnych składów towarowych.
+Wyjazd pociągów w kierunku Słupska i Chojnic odbywa się tylko z peronu 3. Pociagi towarowe
+w tych kierunkach odjeżdżają z 2 torów towarowych nad perenem 3.
+Dla urozmaicenia dodałem lokomotywę SU46 na trasie do Chojnic, obecnie składy ciagną tam SM42.
+Tory towarowe po prawej stronie są bocznicami Kronospanu. Po lewej jest skład węglowy.

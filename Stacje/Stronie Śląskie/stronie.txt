@@ -1,0 +1,11 @@
+Stronie Śl.2002
+Rozkład jazdy obowiązujący do 14.12.2002
+
+Przy tworzeniu programu pomogły następujące programy:
+StationInfo 1.0
+Edk 2.35
+PathFinder 2.0
+
+Bartłomiej Jasiński 
+btmtk@poczta.fm
+Bydgoszcz

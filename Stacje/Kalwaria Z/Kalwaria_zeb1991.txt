@@ -1,0 +1,33 @@
+           KALWARIA ZEBRZYDOWSKA dla Kolejarza 1.62
+
+WYJAZD:
+1-kierunek Kalwaria Zebrzydowska Lanckorona
+2-kierunek Wadowice
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znajduje sie w Krakowie Płaszowie. 
+Czas oczekiwania na elektrowóz - 70 minut.
+
+UKŁAD TOROWY:
+Układ torowy stacji jest napisany z dokładnościa co do rozjazdu. 
+Widok na układ torów od strony budynku stacji.
+Obecnie stacja jest w stanie likwidacji i tory sa juz zarośnięte 
+i mają być rozebrane. Docelowo ma pozostać tylko tor przelotowy.
+Peron nie został wybudowany ze względu na spodziewaną likwidacje lini.
+
+SKŁADY I LOKOMOTYWY:
+Jednostki sa autentyczne na postawie obserwacji własnych. 
+Przewozy towarowe na tej trasie nie są prowadzone.
+
+ROZKŁAD JAZDY:
+Stacja napisana na postawie sieciowego rozkładu jazdy pociagów z lata 1991.
+Obejmuje dni tygodnia od poniedziałku do piatku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Aby elektrowóz z lokomotywowni wjechał na stacje należy wybrac trase do 
+pierwszego punktu manewrowego od wjazdu pierwszego.
+
+AUTOR:
+Krzysztof Wadolny            nmwadoln@imim-pan.krakow.pl
+Przy pisaniu układu torowego stacji korzystałem z programu Pathfinder 1,1
+

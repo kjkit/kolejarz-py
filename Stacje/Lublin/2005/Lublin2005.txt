@@ -1,0 +1,260 @@
+Tu stacja Lublin, tu stacja Lublin...
+
+
+UWAGA! NOWE PODEJŚCIE DO TORÓW POSTOJOWYCH I TOWAROWYCH, WPROWADZENIE 
+TABORU STACJONUJĄCEGO BEZ RELACJI - PROSZĘ PRZECZYTAĆ UWAŻNIE... 
+Stacja i rozkład dostosowane do Kolejarza v 1.63 i następnych.
+
+
+Stacja - nieco uproszczona (chodzi o środek ekranu, czyli wokół lokomotywowni), ale zrobiona na
+podstawie autentycznych planów kolejowych i po przejściu wszerz i wzdłuż.
+
+WJAZDY/WYJAZDY
+1 Lublin Zach. (w budowie - zresztą wstrzymanej) - Radom / Dęblin - Warszawa / Łuków
+2 Lublin Zemborzyce - Kraśnik - Stalowa Wola Rozwadów - Rzeszów / Przemyśl
+3 Lublin Płn. - Lubartów (niegdyś do Łukowa) / Rejowiec - Chełm / Zamość / Bełżec
+4 Lublin Tatary - Świdnik (obecnie jako szlak 1-torowy; czas zwolnienia 8 min. + 2 min. wyprzedzenia)
+5 Lublin Tatary (tor manewrowy, którym oprócz pociągów sieciowych i roboczych są podsyłane luzaki
+  na Tatary i tędy wracają; czas zwolnienia 8 min. + 2 min. wyprzedzenia)
+6 bocznice na Tatarach (już nieistniejące, więc w tym rozkładzie nieuwzględnione)
+7 bocznice Cukrowni i Polmosu przy ul. Krochmalnej (czas zwolnienia 4 min. + 1 min. wyprzedzenia)
+8 bocznice Elektrociepłowni Wrotków, Orlenu i inne położone w południowej części miasta
+  (czas zwolnienia 15 min. + 3 min. wyprzedzenia)
+9 bocznica przy Nowym Świecie (niewykorzystywana, więc w tym rozkładzie nieuwzględniona)
+
+
+LOKOMOTYWOWNIA
+Czas oczekiwania na zamówioną lokomotywę - 10 min.
+Czas naprawy lokomotywy - 180 min.
+
+Z uwagi na wymogi "Kolejarza" jest kilka modyfikacji. Lokomotywownia wachlarzowa (dawna 
+parowozownia) znajduje się nieco "poniżej" zaznaczonej przeze mnie lokowni - w miejscu, gdzie
+jest zielony kwadrat. Tam de facto znajdują się hale dla spalinówek i szynobusów. Hala dla 
+elektrowozów jest z kolei nieco "powyżej" lokowni. W rzeczywistości elektrowozy i EZT zjeżdżają 
+do hali tylko w przypadku napraw, a zazwyczaj stacjonują na torach oznaczonych "EZT" (jednostki), 
+a na tych poniżej jest wiele miejsc postojowych dla EU/EP/ET.
+
+
+PERONY
+nr 1 	- tor przy głównej hali dworcowej, przyjmujący większość prestiżowych pociągów na linii
+	  Warszawa - Dorohusk
+	- tor oporowy w kierunku nastawni LbB:
+		*kursy autobusów szynowych i składów typu bonanza w kier. Kraśnika: 14.45, 15.45, 
+									  19.50, 22.27
+		*pospieszne:LUBLINIANIN 21100 do Warszawy Zach. (odj. 5.30) i
+                    BYSTRZYCA 21108 do Warszawy Zach. (odj. 6.25)
+		*ekspres NIDA 21410 do Gdyni Gł. (odj. 7.50),
+	- tory oporowe w kierunku nastawni LbC do obsługi ambulansów pocztowych, w tym rozkładzie
+	  tylko jeden kursujący do/z Wrocławia (zazwyczaj przetaczany na tor niezelektryfikowany)
+nr 2	- tor "górny" (na przedłużeniu szlaku Warszawa - Dorohusk), przyjmujący większość składów
+	  przelotowych z kier. Dęblina w kier. Rejowca i część dalekobieżnych kończących jazdę
+	- tor "dolny" (na przedłużeniu szlaku z Rozwadowa), przyjmujący pociągi z tego kierunku oraz
+	  składy podmiejskie odjeżdżające w kier. Dęblina
+nr 3	- tory o skróconej długości przyjmujące składy miejscowe rozpoczynające i kończące relację
+nr 4	))) od wielu lat w planach )))
+
+
+TORY POSTOJOWE
+Zgodnie z opiniami użytkowników programu nominalne "tory postojowe" zastąpiłem uniwersalnymi
+(wygodniejszymi do obsługi i szybkiego podglądu) "torami towarowymi". Natomiast dotychczasowe 
+oznaczenia "torów postojowych" (zielone kwadraty) przypisałem miejscom szczególnym - o nich poniżej.
+
+TORY TOWAROWE
+Większość manewrów związana z formowaniem składów odbywa się obecnie na stacji Lublin Tatary.
+W rzeczywistości nawet część składów towarowych przelotowych przepuszcza się torami przy peronach
+(zostało to uwzględnione w obecnym rozkładzie - każda relacja ma dwa przebiegi do wyboru, w zależności
+od aktualnej przepustowości, jeśli oba są zajęte, skład należy skierować na tory towarowe i po krótkim
+postoju - założona rezerwa 2-minutowa, należy odprawić je dalej):
+-cztery pierwsze tory (ozn. T, O, W, A) są zelektryfikowane i w pełni uniwersalne, ale żeby tak było
+ musiałem im dać cechy peronu, bo Kolejarz nie wpuściłby tam pociągów o charakterze służbowym,
+ tylko zlitujcie się i nie wysadzajcie tam pasażerów)))
+-następny tor (R) jest od strony nastawni LbA zelektryfikowany, ale z tej strony pełni tylko funkcję
+ manewrową (brak możliwości ustawienia przebiegów poza stację), z kolei w kierunku LbC ma semafor 
+ szlakowy, lecz nie posiada sieci trakcyjnej, ostatnio zastawiony jest wagonami wycofanymi na złom
+-kolejne trzy tory (O, W, E) są w części zelektryfikowane, mogą być wykorzystywane tylko do manewrów
+ (w praktyce służą do odstawiania wagonów kasacyjnych lub do ZNTK), w kierunku LbC ślepe
+-ostatnie trzy tory są rzadko wykorzystywane (przebiegi tylko w obrębie stacji), w kierunku LbC ślepe,
+ w tym rozkładzie przydadzą się do formowania składów towarowych lub służbowych do ZNTK.
+
+MIEJSCA SZCZEGÓLNE (zielone kwadraty) - idąc "od góry":
+-w obrębie torów postojowych, "nad" nastawnią LbB: myjnia mechaniczna, po wypadku rozerwania ezt, do
+ którego doszło na stacji w lutym br., przez pewien czas uszkodzony skłąd stał właśnie blisko myjni
+-"poniżej" lokowni: prawdziwa lokomotywownia wachlarzowa dla spalinówek i autobusów szynowych
+-"poniżej" peronu 3 a z "prawej" strony lokomotywowni: grupa dwóch torów z zadaszeniem, gdzie
+ odstawia się wagony poddawane drobnym naprawom oraz odcięty tor z pomnikiem Pt47-157 (zostało to
+ zobrazowane)
+-między lokomotywownią a torami towarowymi: grupa trzech torów, na których stacjonują pociągi
+ sieciowe, ratunkowe, pługi itp. (symbolicznie to zobrazowałem)
+
+NASTAWNIE
+Nastawnie LbA, LbB i LbC zaznaczyłem dla lepszej orientacji. Do tego celu wykorzystałem symbol 
+teoretycznie przypisany do wieży wodnej.
+
+
+Rozkład
+	- pasażerski w większości autentyczny w/g SRJP 2004/5 - stan na 12.12.2004 r.,
+	  zgodny z dodatkami 2b/c (w części 2a/d oparty na obserwacjach)
+	  moje świadome zmiany:
+		*jednoczesne wprowadzenie poc. 12101/21106 i 22108/9 do/z Rawy Ruskiej 
+		 i Bełżca, mimo, że kursują zamiennie - jest to jakieś urozmaicenie)))
+		*ograniczenie planu obsługi 28200/82201 do/ze Szczecina Gł. tylko do CM Poznań,
+		 podczas gdy naprawdę zamiennie kursują też loki z CM Lublin, ale nie jest to możliwe
+		 w Kolejarzu
+	- towarowy w większości autentyczny, zgodny z dodatkiem 4b (fragmentaryczne dane) i zeszytem 
+	  221, fikcyjne są jedynie luzaki (głównie podsyły na prawdziwe składy na Tatary i zjazdy z nich) 
+	  oraz zdawcze na bocznice, choć opracowane w oparciu o realia.
+
+PORADY / UWAGI:
+1.	Nowością jest ustawienie na stacji taboru bez określonego rozkładu. Są to wagony pozostające 
+	w rezerwie, w naprawie, wycofane z użytku (np. na złom lub np. ambulanse pocztowe po decyzji 
+	Poczty Polskiej o rezygnacji z przewozów kolejowych), grzejki, czy parowóz - pomnik. Nie powinno 
+	się ich właściwie ruszać... ale jak ktoś się uprze, to sposobem to można zrobić, ale nie biorę 
+	odpowiedzialności wówczas za widok pojedynczych wagonów zasuwających solo po stacji.))) 
+	Tym bardziej, że nie zawsze będzie je można odstawić na miejsce.
+2.	Wśród taboru stacjonującego w rezerwie są EN57 i SA107. Ich opis przynależności 
+	(_rez_PZ_Lublin/CM Lublin) jest mocno nieprecyzyjny, bo tak naprawdę pozostają w dyspozycji 
+	PZ Lublin, ale to był jedyny sposób, by można je było doczepić do zusterkowanych ezt i 
+	szynobusów - tych zepsutych nie można co prawda podmienić, jak to się dzieje naprawdę, ale 
+	lepszy, niż widok SM42 podłączanej do wszystkiego, co zusterkowane, jest widok ukrotnionych 
+	ezt czy nawet autobusów szynowych.
+3.	Większość pociągów służbowych należy kierować na część towarową, gdzie poszczególne grupy 
+	wagonów powinny być rozrządzane wedle ich relacji, które są prawdziwe, tylko rzadko się zdarza, 
+	by były naraz obsługiwane (moje urozmaicenie))). Dlatego też w składzie pociągu odjeżdżającego 
+	o 5.53 jedna grupa (do PESY w Bydgoszczy) ma inny numer od pozostałych kierowanych do 
+	Cegielskiego w Poznaniu.
+4.	Obiegi wagonów do/z ZNTK są oczywiście nierealne, bo ledwo naprawione wagony nie wracają
+	zaraz do naprawy, ale nie chciałem ingerować w prawdziwe obiegi, a innego wyjścia nie było. 
+	Wyjątkami są wagony wysyłane z Białegostoku do ZNTK w Hrubieszowie i powracające, dla 
+	których założone jest włączanie w skład LUBLINIANINA oraz powrót naprawionych wagonów z 
+	ZNTK w Nowym Sączu, dla których w obecnym rozkładzie sugeruje się włączanie ich w skład 
+	SZTYGARA (w obu przypadkach dodatek 2b przewiduje ich kursowanie F - fakultatywnie) - 
+	w tych przypadkach podawałem w nawiasie ich rzeczywistą relację.
+5.	Para 22902/22901 to tzw. pociąg próbny lub doświadczalny - testy wagonów naprawionych w
+	ZNTK Hrubieszów.
+6.	Grupa wagonów pociągu 22108 ROZTOCZE rel. Bełżec - Warszawa Zach. włączana jest do 
+	pociągu 31108 przy pomocy SM42, choć łatwiej byłoby to zrobić elektrowozem, ale ten według 
+	planu pracy loków	CM Lublin jest wówczas podmieniany, zresztą chodzi też o przepisy, które 
+	ponoć na to nie pozwalają i o koszty, które w przypadku loka szlakowego są większe 
+	(problem ten omawiany był na grupie pmk).
+7. 	Wagon rel. Warszawa - Lublin - Warszawa do poc. KIEV EXPRESS 12001/21000 jest 
+	zabierany przez SM42 i odstawiany na tor oporowy przy peronie 1, gdzie "się grzeje", a
+	zabierany był niegdyś przez elektrowóz pociągu powrotnego, ale jak jest obecnie... nie wiem.
+8.	Obiegi ezt są w tym rozkładzie tak dziwnie ułożone, że nie wiem, jak naprawdę udaje się 
+	kolejarzom na stacji Lublin je zachować przy jednym praktycznie torze odstawczym dla 
+	jednostek. Żeby można je było łatwo wyciągać, powinny być kierowane na następujące tory 
+	(w ciągu torów E, Z, T):
+	9.10 118 do Dęblina na E
+	9.15 121 do Chełma na E
+	14.20 129 do Chełma na T
+	16.48 133 do Chełma na jakiś inny nietypowy tor (np. tam, gdzie stoją elektrowozy)
+	17.10 21130 do Terespola na T
+	17.50 135 do Chełma na T
+	22.30 141 do Chełma na T.
+	Ten o 16.48 to zagadka. Natomiast niewymienione składy raczej oczekują przy peronach.
+9. 	Proszę nie kierować się obligatoryjnie znakami ">" w tabelach przyjazdów i odjazdów. Kolejarz 
+	czasem błędnie interpretuje dane, a poza tym w przejściach loków wykorzystałem pomysł Adama 
+	Kiliana, by ustawić je "wstecznie", tzn. są one skonstruowane nie tak, by wskazywać, z którym 
+	składem lok ma odjechać, tylko ponieważ Lublin jest stacją macierzystą większości loków, więc 
+	i tak to my - jako dysponenci w lokomotywowni - decydujemy co odjedzie z danym pociągiem: 
+	która EU/EP/ET (oraz analogicznie SU/SM/ST), a Kolejarz zadba, by ze stacji zwrotnej dany lok 
+	wrócił z należytym składem. Dotyczy to loków z CM Lublin podpinanych na stacji, natomiast 
+	obce loki są obsługiwane przez tablice prawdopodobieństwa. Niestety, po testach obejmujących 
+	aż kilkanaście "dób" mogę stwierdzić, że w momencie wysyłania rozkładu do publikacji nie 
+	działają tablice w przypadku NOTECI i NIDY - zawsze przyjeżdżają te same loki, które nocują 
+	na początku gry, mimo, że Paweł twierdzi, że nie powinno to wpływać na działanie tablic. 
+	Natomiast na jednym komputerze Kolejarz w ogóle nie pozwalał nic podpiąć do tych składów...(?)
+10.	A oto autentyczny "plan pracy elektrycznych pojazdów trakcyjnych pasażerskich" CM Lublin, 
+	który przewiduje nawet podmianę loków w kilku składach przejeżdżających przez Lublin - 
+	od gracza zależy, na ile będzie się chciał nim kierować:
+	2810 GAŁCZYŃSKI Lublin 9.46 - Warszawa Wsch.
+	8211 GAŁCZYŃSKI Warszawa Wsch. - Lublin 16.29
+	31108 SOLINA Lublin 18.30 - Warszawa Szczęśl.
+	luzak 072002/3 Warszawa Szczęśl. - Warszawa Wsch.
+	72003 KASZTAN Warszawa Wsch. - Dorohusk
+	27002 KASZTAN Dorohusk - Warszawa Wsch.
+	luzak 013108/9 Warszawa Wsch. - Warszawa Szczęśl.
+	13109/22109 SOLINA Warszawa Szczęśl. - Rejowiec
+	22108 SOLINA Rejowiec - Lublin 18.08 *PK - przegląd kontrolny*
+	21128 Lublin 4.05 - Warszawa Szczęśl. (zjazd na Warszawę Gł. Tow. / Odolany)
+	(...w następnych dobach kursy do Skarżyska, Rzeszowa, Przemyśla...)
+	12103 LUBLINIANIN Warszawa Szczęśl. - Lublin 17.32 *PK*
+	21100 LUBLINIANIN Lublin 5.30 - Warszawa Szczęśl.
+	12129 Warszawa Szczęśl. - Lublin 17.23 *PK*
+	12001 KIEV EXPRESS Lublin 0.42 - Dorohusk
+	luzak 012002 Dorohusk - Chełm
+	21102 CHEŁMIANIN Chełm - Warszawa Szczęśl.
+	(...następnie kursy do Skarżyska...)
+	12105 CHEŁMIANIN Warszawa Szczęśl. - Chełm *PK*
+	luzak 021001 Chełm - Dorohusk
+	21000 KIEV EXPRESS Dorohusk - Warszawa Szczęśl.
+	(...następnie kurs do Kielc...)
+	12001 KIEV EXPRESS Warszawa Szczęśl. - Lublin 0.27 *PK*
+	25100/1 BYDGOSZCZANIN Lublin 15.40 - Bydgoszcz Gł.
+	52100/1 BYDGOSZCZANIN Bydgoszcz Gł. - Lublin 12.58 *PK*
+	22118/9 JADWIGA Lublin 16.40 - Radom
+	22116/7 JADWIGA Radom - Lublin 11.00
+	26102/3 BOLKO Lublin 13.40 - Wrocław Gł.
+	(...następnie kursy do Kielc i Bielska Białej...)
+	62500/1 Kielce - Lublin 7.33
+	21104 REJ Lublin 12.40 - Warszawa Szczęśl. 
+	12107 REJ Warszawa Szczęśl. - Lublin 21.31
+	21108 BYSTRZYCA Lublin 6.25 - Warszawa Szczęśl. (zjazd na Warszawę Gł. Tow. / Odolany)
+	12109 BYSTRZYCA Warszawa Szczęśl. - Lublin 20.26 *PK*
+	23100/1 SZTYGAR Lublin 5.42 - Kraków Pł.
+	32100/1 SZTYGAR Kraków Pł. - Lublin 22.08
+11.	Punkty manewrowe wraz z niezelktryfikowanymi torami przy LbC powyżej wjazdu nr 3 to początek 
+	starej, obecnie nieczynnej bocznicy odchodzącej w kier. ul. Łęczyńskiej. Sprawdziliśmy - 
+	połączenie z torami stacyjnymi jest, ale "karzełki" są wygaszone, a całość porosły imponujące 
+	krzaki, więc nie dziwcie się, że przebiegów tam się nie ustawi...
+12.	Tor, gdzie postawiłem 2 x ET41 jest niezelktryfikowany, więc żeby je stamtąd zabrać trzeba
+	po nie wysłać SM03. Tak zresztą jest naprawdę - SM03 służą do wyciągania elektrowozów z hali 
+	i torów niezelektryfikowanych. Inną sprawą jest, że Kolejarz nie pozwoli pociągnąć zusterkowanej
+	ET41 przez ET41 z obcej lokowni, a takich na stanie CM Lublin jeszcze nie ma, więc radzę je po 
+	prostu podmienić.
+13.	A jeśli kogoś zaskoczy liczba lokomotyw w tzw. "lokowni", to nie myślcie, że wszystkie ukradli
+	albo za długi zajęła je "skarbówka" (tak się naprawdę niedawno zdarzyło). Dzięki nowym
+	możliwościom programu ustawiłem loki w różnych miejscach, np. spalinowe są w hali wachlarzowej.
+14.	Dla składów tranzytowych niezatrzymujących sie na stacji wpisałem po dwa alternatywne 
+	przebiegi. Jeśli oba są zajęte, skład należy skierowaćna wolny tor, najlepiej towarowy i stamtąd 
+	wyprawić pociąg w kierunku właściwego wyjazdu. Dla tych operacji wpisałem po 2 minuty rezerwy 
+	czasowej. Ciasno jest zwłaszcza ok. 20.30, gdy przez stację przejeżdża 3362 Lublin Tatary - 
+	Szastarka, dlatego lepiej pamiętać o tym wpuszczając godzinę wcześniej ezt 134 z Chełma, który 
+	dalej pojedzie jako 136 do Dęblina.
+15.	Luzaki należy wpuszczać na wolne tory, najlepiej towarowe, ale zdarza się też, że pojawiają się i
+	przy peronach. Można też ustawić ich do odprawienia po kilka na tym samym torze, co przydaje się
+	przy dużym natężeniu ruchu.
+16.	Pociąg zdawczy nr 70 w kierunku wyjazdu nr 7 (bocznice Cukrowni i Polmosu) z lokiem po lewej 
+	stronie składu można odprawić albo z punktu manewrowego przy nastawni LbA (ale wtedy należy 
+	go odprawić punktualnie i do czasu zwolnienia toru Kolejarz będzie go wyświetlał jako opóźniony, 
+	ale nie należy tego zrobić przed czasem, ponieważ powoduje to wystąpienie błędu w programie), 
+	albo bezpieczniej i wygodniej jest to zrobić z któregoś ze szlakowych torów towarowych 
+	(T, O, W, A). W takim przypadku skład przez około pół minuty stoi w punkcie manewrowym przy 
+	LbA zmieniając kierunek jazdy, dziwnie też wygląda jedna "kostka" na przebiegu - "zgaszona".
+17.	W składzie pociągu 21128/12129 znajdują się zdeklasowane "jedynki" (Azdu). Zaproponowana 
+	przez mnie tekstura ma na celu podkreślenie tej cechy, choć w rzeczywistości wagony te są 
+	malowania zielonego.
+18.	Kolejnym ograniczeniem Kolejarza jest konieczność zmiany kolejności grup zdawki 3383 z 
+	Nałęczowa. Chciałem we wszystkich tego typu składach wykazać poszczególne grupy wagonów 
+	(oprócz przelotowego składu do Szastarki), dlatego też podczas formowania składu pociągu 
+	33381 na Tatary należy zwrócić na to uwagę. W rzeczywistości nie ma takiej konieczności.
+19.	Przy pociągach tranzytowych przejeżdżających mniej więcej w tym samym czasie w relacjach 1-4/
+	4-1 należy najpierw ustawić drogę przebiegu dla składu zwalniającego wjazd/wyjazd nr 4.
+20.	Tworząc ten rozkład zastosowałem wiele nowych pomysłów, ale też jak się okazało podczas 
+	testów, wiele nowych pomysłów = wiele błędów. Mimo wielotygodniowego testowania, zdaję sobię 
+	sprawę, że jeszcze wiele z nich mogło umknąć. Proszę o wyrozumiałość i kontakt ze mną w celu 
+	ich korekty do następnych rozkładów.
+
+
+Miłej zabawy!
+Kontakt: Michał Lipiński, ltek@wp.pl
+Korzystałem z programów: Edytor (stacji) dla Kolejarza (EdK), PathFinder (PF) oraz eRozkład (eR).
+Podziękowania:
+Adam Kilian (bez niego nie usunąłbym koszmarnych błędów, które uniemożliwiały grę)
+Marek Dąbrowski
+Grzegorz Piotrowski
+Paweł Jóźwicki
+Bart.
+
+Stacja Lublin powróci... w rozkładach z lat 1980-85(po nowemu)-90-95-2000, ale najpierw Lublin2005 po
+korektach z lutego i kwietnia oraz oddzielnie - po korektach z maja na czas zamknięcia jednego toru na
+szlaku Puławy - Puławy Azoty.

@@ -1,0 +1,62 @@
+Rozkład obowiązuje od 06 stycznia 2002r. do 21 czerwca 2002r.
+Przedstawiony został fragment rozkładu, tzw. "zimowy", ponieważ w znacznym stopniu 
+różni się od rozkładu obowiązującego w lecie. 
+Najnowsze rozkłady można pobrać na stronie:
+                    _____________________________________
+ 		                     
+                     www.kolej.szczecin.pl/kolejarz.html
+                    _____________________________________
+
+
+Oto kilka wyjaśnień i uwag dotyczących symulacji:
+- schemat torowy został odtworzony w 95% zgodnie z rzeczywistośią.
+
+- nie uwzględniono pociągu 48511 z Częstochowy kursującego raz w roku.
+
+Numery wjazdów:
+- 1 - wjazd/wyjazd w kierunku Szczecin Wstowo;
+  2 -     -"-         -"-     Szczecin Port Centralny;
+  3 -     -"-         -"-     Szczecin Gumieńce;           
+  4 -     -"-         -"-     Szczecin Wzgórze Hetmańskie;
+  5 -     -"-         -"-     Szczecin Turzyn. 
+
+- wszystkie pociągi ezt w rzeczywistości obecnie kończą bieg na stacji 
+Szczecin Główny a dalej jadą jako próżne składy pasażerskie /SPJ/ do stacji Szczecin Wzgórze
+Hetmańskie gdzie stacjonują. W symulacji nie ma rozróżnienia na pociągi
+próżne i pasażerskie więc wszystkie składy ezt są traktowane jako 
+przelotowe. Godziny odjazdów ezt do/z stacji Szczecin Wzgórze Hetmańskie są podane zgodnie 
+ze służbowym rozkładem jazdy. 
+
+- w górnej części graficznego obrazu stacji znajdują się punkty 
+manewrowe dla składów. W rzeczywistości jest to 
+posterunek służby drogowej. Nie uwzględniłem także nieczynnej lokomotywowni
+Szczecin Główny, której tylko jedno stanowisko jest używane obecnie przez służbę drogową. Lokomotywownia która 
+jest uwzględniona w symulacji to Szczecin Port Centralny.Jej położenie też nie jest 
+zgodne zupełnie z prawdą. Powinna być położona nad torem wjazdowym z kierunku 2, jej umiejscowienie 
+wymusza możliwość zjazdu i wjazdu lokomotyw jadących luzem z/na tor 3. przy peronie 1. 
+do szopy Szczecin Port Centralny. Często odbywa się to przy jeździe po torze niewłaściwym.
+
+- serie lokomotyw, które prowadzą poszczególne składy ulegają 
+modyfikacjom, a przedstawione w symulacji są przykładowe.
+
+- już wkrótce nowe rozkłady! - 1981/82, 1989/90, 1990/92, 1995/96,
+1996/97, 1997/98, 1998/99, 1999/00, 2000/01. 
+
+- powstanie rozkładu ułatwił w znacznym stopniu program StatInfo 1.0
+
+- powstanie stacji ułatwiły w znacznym stopniu programy Edytor Dla Kolejarza 2.35, oraz PathFinder 2.0
+
+Szczecin, 28 grudnia 2002.
+
+Wszelkie komentarze proszę kierować na adres:
+                        __________________________________________
+
+                         wojtazz@op.pl; wojtazz@kolej.szczecin.pl
+                        __________________________________________
+
+Podziękowania:
+Dziękuję Mateuszowi Żmudzie i Markowi Pawlukowiczowi za wskazówki i pomoc przy testowaniu rozkładów.
+
+AUTOR życzy miłej zabawy!!
+	Wojciech Nowotniak   
+                      

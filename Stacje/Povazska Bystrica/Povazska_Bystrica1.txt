@@ -1,0 +1,33 @@
+Stanica Považská Bystrica
+
+Robená presne podľa GVD 1996/1997
+Radenia vlakov a LD rušňov sčasti vymyslené
+
+Ide o prejazdnú stanicu na trati 120 Bratislava-Žilina
+
+V stanici zastavujú všetky vlaky kat. os, Zr,
+Vlaky kat. R zastavujú v Pov. Bystrici všetky, 
+s výnimkou R 336/337 "Báthory" a R 220/221 "Dukla"
+Vlaky kat. Ex a IC v Pov. Bystrici nestoja.
+
+Výjazdy:
+Výjazd 1 : Smer Žilina
+Výjazd 2 : Smer Bratislava, Púchov, H.Lideč
+Výjazd 3 : Vlečka Pov. Strojární
+Výjazd 4 : Vlečka Píla 
+Výjazd 5 : Vlečka Sklady Uhlia
+Výjazd 6 : Vlečka do veľkoskladu potravín.
+
+V stanici nie je lok. depo, ani odst. koľaje, vzhľadom k tomu, 
+že cez noc tu žiadny vlak nestojí, odst. koľaje tu nie sú a depo 
+je zobrazované Púchovské, čas príjazdu 20 min.
+Lok. z depa:  kliknutí na vjezd 2.
+Lok. do depa: z posunovacího bodu u výjezdu 2 klik na depo.
+
+Nástupište 5 sa nepoužíva pre prepravu, na jeho konci je sklad 
+liehovín s nakladacou rampou.
+Jediné využitie je v tom, že tam môže zaposunovať záloha s vlakom
+od Pov. Strojární.
+
+V stanici je vykonávaná pomerne silná posunová premávka, ale aj 
+tak vlastne väčšina práce spočíva v postavení cesty na opačný výjazd.

@@ -1,0 +1,98 @@
+# Kolejarz Python
+
+Nowoczesny port oraz dalszy rozwój kultowego symulatora ruchu kolejowego **Kolejarz** (v1.77), przepisany z Borland C++ Builder na **Python 3 + PySide6 (Qt6)**.
+
+Projekt rozwijany jest w podejściu **SDD (Spec-Driven Development)** — dokumentacja architektury, kontrakty rdzenia i interfejsu użytkownika znajdują się w katalogu [`docs/`](docs/).
+
+---
+
+## Geneza projektu i podziękowania (Credits)
+
+Projekt powstał jako wierny port oraz kontynuacja rozwoju oryginalnego programu **Kolejarz** stworzonego przez:
+- **Piotra Fulmańskiego** i **Pawła Jóźwickiego** — autorów oryginału w C++ ([paweljj/kolejarz](https://github.com/paweljj/kolejarz), archiwalny fork C++: [kjkit/kolejarz](https://github.com/kjkit/kolejarz)),
+- autorów oryginalnych stacji, rozkładów jazdy, grafik taboru i dźwięków (pełna lista twórców zasobów znajduje się w oknie *O programie* oraz w dokumentacji oryginału).
+
+### Rozwój wersji Python
+Autorem portu na Pythona, refaktoryzacji silnika, nowego interfejsu Qt6 oraz wszystkich kolejnych funkcji wykraczających poza wersję v1.77 jest **@kjkit**.
+
+Główne cele projektu:
+- pełna kompatybilność z oryginalnymi plikami stacji (`*.stc`), rozkładów (`*.roz`) i grafikami taboru (`*.bmp`),
+- działanie na współczesnych systemach (Windows / Linux / macOS) bez zależności od 32-bitowego VCL/Borland C++,
+- rozbudowa symulatora o nowe funkcje, lepszą ergonomię pulpitu, testy automatyczne i skalowalny interfejs.
+
+---
+
+## Jak powstał ten port? (AI-assisted Reverse Engineering & SDD)
+
+Port **Kolejarz Python** powstał jako świadomy eksperyment inżynierski łączący klasyczną inżynierię wsteczną, metodykę **SDD (Spec-Driven Development)** oraz orkiestrację wielu modeli AI — zarówno chmurowych (**Gemini**), jak i lokalnych (**LM Studio / LMS**).
+
+### 1. Równoległy Reverse Engineering oryginału C++
+Pierwszym krokiem było równoległe przeanalizowanie oryginalnego kodu źródłowego z **Borland C++ Builder 6 (Kolejarz v1.77)** przez czterech wyspecjalizowanych agentów audytowych, każdy dla odrębnego podsystemu:
+- **Silnik stacji** (`Stacja.h/.cpp`, `Struktury.h` vs `core/station.py`),
+- **Rozkład jazdy i modele danych** (`Rozklad`, `Obiekt`, `Lokom`, `Inne` vs `core/`),
+- **Renderowanie planszy i interfejs główny** (`FKolejarz`, `Podglad`, `WjazdWyjazd`, kafelki z `Kolejarz.res` vs `gui/`),
+- **Okna dialogowe i cykl życia aplikacji** (`Poczatek`, `Uwagi`, `OLokom`, `OBocznica`, `OMijanka`, `ORozklad`, `Opcje`, `OProgramie`, `kolejarz.ini`).
+
+Audyt ujawnił konkretne rozbieżności odpowiedzialne m.in. za zapętlanie dialogu mijanki, błędy renderowania peronów i torów na ciemnym tle, crash `paintEvent` oraz brak części oryginalnych okien.
+
+### 2. Spec-Driven Development (SDD)
+Na podstawie wyników audytu opracowano spójną specyfikację w katalogu [`docs/`](docs/):
+- architekturę warstwową i diagramy Mermaid (przepływ ticka symulacji oraz maszyna stanów kliknięć),
+- niezmienniki rdzenia i formaty plików (`*.stc`, `*.roz`, `*.txt`, `*.sav` v4, `kolejarz.ini`),
+- kontrakty wizualne i funkcjonalne dla GUI,
+- plan realizacji i mapę dalszego rozwoju.
+
+### 3. Podział zadań między modele (Gemini + lokalne LMS)
+Zadania implementacyjne zostały rozpisane świadomie pod mocne strony każdego modelu:
+
+| Rola / Model | Środowisko | Zakres odpowiedzialności |
+|---|---|---|
+| **Gemini Neon** | Cloud | Architektura, specyfikacja SDD, planowanie, rygorystyczny code review kodu generowanego lokalnie i trudniejsze decyzje projektowe. |
+| **Gemini Helium** | Cloud | Szybka integracja wieloplikowa (`station.py`, `main_window.py`, `station_canvas.py`), naprawy UI/Qt6, uruchamianie testów i weryfikacja. |
+| **`qwen3.5-9b-claude-4.6-opus-reasoning-distilled-v2`** *(z rozumowaniem)* | Lokalne **LM Studio (LMS)** | Sekwencyjnie uruchamiane zadania wymagające analizy algorytmów 1:1 z C++ (`Timetable`, kluczowe metody `Station`). |
+| **`gemma-4-12b-coder-fable5-composer2.5-v1`** *(bez rozumowania)* | Lokalne **LM Studio (LMS)** | Izolowane zadania koderskie (parser `.roz` i komponenty pomocnicze). |
+
+Wszystkie wywołania lokalnych modeli na GPU wykonywane były **wyłącznie sekwencyjnie** i z pełnym raportowaniem telemetrii (czas pracy, liczba tokenów, szybkość `tok/s`).
+
+### 4. Weryfikacja i kluczowe wnioski
+Każda faza kończyła się automatyczną weryfikacją:
+- testy jednostkowe i integracyjne (`unittest`),
+- wsadowe sprawdzenie wszystkich plików `.roz` (676/693 poprawnych; pozostałe 17 zawiera usterki w oryginalnych plikach źródłowych),
+- 200-tickowa symulacja na stacjach **Bydgoszcz 2005**, **Bielsko Biała Główna** i **Częstochowa 98** bez wyjątków i pętli mijanki,
+- testy headless Qt (`QT_QPA_PLATFORM=offscreen`) renderujące planszę, podgląd składu, graficzne bocznice i lokomotywownię.
+
+**Najważniejsza lekcja z procesu:** modele lokalne świetnie sprawdzają się jako tani silnik pomocniczy przy małych, ściśle zdefiniowanych funkcjach, ale w dużym porcie C++ → Python kluczową rolę odgrywa twardy kontrakt SDD oraz obowiązkowy code review wykonywany przez model architektoniczny.
+
+---
+
+## Uruchomienie i testy
+
+Wymagania: Python 3.10+ oraz `PySide6`.
+
+```powershell
+# Uruchomienie standardowe
+python main.py
+
+# Uruchomienie w trybie debugowania (szczegółowe logi + nazwy plików grafik w podglądzie składów)
+python main.py --debug
+
+# Uruchomienie testów jednostkowych i integracyjnych
+python -m unittest discover -s tests -p "test_core.py" -v
+```
+
+---
+
+## Specyfikacja (SDD)
+
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — architektura warstwowa i diagramy Mermaid (przepływ ticka, maszyna stanów kliknięć)
+- [docs/SPEC_CORE.md](docs/SPEC_CORE.md) — kontrakty danych, niezmienniki silnika symulacji oraz formaty plików (`.stc`, `.roz`, `.txt`, `.sav` v4, `kolejarz.ini`)
+- [docs/SPEC_GUI.md](docs/SPEC_GUI.md) — specyfikacja renderowania planszy, podglądu składów, bocznic, lokomotywowni, okien dialogowych i skrótów
+- [docs/ROADMAP.md](docs/ROADMAP.md) — cykl pracy SDD oraz mapa rozwoju (parytet v1.77 vs nowe funkcje)
+
+---
+
+## Licencja i zasoby
+
+- Kod portu Python/PySide6, dokumentacja SDD (`docs/`), testy oraz nowe funkcje wykraczające poza v1.77 są udostępniane na licencji **GNU GPL v3.0** — zobacz [LICENSE](LICENSE).
+- Szczegółowe informacje o prawach autorskich i rozdziale między kodem portu a oryginalnymi zasobami znajdują się w pliku [NOTICE](NOTICE).
+- Oryginalne zasoby gry (`Stacje/`, `assets/tabor/`, `assets/tiles/`, `assets/audio/`) pochodzą z freeware'owego oryginału (`paweljj/kolejarz`) i pozostają własnością ich pierwotnych autorów (nie podlegają relicencjonowaniu na GPL-3.0).

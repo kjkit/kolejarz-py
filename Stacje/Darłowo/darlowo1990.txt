@@ -1,0 +1,9 @@
+Stacja------> Darłowo
+Plan Stacji-> autentyczny na podstawie planu semaforka
+Rozkład-----> 1990 zeszyt 803 i 822 i dodatek 6A
+Wjazd-1----> Port Darłowo
+Wjazd-2---->  jednostka wojskowa Darłówek
+Wjazd-3----> Sławno
+zestawienia  składów fikcyjne
+Widoczne znaczne okrojenie połączeń  w 1990.
+Obecnie używana jest jedynie bocznica do jednostki wojskowej.

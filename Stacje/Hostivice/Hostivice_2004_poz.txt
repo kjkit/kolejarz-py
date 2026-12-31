@@ -1,0 +1,17 @@
+Stanice Hostivice - GVD 2004
+
+Stanice Hostivice se nachází na trati 120 Praha Bubny-Chomutov
+Odbočuje zde trať 122 ve směru Praha Smíchov a do Rudné u Prahy.
+Další trať 121 Hostivice-Podlešín je v úseku Hostivice-Středokluky již mnoho let vyloučena a přeprava osob je zajišťována náhradní autobusovou přepravou.
+
+Při hře je nutné mít zapnutý podkladový obrázek.
+Lokomotiva z depa do stanice: objednejte lokomotivu v depu,
+(bude se hlásit za 30 minut) potom klikněte na jakékoliv místo 
+ve stanici a lokomotiva tam vjede přes vjezd č. 3.
+Neschopný vlak nebo lokomotivu zapřáhněte pomocnou lokomotivou a odjeďte
+s ním. Stejným způsobem postupujte, objeví-li se při hře neschopný autobus.
+Chcete-li odjet s lokomotivou do depa - z jakéhokoliv místa ve stanici
+klikněte na depo a lokomotiva do něj odjede přes výjezd 3.
+
+Jindřich Čížek
+jindrich.cizek@quick.cz

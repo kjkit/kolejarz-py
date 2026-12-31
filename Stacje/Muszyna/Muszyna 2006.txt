@@ -1,0 +1,55 @@
+                  MUSZYNA  dla Kolejarza
+
+Muszyna jest stacją położoną na linii Tarnów-Krynica. Przekraczają tu także granicę
+pociągi jadące na Słowację przejściem Muszyna-Plavec. Odbywa się tu odprawa celna
+pociągów towarowych.
+
+WYJAZDY:
+1-Krynica   następna stacja: Muszyna Zdrój
+2-Nowy Sącz następna stacja: Milik
+3-Plavec (granica państwa)   następna stacja: Muszyna Poprad
+
+LOKOMOTYWOWNIA:
+Lokomotywownia jest w Nowym Sączu.
+Czas zamówienia: 80 minut
+Ponieważ w Kolejarzu na razie nie ma możliwości umieszczenia
+dwóch lokomotywowni słowackie lokomotywy E131
+w razie awarii trzeba odsyłać do Nowego Sącza 
+w którym umieściłe jednego E131.
+
+UKŁAD TOROWY:
+Realistyczny.  Przy dolnym torze niezelektryfikowanym
+znajduje się rampa.
+
+SKŁADY I LOKI:
+Na podstawie własnych obserwacji.
+
+ROZKŁAD JAZDY:
+Rok 2006.
+Na podstawie Sieciowego Rozkładu Jazdy Pociągów 
+Składy towarowe są 100% fikcyjne.
+
+
+UWAGI DO RUCHU POCIĄGÓW:
+Czasem gdy zabraknie miejsca na torach towarowych musisz wpuścić
+pociąg towarowy na tor przy peronie a gdy zwolni się miejsce
+przetoczyć go na tory towarowe. Czasem występuje tu ciasnota na torach.
+Dobrym rozwiązaniem jest wpuszczenie dwóch pociągów towarowych
+na jeden tor.
+Pociągi aglo są fikcją tak samo jak fakt że ZPR Kraków posiada SA105
+
+AUTORZY:
+
+Układ torowy:
+
+Plik STC wykonał: Grzegorz Wąsowicz     kolejoman@poczta.onet.pl
+
+Rozkład jazdy:
+
+Pociągi pasażerskie: Dominik Curyło pkpic@poczta.fm
+
+Wszelkie uwagi proszę kierować na adres: kolejoman@poczta.onet.pl lub pkpic@poczta.fm
+
+ŻYCZYMY MIŁEGO ZARZĄDZANIA MUSZYNĄ!!!
+
+2006

@@ -1,0 +1,50 @@
+STACJA JAROCIN - LATO 2008
+
+JAROCIN to węzeł kolejowy pasażersko - towarowy obecnie o średnim znaczeniu.
+Pierwsza linia kolejowa została doprowadzona do Jarocina w grudniu 1875 roku,
+a była to trasa Poznań - Ostrów Wielkopolski (następne: Krotoszyn - Jarocin - Gniezno w 1876 r.,
+do Leszna w 1888 r., do Czempinia w 1906 r.). Również ta trasa została pierwsza
+zelektryfikowana, a miało to miejsce w 1974 roku. Ostatnia elektryfikacja nastąpiła
+trasy do Krotoszyna pod koniec lat osiemdziesiątych, natomiast trasa do Leszna i Czempinia
+nadal jest niezelektryfikowana i chyba tak pozostanie. Jarociński zabytkowy dworzec wybudowano
+w latach 1870 - 1875 r.
+Rozkład pasażerski autentyczny poza linią do Czempinia,
+która została zawieszona w 1990 roku, a wprowadziłem ją do urozmaicenia.
+Rozkład towarowy według własnych obserwacji.
+
+Parowóz Ol-49-1 MD Jarocin - Pomnik (nr fabr. 2603 / rok budowy 1951 r. / producent: Fabryka
+Lokomotyw - Chrzanów / skreślony z inwentarza MD Jarocin 05.04.1991 r. / pomnik od 30.06.1992 r.)
+stoi w rzeczywistości na torze wolnym (bez dojazdu), jednak program Kolejarz tego nie umożliwia
+więc musiałem połączyć to z pozostałym torowiskiem. Również ze względu na program musiałem
+wprowadzić tor 5, Który faktycznie jest torem 1A.
+Odzwierciedlenie torowiska w 90%.
+
+
+Podczas budowy symulatora na trasie Jarocin - Taczanów remontowano kapitalnie 1 linię kolejową,
+dlatego postarałem umieścić się to w rozkładzie i grze.
+
+Obecnie Lokomotywownia Jarocin nie jest samodzielną jednostką. Kiedyś była to samodzielna jednostka
+i stacjonowały tam parowozy, a później i obecnie, ale w małej skali lokomotywy spalinowe.
+Wspomniany wyżej parowóz pochodzi właśnie z jarocińskiej parowozowni.
+Stacjonują tam loki jak w grze: SM 31, SM 42, SP42.
+Kiedyś obiekt lokomotywowni sprawiał duże wrażenie.Teraz jest w połowie rozebrany i został oddziałem
+lokomotywowni w Ostrowie Wlkp., poza tym dokonywane są tam naprawy lokomotyw spalinowych,
+a czasami można zobaczyć tam jakiś inny typ lokomotywy np. zakładowy.
+
+UWAGA! Zalecane ustawienie zegara symulatora: 4 - 4,5.
+
+Kierunki:
+1. Poznań, Czempiń, Piła, Szczecin - kierunek północno - zachodni
+2. Ostrów Wlkp., Katowice, Kraków, Łódź - kierunek południowo - wschodni
+3. Leszno - kierunek zachodni
+4. Krotoszyn, Wrocław - kierunek południowy
+5. Gniezno, Gdynia, Warszawa - kierunek północny
+6. Bocznica Zakładów "Izolacja" - kierunek północny
+7. Bocznica Składów "Pryzma" - odjazd z toru towarowego B1 - kierunek południowy
+
+Autor: Szymon Woelke
+graf_pol@poczta.onet.pl
+
+Dziękuję za współpracę Panu Bartoszowi Witan.
+
+Stacja została stworzona 2008-09-09 przy pomocy programu PathFinder 2.0.

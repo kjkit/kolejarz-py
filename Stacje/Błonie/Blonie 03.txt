@@ -1,0 +1,41 @@
+Witajcie na stacji w Błoniu w lecie 2003 roku.
+
+Z początku chciałbym Was Kolejarze serdecznie przeprosić za poprzednią 
+wersję z resztą "KICHĘ" Błonia 2003. Schemat był dokumentnie skopany.
+Teraz schemat zaciągnąłem z nastawni LCS Błonie obsługującej kawałek 
+magistrali E20 a dokładniej od Gołąbek przez Błonie, Sochaczew do 
+Łowicza Głównego. System obsługujący LCS (Lokalne Centrum Sterowania)
+Błonie obsługuje system EBILOCK 850. Schemat otrzymałem od dyżurnych
+ruchu: p. Wlazińskiej i p. Wiśniewskiego, na których ręce składam 
+serdeczne podziękowania za okazane serce. Zainteresowanych odsyłam do
+LCS Błonie albo do lektury "NOWYCH SYGNAŁÓW" Nr. 25 (2698) z 23 
+czerwca 2002 r. Poza tym zmieniła się organizacja wjazdów i wyjazdów:
+WJAZD I WYJAZD NR. 1 ---- WARSZAWA WSCHODNIA
+WJAZD I WYJAZD NR. 2 ---- SOCHACZEW I ŁOWICZ GŁÓWNY
+Na naszej linni jest ruch towarowy ale ja nie miałem dostępu do mater-
+iałów więc w symulacji go nie ma, ale tu objaśnienia do peronów towa-
+rowych:
+PERON NIEZELEKTRYFIKOWANY NR. 3 --- droga do peronu 4
+PERON NIEZELEKTRYFIKOWANY NR. 4 --- rampa GS SH Błonie
+PERON NIEZELEKTRYFIKOWANY NR. 5 --- rampa towarowa
+PERON NIEZELEKTRYFIKOWANY NR. 6 --- skład budowlany
+PERON NIEZELEKTRYFIKOWANY NR. 7 --- skład węglowy
+PERONY NIEZELEKTRYFIKOWANE NR. 8 --- tam stoją sieciówki i derezynki
+PERON NIEZELEKTRYFIKOWANY NR. 9 --- tam stoją domki pracownicze.
+Między peronami 8 i 9 znajduje się nastawnia. Z początku gry wyciągamy
+dwie derezyny z szopy i "ciemnożółtą" stawiamy na peronie 9, a "jasno-
+żółtą" stawiamy na peronie 8.
+Na lokomotywę z szopy czekamy 45 minut. Najbliższa szopa to Warszawa
+Odolany. Umieściłem REGIO PLUSY . Pociągi według dodatków służbowych 
+2a, 2b, 2c, 2d. 
+
+Dziękuję serdecznie Pawłowi Jóźwickiemu za porady i wskazówki i jego
+też zapraszam do udziału w konkursie.
+
+W przygotowaniu: Milanówek 2004 z Grudowem 
+
+Miłej pracy na stanowisku nastawniczego w LCS Błonie !!!
+
+				Pozdrowienia z Milanówka
+				   Piotr Gołębiowski
+                                 hgolebiowski@interia.pl

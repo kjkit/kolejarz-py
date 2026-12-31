@@ -1,0 +1,81 @@
+		-----------------------------------------------------------------------------------
+			Stacja Warszawa Gdańska 2007
+		-----------------------------------------------------------------------------------
+
+Kiedyś główna (i zarazem początkowa) stacja linii Warszawa - Gdynia. Obecnie jest ważna
+	z powodu pociągów towarowych, które przekraczają Wisłę - wobec zakazu wjazdu
+	do W-wy Wschodniej cały ruch towarowy odbywa się przez Gdańską. Także tędy
+	jeżdżą wszystkie "luzaki" i część składów pospiesznych, które kończą bieg
+	na Wschodnim, a zjeżdżają na Szczęśliwice.
+Ruch osobowy ogranicza się do pociągów przelotowych z W-wy Woli w stronę Gdyni i kilku
+	składów, kończących bieg na Gdańskiej.
+
+Układ torowy zgodny z rzeczywistością co do rozjazdu.
+
+
+	----------------------------------------------------------
+		Wjazdy/wyjazdy:
+	----------------------------------------------------------
+
+	1 - Warszawa Wola, Warszawa Szczęśliwice (podsył składów PKP PR);
+	2 - Warszawa Jagiellonka, a dalej linia na Gdynię (Nasielsk, Działdowo), Tłuszcz
+		(Wieliszew, Białystok), lub Warszawę Wschodnią Osobową i Towarową;
+	3 - Warszawa Główna Towarowa i cała Polska zachodnia.
+
+
+	------------------------------------------------------------------------
+		Tory postojowe:
+	------------------------------------------------------------------------
+
+	- tor niezelektryfikowany powyżej wjazdu 3 - tam nocuje skład węglarek (rozładunek nocą);
+	- tor pomiędzy wjazdami 1 i 3 to bocznica zajezdni tramwajowej Wola, tam kierujemy
+		pociąg towarowy do ZTM.
+
+
+	--------------------------------------------------------------------------
+		Uwagi co do ruchu pociągów
+	--------------------------------------------------------------------------
+
+Pociągi towarowe i luzaki powinny przejeżdzać obok peronów, torami powyżej nich, jednak
+	z obserwacji wynika, że w przypadku małego ruchu w peronach pociągi te jadą
+	torami przy peronie 2 (górny) i przy peronie 3 (dolny).
+Pociąg 6624 z Wieliszewa, który stoi na gdańskiej prawie 5 godzin, można odstawić na przedłużenie
+	toru dolnego przy peronie 2 - z reguły mało używanego w ruchu pociągów.
+
+	--------------------------------------------------------
+		Lokomotywownia:
+	--------------------------------------------------------
+
+	- Warszawa Odolany;
+	- czas zamówienia  25 min.
+	- czas naprawy     60 min.
+
+
+	--------------------------------------------------------
+		Składy i obiegi:
+	--------------------------------------------------------
+
+	- składy pociągów rzeczywiste w 90%;
+	- obiegi pociągów rzeczywiste w 95%;
+
+
+	------------------------------------------
+		AUTORZY
+	------------------------------------------
+   ________________________________________________
+1. 	pomysł,
+	opracowanie schematu na podstawie pliku Igora,
+	"wklepanie" wszystkiego do komputera:
+		Adam Kamiński
+		adi.kaminski@gmail.com
+		gg: 6676645
+
+   _______________________________________________
+2. 	rozkład pociągów,
+	rozrysowanie schematu:
+		Igor Bubicz
+		igorb@op.pl
+		gg: 7657537
+
+Wołomin & Legionowo 2007
+2007-09-20

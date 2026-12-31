@@ -1,0 +1,87 @@
+Sławno to dość duża stacja między Słupskiem a Koszalinem, czyli kolejny przystanek na linii
+"bałtyckiej" Szczecin-Gdańsk (tab. 380 SRJP). Jest to rodzinne miasto Macieja Koplina, który
+nadesłał mi plik stacji i rozkład pociagów towarowych. 
+
+		__________________________________
+
+			   ROZKŁAD 2003
+		__________________________________
+
+*Rozkład jest oparty na okresie letnim. 
+*Obiegi i składy pociągów dalekobieżnych według dodatku 2b do SRJP 02/03 ze zmianami wg poprawek
+do Sieciowego RJP:
+	*pos 18501/81500: dodane kuszetki i sypialne (ilość taka jak w rozkładzie 01/02)
+	*pos 58501/85500: odjęta kuszetka
+	*pos 81110/18111: dodany wagon barowy
+	*NEx 38703/83702: całkowicie nowy skład
+*Mogą występować błędy w obiegach i składach EZT.
+*Pociąg z paliwem (8885/8884) należy odstawić na jeden z ponumerowanych torów towarowych u dołu
+stacji. W rzeczywistości przyjeżdża jeden skład o 10:55, SM-ka podłącza się do drugiego (stojącego
+na stacji od dnia poprzedniego) i z nim wraca do Słupska. Skład, który przyjechał, odjeżdża dnia
+następnego. Niestety w Kolejarzu nie to jest możliwe.
+*Drezyna, która wyjeżdża na szlak nie kursuje codziennie - wyjeżdza wtedy, jak coś jest do zrobienia
+np. śrubę trzeba dokręcić w szynach, przeglądanie urządzeń itp.
+
+------
+Na szczęście rozkład wraca do pierwotnego stanu - w wakacje wszystko powinno być już zgodne
+z tym, co jest w SRJP. Nawet nie wiecie jaka to radość wreszcie ujrzeć pociąg jadący wreszcie
+normalną prędkością rozkładową - 100 km/h :)))
+------
+
+		__________________________________
+
+			      STACJA
+		__________________________________
+
+
+* Układ torów jest wykonany w 90 %, stacja stworzona przez Macieja Koplina (plus moje małe poprawki)
+* Wjazdy/wyjazdy na stacji:
+- nr 1 : wyjazd na Słupsk, Gdańsk
+- nr 2 : wyjazd na Koszalin, Szczecin, Poznań
+- nr 3 : wyjazd na Darłowo - niedawno gruntownie zmodernizowany, lecz nie jest używany w ruchu
+pasażerskim (jest znaczenia państwowego, więc dlatego został odnowiony)
+- nr 4 : już nie istnieje - górny tor III peronu biegł kiedyś do Korzybia, obecnie jest on rozebrany
+* inne obiekty:
+- niezelektryfikowane tory u góry stacji - dawna parowozownia. Nie ma do niej wjazdu, gdyż
+nie jest używana (jedynie ostatnio w związku z wymianą torów na szlaku Lębork-Świdwin stało
+tam dużo wagonów i maszyn)
+- górny tor peronu 1 jest zamkięty, dlatego etż nie da się na niego wjechać
+- ponumerowane tory u dołu stacji - stacja paliw CPN (tam przyjeżdża pociąg ze Słupska)
+
+* Najbliższa lokomotywownia jest w Gdynii, ale ze względu na odległość, loka można ściągnąć ze Słupska
+(gdzie zawsze stacjonuje jakaś lokomotywa). Czas dojazdu loka ze Słupska od zamówienia wynosi 45 minut.
+
+		__________________________________
+
+			       INNE
+		__________________________________
+
+*powstanie rozkładu ułatwił program StationInfo 1.0
+*powstanie stacji program Edytor dla Kolejarza (EdK) Wersja 2.35 kompilacja 5003 oraz PathFinder 2.0
+*Wszelkie uwagi nt. przebiegów i składów proszę przesyłać na mój e-mail: 
+
+		_____________________________________
+ 		                     
+			  mk_koszalin@pf.pl
+		_____________________________________
+
+*Uwagi nt. stacji proszę przesyłać na e-mail: 
+
+		_____________________________________
+ 		                     
+		       m.koplin.pkp@interia.pl
+		_____________________________________
+
+*No i zapraszam do odwiedzin mojej strony internetowej, gdzie można znaleźć najnowsze rozkłady:
+
+		_____________________________________
+ 		                     
+			www.mk.koszalin.prv.pl
+		_____________________________________
+
+		
+
+Miłej pracy!
+Marek Skrzypkowski
+Maciej Koplin
+

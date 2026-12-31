@@ -1,0 +1,39 @@
+Vážení přátelé programu Kolejarz - Železničář,
+
+vytvořil jsem pro sebe stanici Česká Třebová a mám tu drzost ji nabídnout i Vám. 
+Jak je všeobecně známo, je tato stanice nesmírně rozsáhlá a složitá. 
+Proto jsem ji velmi, velmi zjednodušil, aby byla vůbec použitelná v tomto programu.
+Omlouvám se všem, které jsem tímto urazil a rád si zajezdím v lepší verzi, než jsem sám  
+stvořil.
+
+Pro ostatní mám tyto poznámky:
+
+směr 1 - směr Třebovice - trať 270 a 262 - vjezd do osobního nádraží
+směr 2 - směr Praha - osobní vlaky
+směr 3 - směr Brno - trať 260 - vjezd do osobního nádraží
+směr 7 - směr Praha - nákladní vlaky do odjezdov‚ skupiny
+směr 4 - směr Třebovice - trať 270 a 262 - nákladní vlaky do vjezdové skupiny
+       - odjezdový směr - v podstatě se zde jedná o objízdnou kolej číslo 200 z odjezdové skupiny
+         pro oba jižní směry - zde opravdu hodně zjednodušeno
+směr 5 - vjezd pro nákladní vlaky ze směru Brno - trať 260
+směr 6 - vjezd pro nákladní vlaky od Prahy - vlastně objízdná kolej číslo 100
+směr 8 - zjednodušení - seřaďovací nádraží
+směr 9 - vlečka + elektroúsek + SDC 
+
+Mnoho zjednodušení je v počtu kolejí, odstavných kolejí atd. Opravdu jsem to lépe nevymyslel.
+
+Osobní vlaky jsou téměř kompletní podle jízdního řádu 2001/2002. Jejich složení, oběhy atd jsou
+zcela smyšleny, neb jsem z druhého konce republiky a nemám možnost zjistit skutečnost.
+Pokud někdo má nějaké lepší informace, rád to upravím. Též některé vlaky, u kterých se mění 
+v Třebové složení, jsou zjednodušeny, neb stále spolehlivě neumím popsat rozpojování a spojování.
+Nákladní vlaky jsou zatím jen naznačeny, některé vlaky ze směru Praha jsou podle 
+skutečnosti, ostatní směry jsou vymyšleny, sháním další podklady.
+
+Přiložené soubory obsahují vlastní popis stanice, rozpis vlaků a obrázky, které nejsou v TABORu 
+na stránkách Gustava C. k dnešnímu dni. Obrázky je nutné nakopírovat do Vaší složky TABOR!
+Gustavovi patří též můj dík za pomoc při vychytávání mých nesmyslů při tvorbě stanice a další cenné rady.
+V případě Vašich připomínek, námětů a doplnění tyto rád uvítám, stejně jako veškeré informace o
+této stanici, abych je mohl zapracovat do další verze.
+
+Miloslav Zítka
+mzitka@centrum.cz

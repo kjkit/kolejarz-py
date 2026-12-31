@@ -1,0 +1,24 @@
+=============================================================
+------------------OGÓLNE----------------------------------------------------------------------------
+Stacja: OLSZTYN GŁÓWNY (Osobowy)
+Rozkład: na podstawie Rejonowego RJP (wakacje 2002)
+Schemat stacji: autentyczny
+Składy: na podstawie własnych obserwacji. Uwaga! Obiegi składów fikcyjne.
+Ograniczenia: brak części towarowej i pociągów towarowych
+-----------------WYJAZDY--------------------------------------------------------------------------
+WYJAZD nr 1: kierunek Iława Gł., Toruń Gł. (linia 353 Poznań Wsch.-Skandawa)
+WYJAZD nr 2: kierunek Czerwonka, Korsze (linia 353 Poznań Wsch.-Skandawa)
+WYJAZD nr 3: kierunek Olsztynek, Działdowo (linia 216 Działdowo-Olsztyn Gł.)
+WYJAZD nr 4: kierunek Gutkowo, Elbląg (linia 220 Olsztyn Gł.-Bogaczewo)
+WYJAZD nr 5: kierunek Szczytno, Pisz (linia 219 Olsztyn Gł. - Ełk)
+----------LOKOMOTYWOWNIA----------------------------------------------------------------
+Czas oczekiwania na wyjazd lokomotywy: 10 minut.
+Czas naprawy lokomotywy: 3 godziny
+----------W PRZYGOTOWANIU...--------------------------------------------------------------
+Z powodu braków najnowszych dodatków do SRJP przygotowywanie nowych
+rozkładów wstrzymane do odwołania ;P
+---------------------AUTOR--------------------------------------------------------------------------
+6aRt, TCZEW
+bartchi@poczta.onet.pl, bartchi@interia.pl
+=============================================================
+wszelkie uwagi przesyłać na w/w adres

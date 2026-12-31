@@ -1,0 +1,32 @@
+Chomutov 2003.
+
+Předkládám upravenou verzi stanice Chomutov v grafikonu 2003. Vlastní stanici jsem neupravoval.
+
+
+Uzlová stanice Chomutov je tvořená ze dvou celků - osobního nádraží s depem a odstavnými kolejemi pro osobní vlaky a nákladním nádražím.
+Do osobního nádraží jsou zaústěny dvoukolejné tratě:
+140 - vjezd a výjezd číslo 1 - směru Cheb, Karlovy Vary 
+130 - vjezd a výjezd číslo 2 - směr Most, Ústí nad Labem. Tímto směrem je i trať 131 do Jirkova, která odbočuje z trati 130 po cca 3 km.
+Tyto tratě jsou rovněž elektrifikovány stejnosměrnou soustavou. Na trati 140 končí elektrifikace v Kadani a dále do Karlových Varů je trakce motorová.
+Dále jsou do Chomutovského nádraží zaústěny tratě :
+120 - vjezd číslo 3 - ze směru Praha - Kladno - Žatec (Buštěhradská dráha)
+137 - vjezd číslo 4 - směr Vejprty - Cranzahl (DB)
+Vjezd číslo 5 - chomutovské průmyslové vlečky - Válcovny trub, teplárna 
+Vjezd číslo 6 - pouze pro nákladní dopravu z trati 130 a 131 - tato kolej je do kmenové tratě zaústěna v dopravně Chomutov-město.
+
+Schéma stanice je v oblasti manipulačních kolejí, depa a nákladního nádraží z programových důvodů zjednodušeno. V oblasti osobního nádraží rovněž nejsou uvedeny manipulační koleje sloužící Správě dopravní cesty, trolejářům a zabezpečovákům Tyto koleje jsou ve skutečnosti zaústěny směrem od Ústí mezi zhlaví a první kolej  s nástupištěm.
+
+Grafikon je použitý platný v roce 2003. 
+U osobních vlaků chybí několik místních.
+U nákladních vlaků je uvedena i většina vlaků jezdících podle potřeby, tedy zřejmě běžně nejezdících. 
+Není zde uvedena celá řada lokomotivních vlaků, vedených na trati 140, brání tomu programové důvody - nelze odjet se samotnou lokomotivou.
+Ze stejných důvodů nejsou u nákladních vlaků postrky směrem na Kadaň hojné.
+Pro neznalé místních poměrů uvádím, že nákladní doprava z tratě 120 na trať 140 je vedena spojkou Březno u Chomutova - odbočka Dubina bez nutnosti otáčení lokomotiv. 
+Rovněž se detailistům omlouvám za nepřesnosti ve složení vlaků, obězích lokomotiv apod. Pokud budu mít jiné informace, rád předělám, vařím z toho, co jsem sehnal.
+Přivítám rovněž další konstruktivní připomínky a náměty.
+
+Přeji pěknou zábavu.
+
+Míla Zítka
+mzitka@centrum.cz
+                                    

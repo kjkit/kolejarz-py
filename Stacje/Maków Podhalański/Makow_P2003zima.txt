@@ -1,0 +1,39 @@
+                         MAKÓW PODHALAŃSKI
+
+Maków Podhalański jest stacją położoną na linii Kraków-Zakopane.
+
+WYJAZDY:
+1-kierunek Kraków Płaszów
+2-kierunek Zakopane
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znajduje sie w Krakowie Płaszowie.
+Ale na wymagania programu umiesciLem ja w Suchej Beskidzkiej
+Czas zamówienia: 10 minut
+W Suchej Beskidzkiej stacjonuje wyremontowana lokomotywa 
+elektryczna ET21-98.
+
+UKŁAD TOROWY:
+Układ torów przedstawiony z dokładnością co do rozjazdu.
+Widok na układ torów od strony budynku stacji.
+
+SKŁADY I LOKI:
+Na podstawie własnych obserwacji.
+Obiegi składów EZT na podstawie dodatku 2D.
+
+ROZKŁAD JAZDY:
+Stacja napisana na postawie elektronicznego rozkładu jazdy
+HAFAS z roku 2003 oraz dodatków 2D i 4B do WRJP.
+Obejmuje dni tygodnia od poniedziałku do piatku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Z uwagi ze pociag zdawczy w drodze powrotnej z Suchej Beskidzkiej
+przejezdza przez stację Makow Podhalański bez zatrzymania 
+zrezygnowałem z odstawienia grupy wagonów na bocznice.
+
+AUTOR:
+Krzysztof Wądolny            nmwadoln@imim-pan.krakow.pl
+
+PODZIEKOWANIA:
+Bardzo dziekuję Panu mgr inż. Janowi Mamajko za udostępnienie rozkładu
+jazdy pociągów towarowych.

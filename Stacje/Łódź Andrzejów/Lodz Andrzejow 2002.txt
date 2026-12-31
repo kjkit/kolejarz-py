@@ -1,0 +1,32 @@
+Stacja------> Łódź Andrzejów
+Plan Stacji-> obserwacje własne
+Rozkład-----> rozkłady pasażerskie srj  zeszyty 160,164 z roku 2002
+,a towarowe wg zeszytu 171 z roku 2002
+Wyjazd1-----> Koluszki,Warszawa najbliższa stacja Bedoń
+Wyjazd2-----> Łódż Fabryczna Łódź Kaliska, Zgierz najbliższa stacja Łódź Widzew
+stacja jest ujęta w tabeli 601 SRJP 
+Ruch
+-mało przewozów towarowych-jakieś drobne kamyki dla firm produkujących bruk
+-ruch pasażerski znaczny 
+-jedna nastawnia ,budynek dworca w opłakanym stanie,od momentu zamknięcia kas biletowych 
+zabity deskami w 2003r
+-zestawienia pociągów pośpiesznych są oparte na dodatku 2B z 2003 roku i własnych obserwacjach ,ale mogą zostać poprawione , jeśli ktoś podeśle mi skany
+dodatków 2A 2B
+ PKT 1 jezeli przyjedzie zepsuty EZT kierunku 2 (opóźnienie >=120 minut )
+to należy ok 12 minut przed  jego przyjazdem zamawiamy lokomotywę , następnie kiedy 
+zepsuty EZT pojawi się na wjeździe to puszczamy loka prosto z szopy na punkt manewrowy
+między peronem 2 a wyjazdem 1 potem puszczamy EZT na peron 2 cofamy loka i sprzęgamy go z popsutym EZT
+i wyprawiamy natychmiast NIEZASTOSOWANIE SIĘ DO POWYŻSZEJ WSKAZÓWKI SPOWODUJE KONIECZNOŚĆ ROZPOCZĘCIA
+GRY OD NOWA !!!
+PKT 2
+Jezeli przyjedzie popsuty EZT z  kierunku 1 to również czynimy podobnie 
+PKT 3
+opóźnienia na trasie w rzeczywistości zdarzają się bardzo rzadko i wynoszą maxymalnie 80 minut
+
+to druga stacja mojej produkcji   
+
+
+Autor Adam Sosnowski
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com
+
+Wykorzystano  programy EDK i pathfinder

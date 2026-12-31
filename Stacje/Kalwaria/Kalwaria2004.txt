@@ -1,0 +1,41 @@
+          Kalwaria Zebrzydowska Lanckorona dla Kolejarza 1,63
+
+Kalwaria Zebrzydowska Lanckorona jest stacją położoną na linii 
+Kraków Płaszów - Zakopane.
+
+WYJAZDY:
+1-kierunek Kraków Płaszów
+2-kierunek Zakopane
+3-kierunek Bielsko Biała
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znajduje się w Krakowie Płaszowie.
+Czas oczekiwania na elektrowóz - 60 minut
+
+UKŁAD TOROWY:
+Układ torów przedstawiony z dokładnością co do rozjazdu.
+Widok na układ torów od strony budynku stacji.
+Przy dolnym torze niezelektryfikowanym znajduje się rampa.
+
+SKŁADY I LOKOMOTYWY:
+Na podstawie własnych obserwacji.
+Obiegi składów EZT na podstawie dodatku 2D.
+
+ROZKŁAD JAZDY:
+Stacja napisana na podstawie Elektronicznego Rozkładu Jazdy Pociągów 
+HAFAS zima 2004 oraz dodatków 2D i 4B do WRJP 2004.
+Obejmuje dni tygodnia od poniedziałku do piątku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Aby elektrowóz wjechał na stacje należy wybrać trasę do
+pierwszego punktu manewrowego od wjazdu pierwszego.
+EZT pozostajacy na noc na stacji należy po przyjeździe ustawić 
+na torze towarowym obok toru przy peronie 2.
+
+AUTOR:
+Krzysztof Wądolny   nmwadoln@imim-pan.krakow.pl
+Przy pisaniu układu torowego stacji korzystałem z programu Pathfinder 1,1
+
+PODZIĘKOWANIA:
+Bardzo dziekuję Panu mgr inż. Janowi Mamajko za dostarczenie dodatku 4B do 
+rozkładu pociągów towarowych.

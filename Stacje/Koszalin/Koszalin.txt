@@ -1,0 +1,62 @@
+		___________________________________
+
+			     KOSZALIN
+		___________________________________
+
+Koszalin jest średnią stacją węzłową, umiejscowioną prawie pośrodku między Szczecinem
+(odległość 175 km) a Gdynią (178 km). Stacja posiada trzy wyjazdy:
+	-na Szczecin (trasa również na Poznań)
+	-na Kołobrzeg
+	-na Słupsk, Gdańsk
+Ruch na niej poza sezonem letnim jest niezbyt duży, ale w lipcu-sierpniu liczba pociągów
+znacznie wzrasta. Czasami zdarza się tak (gdy jakiś jest opóźniony), że na dwa tory przy
+peronie są trzy pociągi.
+		__________________________________
+
+			   ROZKŁAD 2002
+		__________________________________
+
+*Rozkład jest oparty na okresie letnim, kiedy to przez Koszalin przewija się sensowna ilość
+pociągów (kilkanaście więcej, niż w okresie zimowym). 
+*Wszystkie pociągi mają maksymalne składy, jakie są dla nich przewidziane na okres letni.
+*Obiegi i składy pociągów według własnych obserwacji (bardzo bliskie rzeczywistości).
+*Pociągi towarowe nie są zgodne z rzeczywistością.	
+
+		__________________________________
+
+			   ROZKŁAD 2003
+		__________________________________
+
+*Rozkład jest oparty na okresie letnim. 
+*Składy oparte są na dokładnym dniu, a mianowicie na piątku (kiedy to kilka pociągów ma parę wagonów więcej).
+*Obiegi i składy pociągów dalekobieżnych według dodatku 2b do SRJP 02/03.
+*Mogą występować błędy w obiegach i składach EZT.
+	
+		__________________________________
+
+			      STACJA
+		__________________________________
+
+*Stacja jest uproszczona, ale bliska rzeczywistości.
+*Wszystie rozkłady mają ten sam plik stacji.
+*Najbliższa lokomotywownia jest w Białogardzie (19 min. jazdy), z której dostępne jest na
+potrzeby Koszalina zaledwie kilka lokomotyw.
+
+		__________________________________
+
+			       INNE
+		__________________________________
+
+*powstanie rozkładu ułatwił program StationInfo 1.0
+*powstanie stacji program Edytor dla Kolejarza (EdK) Wersja 2.35 kompilacja 5003 oraz PathFinder 2.0
+*Wszelkie uwagi nt. stacji, przebiegów, składów itp. proszę przesyłać na mój e-mail: 
+
+		_____________________________________
+ 		                     
+			  mk_koszalin@pf.pl
+                _____________________________________
+
+		
+
+Miłej zabawy!
+Marek Skrzypkowski

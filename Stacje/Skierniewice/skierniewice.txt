@@ -1,0 +1,67 @@
+******************** INFORMACJE O STACJI ********************
+
+--- OGÓLNE ---
+Stacja: Skierniewice
+Rozkład: opracowany na podstawie SRJP (14.12.2003-11.12.2004)
+Obiegi EZT: na podstawie dodatków do SRJP
+Schemat stacji: plan torowy
+
+--- WYJAZDY ---
+WYJAZD nr 1: Żyrardów, Warszawa
+WYJAZD nr 2: Koluszki, Łódź
+WYJAZD nr 3: Pilawa, Łuków
+WYJAZD nr 4: Łowicz, Kutno
+WYJAZD nr 5: Skierniewice Rawka (z wyjazdu korzystają dwa poranne pociągi osobowe do Warszawy
+oraz kilka pociągów towarowych; przed przystankiem Skierniewice Rawka tory włączają się do torów
+w kierunku Warszawy).
+
+WYJAZD nr 6: oznaczenie techniczne wyjazdu do Łowicza. Pozwoliło na wprowadzenie do rozkładu
+pociągów korzystających z łącznicy pomiędzy wjazdami 2 i 4. Jest to kilka pociągów towarowych oraz
+dwie pary okresowych pociągów pasażerskich. Nie znaczy to, że są osobne tory do/z Łowicza, ale był
+to jedyny sposób na wprowadzenie prawidłowych parametrów dla tego typu połączeń. W przypadku
+nadjechania uszkodzonej lokomotywy z któregoś z ww. kierunków należy ustalić przebieg jak dla
+normalnego pociągu.
+
+
+--- PERONY I TORY POSTOJOWE ---
+PERON 1: pociągi do Warszawy,
+PERON 2 (północny): wszystkie pociągi przelotowe wyjeżdżające w kierunku Łodzi bądź Łowicza,
+Na ten peron nie mogą wjechać pociągi z kierunku Łódź/Łowicz.
+PERON 2 (południowy): pociągi kończące lub rozpoczynające bieg z/w kierunku Łodzi bądź Łowicza,
+a także dwa poranne jadące do Warszawy (3.47 i 6.17). Coby pociągi nie musiały czekać na zwolnienie
+peronu, pociąg osobowy z Łodzi Fabrycznej planowo przyjeżdżający o 9:17 przesunąłęm na 9:12
+(wtedy osobowy z Kutna o 9:21 wjeżdża bez opóźnienia).
+
+TORY POSTOJOWE DLA POC. OSOBOWYCH: na torach północnych stoją jednostki do/z kierunku
+Warszawy, na pozostałych (za peronem 2) jednostki z/do kierunku Łódź i Łowicz.
+
+--- LOKOMOTYWOWNIA ---
+Czas oczekiwania na przyjazd lokomotywy (CM Łódź): 1 godzina (60 minut)
+Czas naprawy lokomotywy: 3 godziny (180 minut)
+Lokomotywy wykorzystywane do zmiany znajdują się na stacji.
+
+--- ROZKŁAD ---
+Rozkład jazdy pociągów pasażerskich jest dokładnym odzwierciedleniem ruchu na stacji.
+Rozkład jazdy pociągów towarowych jest stworzony na podstawie służbowego rozkładu jazdy pociągów
+towarowych obowiązującego w 1999 roku. Jednak został przeze mnie trochę urozmaicony poprzez
+zastosowanie odłączania i przyłączania grup wagonów. Zmiany lokomotyw także są fikycjne.
+
+--- W PRZYGOTOWANIU ---
+Stacje: Gorzów Wielkopolski, Mszczonów, Puszcza Mariańska, Siedlce, Siemiatycze.
+Niebawem powstaną też Skierniewice z lat wcześniejszych.
+
+--- AUTOR ---
+Michał Rudnicki, Skierniewice
+m.rudnicki@gazeta.pl
+www.transport.rar.pl
+
+Proszę o wszelkie uwagi na podany wyżej adres e-mail.
+
+--- PODZIĘKOWANIA ---
+Stacja nie powstałaby gdyby nie pomoc innych osób. Dziękuję:
+- Arielowi Ciechańskiemu (za udostępnienie planu torowego stacji)
+- Łukaszowi Myczka (za stworzenie komputerowej wersji planu)
+- Michałowi Lipińskiemu (za pomoc przy tworzeniu rozkładu jazdy)
+
+*************************************************************
+

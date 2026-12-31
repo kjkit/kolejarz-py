@@ -1,0 +1,20 @@
+Stanice Plzeň leží na trati 170 Praha - Cheb. Dále zde začínají tratě:
+160 - Plzeň - Žatec - neelektrifikovaná
+180 - Plzeň - Fürth im Wald - neelektrifikovaná
+183 - Plzeň - Klatovy - Železná Ruda
+190 - Plzeň - České Budějovice
+
+Výjezd 1 směr: Horní Bříza, Kaznějov, Plasy, Mladotice, Blatno u Jesenice, Žatec
+Výjezd 2 směr: Rokycany, Zbiroh, Zdice, Beroun, Praha
+Výjezd 3 směr: Plzeň-Koterov, Nezvěstice, Nepomuk, Horažďovice předměstí, Strakonice,
+               Protivín, Číčenice, České Budějovice
+Výjezd 4 směr: Plzeň-Jižní předměstí, Stříbro, Svojšín, Mariánské Lázně, Cheb - DB
+Výjezd 5 směr: Plzeň-Jižní předměstí, Nýřany, Holýšov, Domažlice, Česká Kubice - DB
+Výjezd 6 směr: Plzeň-Valcha, Přeštice, Klatovy, Janovice n/Úhlavou, Železná Ruda - DB
+
+Grafikon osobní a nákladní dopravy - rok 2003.
+Vzhled stanice je značně zjednodušen a upraven.
+Oběhy lokomotiv a souprav jsou smyšlené.
+
+Jindřich Čížek
+jindrcizek@quick.cz

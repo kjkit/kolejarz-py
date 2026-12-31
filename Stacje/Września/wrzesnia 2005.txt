@@ -1,0 +1,85 @@
+.....::::: Września 2005 ::::......
+
+Września w Kolejarzu została obrócona o 90 stopni w prawo. 
+Poznań znajduje się na północy mapy (wjazdy 2,3) Warszawa na 
+południu (1) Jarocin po lewej stronie (4) Gniezno po prawej (5).
+Trasy w kierunku Poznania łączą się podnownie w Podstolicach. 
+pociągi zatrzymujące się na stacji wg aktualnego rozkładu. 
+Godziny przejazdów składów spółki Intercity wg obserwacji. 
+Zestawienie wagonów wg dodatku 2B oraz obserwacji. 
+
+
+
+.....::::: OPIS STACJI ::::......
+
+Wjazd/ wyjazd nr 1
+Kierunek Warszawa
+
+Wjazd/wyjazd nr 2
+Kierunek Poznań (dla nie zatrzymujących się na stacji)
+
+Wjazd/ wyjad nr 3
+Kierunek Poznań (dla zatrzymujących się na stacji)
+
+Wjazd/ wyjazd nr 4
+Kierunek Jarocin
+
+Wjazd/ wyjazd nr 5
+Kierunek Gniezno
+
+Wjazd/ wyjazd nr 6
+Bocznica do Centrali Paliw i Rozpuszczalników
+
+Wjazd/ wyjazd nr 7
+
+Bocznica do zakładów przemysłowych. Nie użytkowana.
+
+.....::::: UWAGI ::::......
+
+* Przy peronie 1 na ogół zatrzymują się pociągi Jarocin - Gniezno
+Przy peronie 2 prawie wszystkie pociągi pasażerskie z/do Poznania
+
+* Na torach powyżej peronów zatrzymujemy pociągi towarowe zatrzymujące się na stacji.
+
+* EZT, który przyjeżdza rano i wraca o 14:25 do Poznania stawiamy na 
+torach między peronami.
+
+* W rzeczywistości tory E20 znajdują się na wiadukcie nad linią do Gniezna 
+tutaj trzeba zatrzymać jeden skład. 
+
+* Pociągi zatrzymujemy na peronie zgodnym
+z prawostronnym kierunkiem jazdy dzięki czemu unikamy kolizji. 
+
+* Czas oczekiwania na lokomotywę to 60 minut. Czas naprawy 180 minut. 
+Układ torowy zmusił mnie do zrobienia "bocznicy" chociaż w 
+rzeczywistości ewntualny przyjazd loka nastąpi z Poznania.
+
+* Przyjeżdzający szynobus o 11:25 na ogół czeka za Gałczyńskim. 
+Tak samo o 18 szynobus oczekuje za osobowym do Poznania.
+
+*Drezynę MW15A ustawiamy na torach w pobliżu wieży.
+
+*Pociąg towarowy z Niwnicy zatrzymujemy na 2 torze od góry. 
+Lokomotywę można odesłać do lokomotywni.
+
+* Wagony Gagst stoją tak od kilku lat.
+
+* Pociąg do Strzałkowa ustawiamy na torze pod peronem 1
+
+* Skład EN Jan Kiepura stworzony z wagonów dostępnych w grze. 
+
+* Pociągi mające zbliżone odjazdy w kierunku 1 (z peronu i z wyjazdu 2) 
+Przepuszczamy oczywiście pociągi kwalifikowane, towarowe wstrzymujemy.
+
+_______________________________________________________________________________
+
+Września 2005
+
+autor: Hubert Wietrzyński
+hubwie@op.pl
+
+współpraca: Maciej Koplin
+maciejkoplin@interia.pl
+www.mk-piku.prv.pl
+
+SMK S2

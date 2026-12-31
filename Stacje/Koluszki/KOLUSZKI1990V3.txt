@@ -1,0 +1,46 @@
+Stacja------> Koluszki
+Plan Stacji-> autentyczny na podstawie planu urządzeń srk i planu świetlnego i obserwacji własnych
+Rozkład-----> 1990/1992 według służbowych zeszytów 101,104,108,121,124,dodatki 2abcd, 4b, REJONOWY Łódź
+Wjazd-1---->Skierniewice,Kutno,Łowicz,warszawa,Terespol,Małaszewicze
+Wjazd-8 u góry---->Wagonownia i baza remontażowo montażowa,Bocznica Odlewni żeliwa(nieczynna),Jednostka wojskowa Regny(nieczynna) kilka razy do roku jeżdża tam wagony do naprawy na polecenie dyspozytora nie są ujęte w służbowym rozkładzie jazdy
+Wjazd-2---->CPN,baza magazynowo-przeładunkowa NAFTOBAZY obecnie PKN ORLEN
+Wjazd-3---->Słotwiny,Tomaszówmazowiecki,Drzewica,Radom,Skarżysko-kamienna,Idzikowice(połaczenie z CMK)
+Wjazd-4---->praktycznie tylko przyjazdy EN57 z Łodzi Fabr i niektóre towarowe
+Wjazd-5---->Piotrków trybunalski,Radomsko,Częstochowa,Gliwice,Katowice,Kraków,Zabrzeg Czarnolesie,Praga,Budapeszt
+Wjazd-6---->Gałkówek, Łódź Kaliska-lokomotywownia,Łódź Olechów-stacja rozrządowa,lokomotywownia,postój
+            pustych EZT ,Zgierz,Kutno,Płock,Bydgoszcz,Gdańsk,Poznań,Rzepin,Sieradz,ostrów wielkopolski
+            Franfurkt n/Odrą,Wrocław,
+ZMIANY ----> Korekty w związku z pozyskaniem zeszytu 104
+rozwiązanie problemu  kofliktu godzin odjazdów
+ZMIANY W ROZKŁADZIE JAZDY STACJI KOLUSZKI 1990  WYNIKAJĄCE Z BŁĘDÓW ORAZ KOLIZJI TRAS POCIAGÓW:
+Pociągi turystyczne usunięte : 
+31628, 13621, 16601
+Poprawa błędów :  
+3016 jest 18:43 o powinno być 16.53 o
+22507 jest 22.22 p 22.42 o powinno być 20.58 p 21.00 o
+14191 jest 22.22 powinno być 23.22 
+Zmiana godzin przyjazdu/odjazdu :
+12780 przyjazd 6.37 zamiast 6.33
+1079 odjazd 21.05 zamiast 21.00
+1099 odjazd 3.04 zamiast 2.51
+40282 odjazd 8.03 zamiast 7.45
+1485 odjazd 20.30 zamiast 20.25
+41038 przyjazd bez zmian odjazd 23.28 zamiast 23.23
+Inne zmiany
+korekta godzin odjazdów pociągów służbowych 93011 na 3012 i 
+93340 z 3013 według zeszytu 104
+
+nie mniej jednak natężenie ruchu jest dużo większe niż w XXI wieku
+niektore pociągi towarowe mają identyczne godziny odjazdu tzn. są
+położone na jednej trasie przy rozstrzyganiu dylematu który pociąg wpisać kierowałem się
+długością trasy wykorzystując zeszyty 122,134,126,222,223,225,321,421,521,523,524
+pociągi towarowe zaczynające bieg w koluszkach mogły być uruchamiane ze słotwin
+,wtedy nie było trzeciej cyfry 0 (nie dotyczy to pociągu z/do stawian )
+według wszystkich zeszytów mogły kończyć bieg tylko w Słotwinach natomiast
+w zeszycie 124 mogły także w koluszkach
+relacje do węglińca, baby-brzeg dolny,-katowice-głowno wynikają z załacznika
+do dodatku 4b: wykaz tras przewozu materiałów szczególnie niebezpiecznych
+do działania symulacji wymagane są tekstury :
+http://kolejarz.wz.cz/Kolejarz/sklad-stanic/tabor-08_2006.zip
+KONTAKT:
+nastawniadysponujaca-wytnijto@gmail-wytnijto.com

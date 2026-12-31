@@ -1,0 +1,230 @@
+Tu stacja Lublin, tu stacja Lublin...
+
+
+STACJA - nieco uproszczona (chodzi o środek ekranu, czyli wokół lokomotywowni), ale zrobiona
+na podstawie autentycznych planów kolejowych.
+
+
+WJAZDY/WYJAZDY
+1 Lublin Zach. (w budowie - zresztą wstrzymanej) - Radom / Dęblin - Warszawa / Łuków
+2 Lublin Zemborzyce - Kraśnik - Stalowa Wola Rozwadów - Rzeszów / Przemyśl
+3 Lublin Płn. - Lubartów (niegdyś do Łukowa) / Rejowiec - Chełm / Zamość / Bełżec
+4 Lublin Tatary - Rejowiec - Chełm - Dorohusk
+
+
+LOKOMOTYWOWNIA
+Z uwagi na wymogi "Kolejarza" jest kilka modyfikacji. Lokomotywownia wachlarzowa (dawna 
+parowozownia) znajduje się nieco "poniżej" zaznaczonej przeze mnie lokowni - w miejscu, gdzie
+zrobiłem tor postojowy dla autobusu szynowego. Tam de facto znajdują się hale dla spalinówek,
+a hale dla elektrowozów są z kolei nieco "powyżej" lokowni. W rzeczywistości wszelakie loki, 
+a także EZT i szynobusy zjeżdżają do hal tylko w przypadku napraw, a zazwyczaj stacjonują na
+torach między naszą lokownią a torami szlakowymi do wyjazdów 1 i 2 (tory nr 1, 2 i 3), czyli na
+torze nr 5 EZT, a na dalszych jest wiele miejsc postojowych dla EU/EP/ET oraz SU/ST.
+
+
+PERONY
+nr 1 	- tor nr 82 oporowy
+	- tor nr 52 przelotowy (na przedłużeniu toru szlakowego nr 2), z głównej hali dworcowej
+	  wychodzi się właśnie wprost na ten tor
+	- tor nr 54 oporowy dodatkowy do obsługi ambulansów pocztowych
+	- tor nr 56 oporowy (jedyny niezelktryfikowany) główny do obsługi ambulansów pocztowych
+nr 2	- tor nr 51 przelotowy (na przedłużeniu toru szlakowego nr 1)
+	- tor nr 53 przelotowy (na przedłużeniu toru stacyjnego nr 3, a ten z kolei jest
+	  przedłużeniem toru nr 1 linii nr 68 Lublin - Rozwadów)
+nr 3	- tor nr 55 przelotowy o skróconej długości
+	- tor nr 57 przelotowy o skróconej długości
+nr 4	))) od wielu lat w planach )))
+
+
+TORY POSTOJOWE
+nr 5			 - zelektryfikowany przelotowy dla potrzeb EZT (w rzeczywistości od strony
+			   wyjazdów 1 i 2 zablokowany wykolejnicą i nieużywany, ale komplikują się
+			   manewry EZT, stąd pomysł PZ Lublin, by do tej funcji zdegradować też tor
+			   nr 3, ale na razie zgody na to nie ma)
+nry 4, 6, 8, 10 	 	- zelektryfikowane przelotowe do odstawiania składów pasażerskich
+nry 12, 14, 16, 18 	- niezelektryfikowane przelotowe do odstawiania składów pasażerskich
+nry 20, 22		 - niezelektryfikowane przelotowe do manewrów (w grze tor nr 20 jest
+			   traktowany też dla odstawiania składów pasażerskich)
+nr 84 / 84a		 - niezelktryfikowany oporowy dla wagonów bagażowych i socjalnych oraz salonek
+			   (chodzi o tor nr 84a położony w sąsiedztwie toru nr 82, bo na tym z numerem
+			   84 znajduje się myjnia mechaniczna, u nas zaznaczona jako tor postojowy -
+			   proponuję nie wykorzystywać)
+nry 86, 88, 90, 92, 94, 96 - niezelktryfikowane oporowe do odstawiania składów pasażerskich
+"poniżej" lokowni  - de facto hala lokomotywowni wachlarzowej, do odstawiania szynobusów (a
+			   skoro tak, to przebiegi można ustawiać tylko do punktów, gdzie może być
+			   cały skład)
+
+TORY TOWAROWE
+Większość manewrów związana z formowaniem składów odbywa się obecnie na stacji Lublin Tatary.
+nry 101, 103, 105, 107 - zelektryfikowane przelotowe
+nr 109		 - niezelktryfikowany, od strony zachodniej ma funkcję manewrową (brak 
+			   możliwości ustawienia przebiegów poza stację)
+nry 27 ("poniżej" toru nr 107), 111, 113, 115, 117, 119, 121, 123 - niezelktryfikowane oporowe,
+			   obecnie nieużywane, albo do odstawiania złomu
+nry 54, 56		 - patrz PERONY
+nry 351, 353, 355 (między torem nr 59 a grupą torów towarowych) - do odstawiania uszkodzonych
+			   wagonów pasażerskich (w grze jako jeden "towarowy")
+
+
+Rozkład
+	- pasażerski w 100% autentyczny ze wszystkimi szczegółami w/g SRJP 2002/3 (wraz z
+	  dodatkami 2a/b/c/d), po korektach wprowadzonych w życie 1.02.2003 (dot. poc. 419, 420
+	  i 31302), jedyna moja dowolność - przypisanie lokomotyw EP07 do kilku pociągów 
+	 (w dodatkach są niewyróżnione);
+	- towarowy w większości fikcyjny, ale z wykorzystaniem prawdziwych danych, które udało mi
+	  się zdobyć.
+
+
+UWAGA! "Małe" (brak znaku >) i "duże" (kolor czarny zamiast zielonego) rozkłady nie wykazują
+potrzeby podmiany części lokomotyw prowadzących niektóre składy towarowe - dotyczy trakcji
+podwójnej. Tak jest za sprawą Kolejarza v. 1.15.
+
+
+BONUS: na podstawie planu pracy lokomotyw manewrowych opracowałem (i nieco dostosowałem dla
+wygody P.T. Kolejarzy) harmonogram manewrów SM41 oraz jednostek SN81 i EN57. Wystarczy wczytać
+zapisany plik Lublin2003hlp.sav (niestety, wówczas brak jest dostępu do opcji "uwagi", ale można
+wydrukować tekst z pliku Lublin2003.txt).
+
+Lublin 2003 - manewry sm42/sn81/en57 wg formatu:
+*godz./opcja - od strony której nastawni należy manewrować (np. od LbB)/z którego toru/dokąd/
+ nr pociągu (w przypadku składów odstwianych pierwszy manewr z numerem pociągu przyjeżdżającego)
+*szopa A/B/C - tor postojowy (nr 5) dla EZT położony powyżej lokomotywowni a poniżej grupy
+ torów szlakowych (nr 1, 2 i 3) w kier. 1 i 2; miejsca postojowe: A - pierwsze z prawej (czyli
+ od strony peronów): A - B - C; z szopyB można ustawić przebieg tylko do A lub C
+*szopa (bez literki) - właściwa lokomotywownia, do jednej z hal zjeżdża SN81
+*nastawnie
+	- LbA usytuowana przy zachodniej głowicy rozjazdowej (między wyjazdami 1 i 2 a grupą
+	  torów postojowych (nr 4 - 22);
+	- LbB znajduje się między grupą torów postojowych (nr 4 - 22) a peronami;
+	- LbC jest na wysokości wschodniej głowicy rozjazdowej (między peronami a wyjazdami 3 i 4).
+*w rzeczywistości naraz pracują dwie "manewrówki" SM42, tyle samo wystarczy w grze (nie licząc
+ SM42, które wyjeżdżają na szlak
+
+3.15 z szopyA na 52 21128
+3.45 z szopyB na 55 111
+4.10 z 16 na 52 cały 23100
+4.40 z 90 na 82 cały 21108
+5.05 z 57 do szopyA 110
+5.05 z 86 na 52 cały 25400
+5.10 z 8 na 57 cały 22521
+5.25 z 55 do szopy 412
+5.45 od LbB z 53 na 96 cały 82501 i odczepić 25102 (2/4)
+5.50 z 96 na 94 25102 (5)
+5.55 z szopyA na 57 115
+6.00 z 96 na 94 25102 (4)
+6.10 z 4 na 52 cały 2600
+6.10 od LbB z 51 na 16 cały 52501 i odczepić 26200 (3)
+6.15 od LbA z 16 na 18 25500 (1-2)
+6.20 z 88 na 96 25102 (1)i doczepić (2)
+6.25 z 96 na 88 25102 (1-2) i doczepić (3)
+6.30 z 88 na 94 25102(1-3)
+6.40 z 51 do szopyA 117
+6.45 z szopyC przez LbA na 51 119
+7.00 z 53 na 6 cały 114
+8.00 z szopy na 82 415
+8.15 z 52 na 3 przy szopieA 116
+8.20 od LbB z 55 na 92 cały 62501
+8.50 od LbC z 52 na 8 cały 82201 i odczepić wszystko oprócz 28200 (1)
+8.55 od LbB z 8 na 54 28200 (1)
+9.00 od LbC z 53 na 16 cały 62201 i odczepić wszystko oprócz 26100 (4)
+9.00 od LbA z 8 na 4 28200 (3)
+9.05 z 16 na 12 26100 (4) i doczepić 26100 (3)
+9.10 z 3 przy szopieA przez LbA na 82 118
+9.10 z 12 na 16 26100 (3,4) i doczepić 26100 (2)
+9.10 od LbA z 8 na 4 28200 (2)
+9.15 z szopyA na 55 125
+9.20 z 16 na 12 26100 (2-4)
+9.25 od LbA z 8 zabrać 72003 (2) i czekać na (1)
+9.40 z 20 na 52 cały 21100
+9.50 z 84 na 82 cały 28908
+9.55 od LbB z 53 na 86 cały 12501
+10.25 z 57 do szopyB 120
+10.25 od LbB z 16 na 18 25500 (3)
+10.30 z 51 na 10 cały 32432
+10.30 z 53 do szopyA 12127
+10.35 od LbB z 16 na 54 26200 (4)
+10.50 od LbA z 14 na 82 cały 417
+11.00 od LbB z 6 na 55 cały 127
+11.20 od LbB z 52 na 90 cały 32103
+11.40 z 94 na 52 cały 25102
+11.40 z 57 do szopy 416
+12.00 z 56 na 54 26100 (1) i doczepić 26200 (4)
+12.10 z 54 na 56 26200 (4) i 26100 (1) i odczepić 26200 (4)
+12.15 z 56 na 14 26100 (1) i przepiąć na lok od LbA
+12.25 od LbA z 14 na 12 26100 (1)
+12.30 od LbB z 51 na 84 cały 82911
+12.55 z szopyA na 53 126
+13.00 z 55 do szopyA 122
+13.30 z szopy na 82 419
+13.40 z 12 na 52 cały 26100
+13.45 od LbB z 51 na 14 cały 12101 i odczepić 21106 (1)
+13.50 z 14 na 8 21106 (2)
+14.00 z 14 na 8 21106 (1)
+14.15 od LbA z 10 na 82 cały 23331
+14.20 z 55 na 10 cały 418
+14.30 z szopyA na 53 130
+15.10 od LbB z 52 na 20 cały 62101 (3) i odczepić 26200(2)
+15.15 od LbA z 20 na 12 26200 (1) i 26100 (3) i odczepić 26100 (3)
+15.20 od LbA z 12 na 20 26200 (1)
+15.30 z 90 na 52 cały 23102
+15.40 z szopyB na 53 137
+15.50 od LbB z 51 na 94 cały 52101 i odczepić 28500 (2)
+15.55 z 94 na 88 25102 (1/3) i 28500 (1) i odczepić 25102 (3)
+16.00 z 88 na 94 25102 (1) i 28500 (1) i odczepić 28500 (1)
+16.05 z 94 na 88 25102 (1)
+16.30 od LbB z 16 na 20 26200 (3)
+16.40 z 86 na 52 cały 21500
+16.45 z 57 do szopy 420
+17.00 od LbA z 10 na 82 cały 421
+17.15 od LbC z 57 na 6 cały 134
+17.25 z 55 do szopyA 12129
+17.30 z 8 na 52 cały 21106
+18.30 z 53 do szopyB przez LbA 136
+18.50 od LbB z 51 na 90 cały 12109
+19.20 z 54 na 10 28200 (1) i przepiąć na lok od LbA
+19.30 od LbA z 10 na 4 28200 (1)
+19.55 z 4 na 52 cały 28200
+20.05 z 53 na 8 cały 22520
+20.05 z 94 na 82 cały 28500
+20.50 z 51 na 4 cały 6201
+21.00 z 18 na 51 cały 25500
+21.10 od LbB z 20 na 52 cały 26200
+21.15 od LbB z 53 na 86 cały 52401
+21.20 z 56 na 52 26200 (4) i doczepić do (3)
+21.40 z 92 na 82 cały 26500
+21.40 od LbC z 53 na 20 cały 12107 i odczepić 21100 (2)
+21.50 od LbB z 20 na 18 21100 (1)
+21.55 z 57 na 14 cały 424
+22.00 z szopy na 57 425
+22.05 z 6 na 55 cały 143
+22.25 z 53 do szopyC przez LbA 144
+22.30 od LbA z 18 na 20 21100 (1)
+22.40 od LbC z 52 na 18 cały 32101 i odczepić wszystko oprócz 23100 (1)
+22.45 od LbB z 18 na 16 23100 (1)
+22.55 od LbB z 18 na 16 23100 (2)
+23.05 od LbB z 18 na 56 26100 (1)
+
+Żeby wszystko się zgadzało z tym harmonogramem, o północy, kiedy zaczyna się gra, na torach
+postojowych powinny stać następujące składy (wg formatu: nr toru - nr pociągu):
+4  - 2600
+8  - 22521
+12 - 26100 (3)
+14 - 417
+16 - 23100 (1-2)
+20 - 21100 (1-2)
+56 - 26100 (1)
+84 - 28908
+86 - 25400
+88 - 25102 (1/3)
+90 - 21108
+szopaA - 21128
+szopaB - 111
+szopaC - 119
+
+Miłej zabawy!
+Kontakt: Michał Lipiński, ltek@wp.pl
+Korzystałem z programów: Edytor (stacji) dla Kolejarza (EdK), PathFinder (PF) oraz z pomocy
+Pawła Jóźwickiego.
+
+Stacja Lublin powróci... w rozkładzie 1985/6 lub w specjalnym wydaniu BEST OF THE BEST...
+a najszybciej w wersji ze zmianami, które PKP wprowadzą od 1.07.2003.

@@ -1,0 +1,39 @@
+                         USTROŃ
+
+Ustroń jest stacją położoną na linii Goleszów-Wisła Głębce.
+
+WYJAZDY:
+1-kierunek Goleszów
+2-kierunek Wisła Głębce
+3-kierunek Ustroń Towarowa obecnie nie używana, bocznice sa juz rozbierane.
+
+LOKOMOTYWOWNIA:
+Najbliższa lokomotywownia znaduje sie w Czechowicach Dziedzicach. 
+Czas oczekiwania na elektrowóz - 50 minut.
+
+UKŁAD TOROWY:
+Układ torowy stacji jest napisany z dokładnościa co do rozjazdu. 
+Widok na układ torów od strony budynku stacji.
+Przy dolnym torze niezelektryfikowanym znajduje się rampa.
+
+SKŁADY I LOKOMOTYWY:
+Lokomotywy, wagony oraz jednostki sa autentyczne na postawie obserwacji 
+własnych.
+
+ROZKŁAD JAZDY:
+Stacja napisana na postawie elektronicznego rozkładu jazdy HAFAS z lata 2002
+oraz dodatku 4B do WRJP.
+Obejmuje dni tygodnia od poniedziałku do piatku.
+
+UWAGI DO RUCHU POCIĄGÓW:
+Aby elektrowóz z lokomotywowni wjechał na stacje należy wybrać trase do 
+pierwszego punktu manewrowego od wjazdu pierwszego. 
+Wagony pociągu towarowego należy odstawić na tor towarowy obok budynku stacji.
+
+PODZIĘKOWANIE
+Przy projektowaniu stacji posługiwałem się programem PF 1.1
+
+      Krzysztof Wądolny           nmwadoln@imim-pan.krakow.pl
+
+
+

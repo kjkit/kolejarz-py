@@ -1,0 +1,44 @@
+		>>> Stacja Tarnów Mościce <<<
+
+ Typowa stacja przelotowa, jakich wiele na magistrali E30 Kraków --> Medyka.
+Tak więc wyjazd i wyjazd nr 1 to kierunek Kraków, nr 2 to kierunek Rzeszów.
+Wjazd/wyjazd nr 3 to zelektryfikowana 5-kilomatrowa bocznica do Zakładów 
+Azotowych Tarnów Mościce.
+
+Tory postojowe w prawym dolnym rogu służą jako postój dla pociągu sieciowego,
+gdyż w Mościcach znajduje się sekcja Elektrotrakcji.
+Pociąg sieciowy oraz drezyna jest w rodzaju pociągu wpisany nie jako Towarowy
+lecz jako X. Moją innowacją jest także wprowadzenie dla tych pociągów relacji
+do stacji "szlak", gdyż są to kursy awaryjne/wypadkowe
+
+Niezelektryfikowane "żeberko" u góry stacji jest wyłączone z ruchu - stoją 
+tam wagony socjalne.
+
+Układ torowy odwzorowany jest w 100%, podobnie jest z rozkładem pociągów
+towarowy oraz pasażerskich. Natomiast kursy służbowe (drezyna i sieciowy)
+nie są nigdzie normowane, więc ich rozkład jest w całości moim pomysłem.
+
+Lokomotywownia znajduje się przy stacji Tarnów Główny i jej asortyment
+zbliżony jest do rzeczywistości. Czas oczekiwania na lokomotywę to 10 min.
+
+Stacja cechuje się dużym natężeniem ruchu w relacjach 1-->2, 2-->1,
+w większości bez zatrzymania.
+Urozmaiceniem jest obsługa odgałęzienia do Zakładów Azotowych -->3, 3-->.
+
+Źródła:
+	-Elektroniczny RJP Hafas 2003
+	-Sieciowy RJP 2003  
+	-Służbowy RJP Towarowych 2003
+
+		
+Z uwagi na bardzo dużą liczbę pociągów w rozkładzie proszę wybaczyć mi
+niedociągnięcia natury logicznej (np. pokrywanie się godzin odjazdów w tym
+samym kierunku). Wszelkie błędy i uwagi z wdzięcznością przyjmę pod adresem:
+							xuk@wp.pl 
+
+		Życzę miłej pracy na stanowisku dyżurnego ruchu. :-)
+
+Autor: 
+	Łukasz Grocholski
+
+   
